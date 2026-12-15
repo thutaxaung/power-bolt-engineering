@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="en" data-design="solstice">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Power Bolt Engineering | Solar, storage &amp; electrical systems in Myanmar</title>
+  <meta name="description" content="Explore solar power, battery backup and electrical engineering for homes, businesses and industrial sites in Myanmar. Meet the Power Bolt team in Yangon, Mandalay and Taunggyi.">
+  <meta name="theme-color" content="#242424">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+  <style>.brand img{filter:url(#white-mark)}</style>
+  <script src="showcase.js" defer></script>
+<style>
+:root{--base:#ffffff;--rule:#d3d3d3;--wash:#f4f4f4;--radius:3px;--serif:Georgia,"Times New Roman",serif}
+header{--header:var(--depth)}
+.dawn{isolation:isolate;overflow:hidden;background:#101010;color:#ffffff}
+.drawing,.drawing:after{position:absolute;inset:0;pointer-events:none}
+.drawing{z-index:-1;overflow:hidden}
+.valley{position:absolute;inset:0;width:100%;height:100%}
+.drawing:after{content:"";background:linear-gradient(180deg,#101010b3,transparent 24%,transparent 88%,#101010b3),linear-gradient(90deg,#101010f7 0%,#101010da 24%,#10101087 40%,transparent 62%)}
+.dawn>.wrap{min-height:max(675px,56.25vw);display:grid;align-items:center;position:relative;padding:calc(var(--head) + 50px) 0 115px}
+.dawn .kicker{color:#ffcbab;letter-spacing:.15em;font-size:.78rem}
+.dawn .lead{color:#ffffff;max-width:min(25em,42vw);margin:26px 0 32px}
+.dawn h1,h2,.measures strong{font-family:var(--serif);font-weight:400;letter-spacing:-.024em}
+.dawn h1{font-size:clamp(5rem,7.6vw,9.2rem);line-height:.96;margin-left:-.056em;animation:lift .78s var(--ease)}
+.dawn h1 em{font-style:italic;color:#ff9855}
+.dawn-end{position:absolute;inset:auto 0 clamp(22px,3vw,54px);display:flex;align-items:center;justify-content:space-between}
+.dawn-end .plain{font-size:.92rem;font-weight:510}
+.dawn-end .play{background:#101010a6;border-color:#fff8}
+.valley .morning{animation:morning 18s ease-in-out infinite}
+.valley .solar-disk{animation:daybreak 18s ease-in-out infinite}
+.valley .flock{animation:flight 16s ease-in-out alternate infinite}
+.valley .reflection{animation:glow 9s ease-in-out alternate infinite}
+.valley .glints{animation:ripple 2.6s ease-in-out alternate infinite}
+.dawn:not(.playing) .valley *{animation-play-state:paused}
+@keyframes morning{0%,100%{opacity:.04}50%{opacity:.82}}
+@keyframes daybreak{0%,100%{transform:translate(-19px,25px)}50%{transform:translate(29px,-126px)}}
+@keyframes flight{0%{transform:translate(-55px,28px)}55%{transform:translate(18px,-31px)}100%{transform:translate(103px,-55px)}}
+@keyframes glow{from{transform:translateX(-284px);opacity:.14}to{transform:translateX(130px);opacity:1}}
+@keyframes ripple{from{opacity:.33;transform:translateX(-14px)}to{opacity:1;transform:translateX(17px)}}
+.facts{background:var(--night);--accent:var(--bolt-light);--ink:#ff9855;--rule:#ffffff38;--muted:#e6e6e6}
+.measures strong{font-variant-numeric:lining-nums}
+.products{border-radius:50% 50% 4px 4px;background:linear-gradient(#ffcbab,#ffefe5);padding:14% 0 6%}
+.process,.contact{--accent:#ffb47f;--muted:#e1e1e1}
+.leaders figure>div{border-radius:50% 50% 2px 2px}
+.awards{background:#f4f4f4}
+.award-photo,.site-photos img{border-radius:2px}
+.leaders strong,.clients-head,.accolades h3{font-family:var(--serif);font-weight:500;letter-spacing:-.015em}
+.accolades h3{font-size:clamp(1.33rem,1.72vw,1.95rem)}
+@media(min-width:741px){
+ .leaders{gap:5%}.leaders figure>div{aspect-ratio:.89}.leaders figcaption{text-align:center}
+ .title{display:block;text-align:center}.title h2,.title>p{margin-inline:auto;max-width:33em}.title>p{margin-top:22px}.title .tag{justify-content:center}
+ .title .tag:before{display:none}
+ .ranges{gap:0}.ranges article{padding:38px 10%;text-align:center}.ranges article+article{border-left:1px solid var(--rule)}.ranges .ico,.ranges p{margin-inline:auto}
+}
+@media(min-width:1900px){.dawn>.wrap{max-width:87%}}
+@media(min-width:901px) and (max-width:1199px){.valley{width:1200px;left:auto;right:calc((100% - 1200px)*.8)}}
+@media(max-width:900px){
+ .dawn>.wrap{padding:calc(var(--head) + 40px) 0 clamp(330px,63vw,468px);min-height:auto}
+ .drawing{height:clamp(410px,79vw,570px);top:auto}
+ .valley{height:100%;width:auto;left:auto;right:-8%;max-width:none}
+ .drawing:after{background:linear-gradient(#101010,transparent 29%,transparent 81%,#101010b8)}
+ .dawn h1{font-size:clamp(3rem,12.25vw,5.15rem)}
+ .dawn .lead{max-width:29em;margin:18px 0 21px;font-size:1.02rem}
+ .dawn .kicker{font-size:.71rem;letter-spacing:.1em;margin-bottom:19px}
+ .dawn-end{bottom:15px}.dawn .cta{padding:15px 20px}
+}
+@media(max-width:500px){.valley{right:min(-6px,calc(50% - 225px))}.dawn>.wrap{padding-top:calc(var(--head) + 32px)}}
+@media(max-width:365px){.dawn .kicker{font-size:.66rem}.dawn h1{font-size:12.25vw}}
+@media(prefers-reduced-motion:reduce){.valley *{animation:none!important}}
+.profile{border-bottom:1px solid var(--rule)}
+.milestones{position:relative;list-style:none;margin:35px 0 0;padding:0}
+.milestones li{position:relative;padding:0 0 25px 33px}
+.milestones li:last-child{padding-bottom:0}
+.milestones strong{display:block;color:var(--accent);font:400 1.7rem/1 var(--serif);letter-spacing:-.02em;margin-bottom:8px}
+.milestones li:before{content:"";position:absolute;left:4px;top:10px;width:1px;height:100%;background:#ff9855;transform-origin:top}
+.milestones li:last-child:before{display:none}
+.milestones li:after{content:"";position:absolute;left:0;top:9px;width:9px;height:9px;background:#ff7624;border-radius:50%;box-shadow:0 0 0 4px var(--base),0 0 0 5px #ffb47f}
+.milestones.entered li:before{animation:stem .42s ease-out both}
+.milestones.entered li:after{animation:unfold .58s var(--ease) both}
+.milestones.entered li:nth-child(2):before,.milestones.entered li:nth-child(2):after{animation-delay:.38s}
+.milestones.entered li:last-child:after{animation-delay:.75s}
+@keyframes stem{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes unfold{from{transform:scale(.12);opacity:.25}to{transform:scale(1);opacity:1}}
+
+.story-opening{display:grid;grid-template-columns:1fr .94fr;gap:10%;align-items:end}
+:root{--entry:translateY(20px) scale(.99)}
+.process .tag{justify-content:center}.process .tag:before{display:none}
+.process h2{text-align:center}
+.sequence{gap:35px 5%;grid-template-columns:1fr 1fr}
+.sequence li{display:grid;grid-template-columns:34% 1fr;grid-template-rows:auto auto 1fr;gap:12px 6%;border-top:1px solid var(--rule);padding-top:26px}
+.sequence li:before,.sequence.tracing li:after{display:none}
+.sequence span{grid-column:2;padding:0;font:italic 2rem/1 var(--serif)}
+.sequence h3{font:400 clamp(1.5rem,2vw,2rem)/1.1 var(--serif);grid-column:2}
+.sequence p{grid-column:2}
+.sequence img{grid-area:1/1/4/2;aspect-ratio:.76;margin-top:0;border-radius:50% 50% 4px 4px}
+.sequence.tracing img{animation:portrait-arch 1.3s var(--ease) var(--start) backwards}
+@keyframes portrait-arch{from{clip-path:ellipse(12% 12% at 50% 35%)}to{clip-path:ellipse(100% 100% at 50% 35%)}}
+@media(max-width:1010px){.sequence{grid-template-columns:1fr}.sequence img{max-height:260px}}
+@media(max-width:480px){.sequence li{grid-template-columns:24% 1fr}.sequence li p{grid-column:1/-1}.sequence img{grid-row:1/3;aspect-ratio:1}}
+.story-opening h2 em{font-style:italic;color:#d85609}
+.sun-road{margin-top:18px}
+.sun-road svg{width:min(100%,950px);display:block;margin:auto}
+.route{stroke-dasharray:1}
+.day-sun{transform:translate(538px,96px)}
+.sun-road svg{overflow:visible}
+.sun-road.in-frame .route{animation:ink-path 3.45s linear backwards}
+.sun-road.in-frame .day-sun{animation:solar-road 3.45s linear backwards}
+@keyframes ink-path{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes solar-road{
+ 0%{transform:translate(22px,96px)}
+ 12.5%{transform:translate(86.5px,61.875px)}
+ 25%{transform:translate(151px,37.5px)}
+ 37.5%{transform:translate(215.5px,22.875px)}
+ 50%{transform:translate(280px,18px)}
+ 62.5%{transform:translate(344.5px,22.875px)}
+ 75%{transform:translate(409px,37.5px)}
+ 87.5%{transform:translate(473.5px,61.875px)}
+ 100%{transform:translate(538px,96px)}
+}
+.essays{position:relative}
+.passage{display:grid;grid-template-columns:1.28fr 1fr;align-items:center;gap:9%;padding:clamp(25px,4vw,78px) 0}
+.passage+.passage{border-top:1px solid var(--rule)}
+.passage:nth-child(even){grid-template-columns:1fr 1.28fr}
+.passage:nth-child(even)>figure{grid-column:2;grid-row:1}
+.passage>figure{overflow:hidden}
+.passage h3{font:400 clamp(2.15rem,3.5vw,4.05rem)/1.04 var(--serif);letter-spacing:-.02em;margin-bottom:18px}
+.passage p{max-width:32em}
+.passage figcaption{margin-top:14px;color:var(--muted)}
+.passage figcaption i{font:italic 1.13rem var(--serif);color:var(--accent);padding-right:14px;margin-right:9px;border-right:1px solid #9c9c9c}
+.projects .passage img{height:auto;aspect-ratio:1.45;border-radius:48% 48% 0 0 / 22% 22% 0 0}
+.projects .passage:nth-child(even) img{aspect-ratio:1.85;border-radius:0 50% 50% 0}
+.projects .passage:last-child>figure img{aspect-ratio:1.17}
+.inset-roof{max-width:285px;margin-top:25px}
+.projects .inset-roof img{border-radius:0;aspect-ratio:1.82}
+.passage.in-frame>figure{animation:turn-page 1.45s var(--ease) backwards;transform-origin:0 center}
+.passage.in-frame:nth-child(even)>figure{transform-origin:right center;animation-name:turn-back}
+.passage.in-frame>div{animation:lift .89s var(--ease) .22s backwards}
+@keyframes turn-page{from{transform:perspective(1200px) rotateY(28deg);opacity:.25}to{transform:perspective(1200px) rotateY(0deg);opacity:1}}
+@keyframes turn-back{from{transform:perspective(1200px) rotateY(-28deg);opacity:.25}to{transform:perspective(1200px) rotateY(0deg);opacity:1}}
+@media(max-width:740px){.story-opening,.passage,.passage:nth-child(even){grid-template-columns:1fr;gap:20px}.passage:nth-child(even)>figure{grid-column:1}.sun-road{margin-top:28px}.passage h3{margin-bottom:10px}}
+
+/* Shared reading scale and drawings */
+:root{--detail-gap:clamp(52px,6.4vw,114px);--pict:var(--orange);--paper:var(--wash);--soft:color-mix(in srgb,var(--orange) 13%,var(--base))}
+#purpose,#services,#values,#programmes,#featured,#organization{scroll-margin-top:clamp(16px,2.3vw,38px)}
+#services,#purpose,#organization{margin-top:var(--detail-gap)}
+:is(#purpose,#services,#values,#featured,#organization) :is(article,div,figure,h4,p,span){min-width:0}
+:is(#services,#values,#featured,#organization) h3{font-size:clamp(1.92rem,3.1vw,3.42rem);line-height:1.07;letter-spacing:-.024em}
+:is(.capabilities,.values,.project-pair) h4{font-size:clamp(1.23rem,1.62vw,1.86rem);line-height:1.2;letter-spacing:-.02em}
+:is(.capabilities,.values,.project-pair) h4+p{margin-top:9px;font-size:clamp(1rem,1.06vw,1.14rem);line-height:1.57}
+.emblem{width:54px;display:block;aspect-ratio:1;flex:none;color:var(--ink)}
+.emblem path+path,.ink-line{stroke:var(--pict);stroke-width:3;stroke-dasharray:1 1}
+.in-frame .emblem path+path,.in-frame .ink-line{animation:detail-trace .95s ease-out var(--lag,0s) backwards}
+@keyframes detail-trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes detail-show{from{transform:translateY(9px);opacity:.58}to{transform:none;opacity:1}}
+@keyframes detail-bloom{from{transform:scale(.78);opacity:.3}to{transform:scale(1);opacity:1}}
+@keyframes detail-panel{from{transform:scale(1.055)}to{transform:scale(1)}}
+@keyframes detail-span{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* Purpose and principles */
+#purpose,.project-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,3.3vw,64px)}
+#purpose figure,.equipment figure,.people-intro figure{overflow:hidden;border-radius:var(--radius)}
+#purpose img,.equipment img,.people-intro img{width:100%;object-fit:cover}
+#purpose img{aspect-ratio:2;object-position:50% 62%}
+#purpose article:first-child img{object-position:50% 81%}
+#purpose .in-frame img,.equipment.in-frame img{animation:detail-panel 1.3s var(--ease) backwards}
+#purpose article>div{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:14px 17px;margin-top:25px}
+#purpose h3{font-size:clamp(1.65rem,2.5vw,3rem)}
+#purpose p{grid-column:1/-1;font-size:clamp(1.11rem,1.45vw,1.64rem);line-height:1.48;letter-spacing:-.015em;max-width:44em}
+#purpose .emblem{width:43px}
+#values .values{gap:clamp(18px,2vw,36px) 4%}
+.values article{border-top:1px solid var(--rule);padding:clamp(22px,2.5vw,41px) 0 6px}
+.values .emblem{margin-bottom:23px}
+.values article:nth-child(3n+2){--lag:.1s}
+.values article:nth-child(3n){--lag:.2s}
+.values .in-frame .emblem{animation:detail-bloom .63s var(--ease) var(--lag,0s) backwards}
+
+/* Shared leadership, then the functions as a single group */
+#organization,#services{display:grid;align-items:center;grid-template-columns:36% minmax(0,1fr);gap:6%}
+.people-intro figure{margin-top:28px}
+.people-intro img{aspect-ratio:1.5}
+.people-intro figcaption{display:flex;gap:20px;align-items:center;background:var(--night);color:#fff;line-height:1.25;padding:20px 7%;font-weight:520}
+.people-intro figcaption strong{font-size:clamp(3.5rem,6.4vw,6.7rem);line-height:1;color:var(--orange);letter-spacing:-.028em}
+.people-intro .in-frame strong{animation:detail-show .75s var(--ease)}
+.organisation-chart{--joint:clamp(32px,3vw,50px);--branch:var(--pict)}
+.officer{position:relative;text-align:center;line-height:1.35;display:grid;align-content:center;background:var(--wash);padding:16px 10px;border-radius:calc(var(--radius) * .68);gap:4px}
+.officer strong{font-size:clamp(1.04rem,1.32vw,1.5rem);letter-spacing:-.02em;font-weight:640;text-wrap:balance;overflow-wrap:anywhere}
+.principal{margin:auto;width:min(86%,345px);background:var(--panel);color:#fff}
+.principal strong{font-size:clamp(1.18rem,1.53vw,1.65rem)}
+.officers{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding-block:var(--joint);background:linear-gradient(var(--branch),var(--branch)) center bottom / 2px calc(var(--joint)*.5 + 1px) no-repeat}
+.officers .officer{margin-inline:3%}
+.principal:after,.officers:before,.officers .officer:before{content:"";position:absolute;background:var(--branch);height:calc(var(--joint) * .5 + 1px);width:2px;left:calc(50% - 1px);top:100%}
+.officers:before{top:calc(var(--joint) * .5);height:2px;left:25%;width:50%}
+.officers .officer:before{top:auto;bottom:100%}
+.officers:after{content:"";position:absolute;left:calc(25% - 1px);right:calc(25% - 1px);bottom:calc(var(--joint) * .5);height:calc(var(--joint) * .5);border:2px solid var(--branch);border-top:0;box-sizing:border-box}
+.organisation-chart.in-frame .officers:before{animation:detail-span .47s var(--ease) backwards}
+.organisation-chart h4{display:flex;align-items:center;gap:16px;margin:8px 0 12px;color:var(--accent);font:690 .79rem/1.5 DM,Arial,sans-serif;text-transform:uppercase;letter-spacing:.13em}
+.organisation-chart h4:before,.organisation-chart h4:after{content:"";height:1px;background:var(--rule);flex:1}
+.departments{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%}
+.departments li{display:flex;align-items:center;gap:15px;padding:14px 0;font-size:clamp(.97rem,1.12vw,1.21rem);line-height:1.33;font-weight:530;text-wrap:pretty}
+.departments li:nth-child(n+3){border-top:1px solid var(--rule)}
+.departments .emblem{width:32px}
+.departments li:nth-child(n+3){--lag:.15s}
+.departments li:nth-child(n+5){--lag:.3s}
+
+/* Services are readable without opening anything */
+#services{align-items:start;grid-template-columns:39% minmax(0,1fr);gap:7%}
+.service-intro h3{margin-bottom:32px}
+.equipment{display:grid;grid-template-columns:1.1fr .9fr;align-items:start;gap:12px}
+.equipment figure{background:var(--wash)}
+.equipment img{aspect-ratio:.8}
+.equipment figure+figure{margin-top:22%}
+.equipment figure+figure img{aspect-ratio:.94}
+.equipment figcaption{font-size:.88rem;color:var(--muted);padding:11px 12px;font-weight:560;text-align:center}
+.capabilities article{display:grid;grid-template-columns:auto 1fr;gap:clamp(16px,2vw,34px);padding-block:24px;border-top:1px solid var(--rule)}
+.capabilities article:first-child{padding-top:0;border-top:0}
+.capabilities .emblem{width:clamp(43px,4.4vw,78px)}
+.capabilities .accent{margin-top:0}
+.capabilities .in-frame .emblem{animation:detail-show .55s var(--ease) backwards}
+@media(min-width:961px) and (min-height:760px){.service-intro{position:sticky;top:calc(var(--head) + 34px)}}
+
+/* Named projects and programmes */
+.reference-title{display:flex;justify-content:space-between;align-items:center;gap:12px 22px;flex-wrap:wrap;margin-bottom:26px}
+.reference-title .plain{margin:0}
+.project-pair{gap:clamp(16px,2vw,34px)}
+.project-pair>article{display:flex;align-items:center;padding:clamp(21px,2.5vw,44px);gap:clamp(18px,2.1vw,42px);border-radius:var(--radius);background:var(--paper)}
+.project-mark{display:grid;place-items:center;flex:none;width:32%;min-height:98px;aspect-ratio:1.24;background:#fff;border-radius:calc(var(--radius) * .56);padding:8px}
+.project-mark img{width:min(100%,148px);height:auto;object-fit:contain}
+.project-mark img[src*="mam."]{max-width:116px}
+.sector{color:var(--accent);font:680 .78rem/1.3 DM,Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;margin-bottom:10px}
+.project-pair .in-frame .project-mark{animation:detail-bloom .66s var(--ease)}
+.programmes{margin-top:clamp(34px,3.6vw,62px)}
+.programmes h3{margin-bottom:22px}
+.programmes article{border:1px solid var(--rule);background:var(--base);--paper:var(--base)}
+.programme-art{flex:none;width:32%;height:auto}
+.programmes .in-frame .sun-disc{transform-origin:center;transform-box:fill-box;animation:detail-bloom .84s var(--ease)}
+.programmes h4 span{color:var(--accent)}
+#featured h4{overflow-wrap:anywhere}
+@media(max-width:1100px){
+ #organization{grid-template-columns:33% minmax(0,1fr);gap:4%}
+ .departments li{gap:10px}
+ .people-intro figcaption{gap:14px}
+ .project-pair>article{padding:19px;gap:17px}
+ .project-mark{min-height:80px}
+}
+@media(max-width:960px){
+ #organization,#services{grid-template-columns:minmax(0,1fr);gap:32px}
+ .people-intro,.service-intro{display:grid;grid-template-columns:34% minmax(0,1fr);gap:6%;align-items:center}
+ .people-intro figure{margin:0;display:flex;align-items:stretch}
+ .people-intro img{width:55%;aspect-ratio:1.2}
+ .people-intro figcaption{flex-direction:column;justify-content:center;gap:4px;flex:1;text-align:center;padding:14px 8px;font-size:.95rem}
+ .equipment img,.equipment figure+figure img{aspect-ratio:1.2}
+ .equipment figure+figure{margin:0}
+ .service-intro h3{margin:0}
+ #values .values{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .project-pair{grid-template-columns:1fr}
+ .project-mark,.programme-art{width:24%;max-width:155px}
+}
+@media(max-width:680px){
+ #purpose,.people-intro,.service-intro,#values .values{grid-template-columns:1fr;gap:22px}
+ #purpose{gap:38px}
+ #purpose article>div{margin-top:18px;gap:10px 12px}
+ #purpose p{font-size:1.07rem}
+ #purpose .emblem{width:36px}
+ .values article{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start;padding:20px 0 0}
+ .values .emblem,.capabilities .emblem{width:41px;margin:0}
+ #organization{gap:23px}
+ .people-intro img{width:55%;aspect-ratio:1.24}
+ .officer{padding:14px 6px}
+ .officers .officer strong{font-size:clamp(.94rem,3.7vw,1.08rem)}
+ .officers .officer{margin:0 4px}
+ .departments{column-gap:18px}
+ .departments li{flex-direction:column;align-items:start}
+ .equipment img,.equipment figure+figure img{aspect-ratio:1}
+ .equipment figcaption{padding:10px 4px;font-size:.83rem}
+ .reference-title{margin-bottom:20px;gap:6px}
+ .project-pair>article{align-items:start;gap:16px}
+ .project-mark,.programme-art{width:28%;min-height:0}
+ .project-mark{padding:4px}
+ .sector{font-size:.72rem}
+}
+@media(max-width:445px){
+ .departments{grid-template-columns:1fr}
+ .departments li{flex-direction:row;align-items:center;gap:16px}
+ .departments li+li{border-top:1px solid var(--rule)}
+ .project-pair>article{flex-direction:column}
+ .project-mark,.programme-art{width:117px}
+ .project-mark{aspect-ratio:1.7}
+ .equipment{gap:7px}
+}
+
+/* Alternating photo essays and a centred register. */
+:root{--pict:#d85609}
+#purpose h3,#values h3,#values h4,#services h3,#services h4,#organization h3,#featured h3,#featured h4,.officer strong{font-family:var(--serif);letter-spacing:-.02em;font-weight:500}
+#purpose{grid-template-columns:1fr;gap:clamp(35px,4vw,75px)}
+#purpose article{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}
+#purpose article>div{margin:0;display:block}
+#purpose h3{margin:15px 0}
+#purpose p{font-size:clamp(1.12rem,1.55vw,1.6rem)}
+#purpose article+article figure{order:1;border-radius:0 45% 45% 0}
+#purpose article:first-child figure{border-radius:45% 0 0 45%}
+#purpose img{aspect-ratio:1.84}
+#purpose .in-frame .emblem{animation:turn 1.2s var(--ease)}
+#values{text-align:center}
+#values h3:after{content:"";display:block;width:48px;background:var(--pict);height:2px;margin:23px auto 0}
+#values .values{gap:0}
+.values article{border-top:0;padding:25px 9%;position:relative}
+.values article:before{content:"";position:absolute;top:25px;bottom:25px;left:0;width:1px;background:var(--rule)}
+.values article:nth-child(3n+1):before{display:none}
+.values .emblem{margin:0 auto 18px}
+.values h4,.capabilities h4,#featured h4{font-size:clamp(1.4rem,1.95vw,2.25rem)}
+.people-intro figure{border-radius:50% 50% 0 0 / 28% 28% 0 0}
+.people-intro strong,.officer strong{font-family:var(--serif);font-weight:500}
+.people-intro strong{font-style:italic}
+.equipment figure{border-radius:50% 50% 0 0 / 20% 20% 0 0}
+.project-pair>article{background:none;border-block:1px solid var(--rule);padding-inline:0;border-radius:0}
+.programmes .project-pair article{border:0;background:var(--wash);--paper:var(--wash);padding:6%}
+.programmes h3{text-align:center}
+@media(min-width:681px) and (max-width:960px){
+ .values article:nth-child(odd):before{display:none}
+ .values article:nth-child(even):before{display:block}
+}
+@media(max-width:680px){
+ #purpose article{grid-template-columns:1fr;gap:18px}
+ #purpose article+article figure{order:0}
+ #purpose article>div{display:grid}
+ #purpose h3{margin:0}
+ #values{text-align:left}
+ #values h3:after,.values article:before{display:none}
+ .values article{padding:19px 0;border-top:1px solid var(--rule)}
+ .values .emblem{margin:0}
+}
+
+</style>
+</head>
+<body id="home">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- The ink and orange bolt have little blue. Subtract the white paper
+         from both colour and opacity so soft edges inherit the header colour. -->
+    <filter id="ink-mark" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feColorMatrix in="SourceGraphic" type="matrix" result="paper" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 1.4 0 -.36"/>
+      <feComposite in="SourceGraphic" in2="paper" operator="arithmetic" k2="1" k3="-1"/>
+    </filter>
+    <!-- Only the mark contributes opacity. The white matte and empty filter margin stay clear. -->
+    <filter id="white-mark" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="0 0 0 0 1  -1.32 1.32 0 0 1  -1.45 0 1.45 0 1  .34 0 -1.54 1.08 0"/>
+    </filter>
+  </defs>
+  <symbol id="envelope" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="duplicate" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15.5 5V4.5A1.5 1.5 0 0 0 14 3H5a2 2 0 0 0-2 2v9a1.5 1.5 0 0 0 1.5 1.5H5"/></symbol>
+  <symbol id="facebook" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M23 12a11 11 0 1 0-12.72 10.87v-7.69H7.5V12h2.78V9.58c0-2.76 1.65-4.3 4.15-4.3 1.21 0 2.47.23 2.47.23v2.72h-1.4c-1.37 0-1.8.86-1.8 1.72V12h3.06l-.49 3.18H13.7v7.69A11 11 0 0 0 23 12Z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3" d="M8 5v14m8-14v14"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="m7 5 12 7-12 7Z"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M2 9V3h6m8 0h6v6M2 15v6h6m8 0h6v-6"/></symbol>
+  <symbol id="sun" viewBox="0 0 32 32"><circle cx="16" cy="16" r="7"/><path d="M16 1v5m0 20v5M1 16h5m20 0h5M5 5l4 4m14 14 4 4M5 27l4-4M23 9l4-4"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6 3H4a2 2 0 0 0-2 2c.6 9.3 7.7 16.4 17 17a2 2 0 0 0 2-2v-3a2 2 0 0 0-1.6-2l-3.7-.8-2.4 2.4a16 16 0 0 1-6-6L9.6 8l-1-3.6A2 2 0 0 0 6 3Z"/></symbol>
+  <symbol id="layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7Zm-10 10 10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="house" viewBox="0 0 40 40"><path d="m3 19 17-15 17 15M7 16v19h10V23h6v12h10V16"/></symbol>
+  <symbol id="shop" viewBox="0 0 40 40"><path d="M3 36h34M7 36V5h17v31m0-19h9v19M13 12h5m-5 6h5m-5 6h5"/></symbol>
+  <symbol id="plant" viewBox="0 0 40 40"><path d="M4 35V16l10-6v10l10-6v6h3L29 5h5l2 30ZM10 28h3m5 0h3m5 0h3"/></symbol>
+  <symbol id="medal" viewBox="0 0 32 32"><path d="M9 16 6 29l10-5 10 5-3-13"/><circle cx="16" cy="11" r="9"/><path d="m16 6 1.5 3.5L21 10l-2.6 2.5.7 3.5-3.1-1.8-3.1 1.8.7-3.5L11 10l3.5-.5Z"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#home"><img src="assets/power-bolt.png" width="740" height="120" alt="Power Bolt Engineering Company Limited"></a>
+    <nav id="menu" aria-label="Main navigation"><a href="#profile">Overview</a>
+<a href="#about">Company</a>
+<a href="#awards">Awards</a>
+<a href="#projects">Projects</a>
+<a href="#solutions">Solutions</a>
+<a href="#technology">Brands</a></nav>
+    <a class="cta contact-us" href="#contact">Contact us</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu" hidden><b></b><b></b></button>
+  </div>
+  <i class="read-progress"></i>
+</header>
+<main id="main">
+<section class="hero dawn motion-stage" data-label="sunrise animation" aria-labelledby="dawn-title">
+  <div class="drawing"><svg data-artwork="scene" class="valley" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 900" fill="none" aria-hidden="true">
+<defs>
+  <linearGradient id="s-sky" x2="0" y2="1">
+    <stop stop-color="#173c4b"/><stop offset=".18" stop-color="#877684"/><stop offset=".36" stop-color="#f48961"/><stop offset=".49" stop-color="#ffd88b"/><stop offset=".7" stop-color="#d58962"/>
+  </linearGradient>
+  <linearGradient id="s-overcast" x2="0" y2="1">
+    <stop stop-color="#0e495c"/><stop offset=".24" stop-color="#649ca2"/><stop offset=".5" stop-color="#fff1bf"/><stop offset="1" stop-color="#e3ab76"/>
+  </linearGradient>
+  <radialGradient id="s-glow"><stop stop-color="#ffdfc9"/><stop offset=".38" stop-color="#ffb47f" stop-opacity=".62"/><stop offset="1" stop-color="#b6b6b6" stop-opacity="0"/></radialGradient>
+  <linearGradient id="s-disc" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#ffdfc9"/></linearGradient>
+  <linearGradient id="s-mist"><stop stop-color="#42536a"/><stop offset=".7" stop-color="#eb906d"/><stop offset="1" stop-color="#ad6765"/></linearGradient>
+  <linearGradient id="s-ridge"><stop stop-color="#0d303f"/><stop offset=".68" stop-color="#b06259"/><stop offset="1" stop-color="#58485c"/></linearGradient>
+  <linearGradient id="s-river" x2=".9" y2=".12"><stop stop-color="#12404a"/><stop offset=".57" stop-color="#52868b"/><stop offset=".75" stop-color="#ffbf7f"/><stop offset=".82" stop-color="#ffde8e"/><stop offset="1" stop-color="#ed9064"/></linearGradient>
+  <linearGradient id="s-land"><stop stop-color="#0b2c36"/><stop offset=".68" stop-color="#623d42"/><stop offset="1" stop-color="#2e3746"/></linearGradient>
+  <linearGradient id="s-tiles" x1=".14" y1=".8" x2=".94" y2=".13"><stop stop-color="#0b273b"/><stop offset=".4" stop-color="#245264"/><stop offset=".76" stop-color="#53677a"/><stop offset="1" stop-color="#b58172"/></linearGradient>
+  <linearGradient id="s-flare"><stop stop-color="#ffdfc9" stop-opacity="0"/><stop offset=".5" stop-color="#ffefe5" stop-opacity=".25"/><stop offset="1" stop-color="#ffcbab" stop-opacity="0"/></linearGradient>
+  <g id="s-pagoda">
+    <path fill="currentColor" d="M-44 0v-7h5v-5h5v-6h4v-6h3q4-7 8-12-2-9 6-19l6-10h-5l5-4-3-2 5-3-2-2 3-3 3-21 1-18 1 18 3 21 3 3-2 2 5 3-3 2 5 4h-5l6 10q8 10 6 19l8 12h3v6h4v6h5v5h5v7z"/>
+    <path fill="#ff9855" d="M-17-35Q-19-46-9-57L-4-64H0Q-12-48-9-35Z M-5-78L0-108V-78Z M-27-24L-19-34H-9L-20-24Z"/>
+    <path d="M-34-17H0M-39-11H7M-21-33H-3M-9-69H2" stroke="#ffb47f" stroke-width="1.8"/>
+    <circle cy="-111" r="1.4" fill="#ffcbab"/>
+  </g>
+  <g id="s-bush" fill="currentColor"><path d="M-29 0l4-6q-3-7 8-8-1-6 4-6 3-14 12-11 6-5 11 5 10-3 10 10 9-1 7 7L31 0Z"/></g>
+  <g id="s-tree">
+    <path fill="currentColor" d="M-5 0L-1-73 5-76 4 0ZM0-22L-31-62 -1-35 20-60Z"/>
+    <use xlink:href="#s-bush" transform="translate(-14 -48) scale(.85)"/><use xlink:href="#s-bush" transform="translate(16 -43) scale(.8)"/><use xlink:href="#s-bush" transform="translate(3 -60) scale(.95)"/>
+  </g>
+  <path id="s-bird" d="M-13-3Q-4-4 0 2 4-6 14-7Q6-3 0 5-4 0-13-3Z" fill="#243743"/>
+  <path id="s-water" d="M0 501H1600V676H0Z"/>
+  <clipPath id="s-crop"><path d="M758 676L1468 586 1754 760 920 933Z"/></clipPath>
+</defs>
+<path fill="url(#s-sky)" d="M0 0H1600V900H0Z"/>
+<path class="morning" fill="url(#s-overcast)" opacity=".08" d="M0 0H1600V555H0Z"/>
+<g class="solar-disk">
+  <circle cx="1150" cy="349" r="408" fill="url(#s-glow)"/>
+  <circle cx="1150" cy="349" r="92" fill="url(#s-disc)"/>
+  <g stroke="#ffcbab" opacity=".53"><circle cx="1150" cy="349" r="107"/><circle cx="1150" cy="349" r="128" stroke-dasharray="1 8" stroke-width="3"/></g>
+</g>
+<g fill="#ffdfc9" opacity=".39">
+ <path d="M490 214L831 203 760 215 1008 226 814 224Z M700 255L919 252 996 262Z M1315 240L1498 220 1600 220V241Z M1382 254L1531 249 1439 258Z M873 333L959 322 1140 337 993 335Z M1236 304L1390 289 1600 297 1432 296 1320 304Z"/>
+</g>
+<g class="flock">
+ <use xlink:href="#s-bird" transform="translate(908 257) scale(.81) rotate(8)"/><use xlink:href="#s-bird" transform="translate(945 238) scale(1.05) rotate(-10)"/><use xlink:href="#s-bird" transform="translate(979 251) scale(.56)"/><use xlink:href="#s-bird" transform="translate(884 276) scale(.5)"/><use xlink:href="#s-bird" transform="translate(910 293) scale(.42)"/>
+</g>
+<path fill="url(#s-mist)" d="M0 360L482 232 541 297 599 305 690 367 739 353 813 377 857 373 929 390 950 386 1000 409 1055 394 1100 414 1140 411 1217 387 1230 391 1291 363 1302 369 1385 339 1452 364 1521 351 1600 316V555H0Z"/>
+<path fill="url(#s-ridge)" d="M0 251L546 320 688 403 772 395 910 435 982 422 1070 445 1102 439 1162 452 1229 444 1326 410 1341 411 1496 377 1538 387 1600 360V556H0Z"/>
+<path fill="#ffdfc9" opacity=".25" d="M675 422L1498 457 1004 454 1159 466 760 469Z"/>
+<path fill="url(#s-land)" d="M0 353L580 275 711 380 809 405 851 435 954 453 1016 484 1140 492 1251 470 1437 438 1600 415V541H0Z"/>
+<use xlink:href="#s-water" fill="url(#s-river)"/>
+
+<path class="glints" stroke="#ffefe5" stroke-opacity=".87" stroke-width="2" d="M1024 563h28M1192 516h38M1204 520h37M1032 578h40M1125 589h39M1211 562h45M1171 516h20M1196 554h77M1109 589h17M1060 520h19M1137 513h57M1051 533h8M1213 589h47M1172 568h40M1153 571h39M1080 524h15M1040 582h16M1130 598h54M1091 576h64M1114 577h46M1121 579h23M1107 547h20M1101 533h39M1028 512h22M1071 514h70M1229 562h9M1139 582h22M1053 548h78M1082 569h32M1148 567h70M1169 533h35M1032 512h26M1086 515h53M1170 540h38M1134 531h45M1027 596h62M1082 548h71M1028 579h39M1081 550h69M1236 591h62M1115 550h19M1216 540h33M1099 556h12M1091 579h66M1043 592h36M1193 540h13M1064 599h28M1229 590h44M1242 593h76M1058 536h25M1163 513h51M1160 560h39M1046 534h75"/>
+<path fill="url(#s-land)" d="M760 488L1432 482 1600 487V507L883 502Z"/>
+<g color="#3f3540">
+ <use xlink:href="#s-pagoda" transform="translate(1371 484) scale(1.51)"/>
+ <use xlink:href="#s-pagoda" transform="translate(1263 487) scale(.75)"/>
+ <use xlink:href="#s-pagoda" transform="translate(1446 469) scale(.55)"/>
+ <use xlink:href="#s-pagoda" transform="translate(1207 496) scale(.42)"/>
+</g>
+<g color="#614149"><use xlink:href="#s-tree" transform="translate(1093 502) scale(0.44)"/><use xlink:href="#s-tree" transform="translate(1104 501) scale(0.63)"/><use xlink:href="#s-bush" transform="translate(1113 500) scale(0.40)"/><use xlink:href="#s-tree" transform="translate(1119 499) scale(0.38)"/><use xlink:href="#s-bush" transform="translate(1127 498) scale(0.58)"/><use xlink:href="#s-bush" transform="translate(1139 497) scale(0.33)"/><use xlink:href="#s-tree" transform="translate(1153 495) scale(0.34)"/><use xlink:href="#s-tree" transform="translate(1162 494) scale(0.41)"/><use xlink:href="#s-bush" transform="translate(1173 493) scale(0.62)"/><use xlink:href="#s-bush" transform="translate(1185 491) scale(0.52)"/><use xlink:href="#s-bush" transform="translate(1198 490) scale(0.65)"/><use xlink:href="#s-bush" transform="translate(1211 489) scale(0.54)"/><use xlink:href="#s-tree" transform="translate(1221 487) scale(0.42)"/><use xlink:href="#s-bush" transform="translate(1235 486) scale(0.62)"/><use xlink:href="#s-bush" transform="translate(1244 485) scale(0.62)"/><use xlink:href="#s-tree" transform="translate(1251 484) scale(0.31)"/><use xlink:href="#s-bush" transform="translate(1260 483) scale(0.62)"/><use xlink:href="#s-bush" transform="translate(1272 482) scale(0.54)"/><use xlink:href="#s-tree" transform="translate(1281 481) scale(0.55)"/><use xlink:href="#s-bush" transform="translate(1291 479) scale(0.56)"/><use xlink:href="#s-tree" transform="translate(1299 478) scale(0.56)"/><use xlink:href="#s-bush" transform="translate(1309 477) scale(0.34)"/><use xlink:href="#s-tree" transform="translate(1323 476) scale(0.50)"/><use xlink:href="#s-tree" transform="translate(1332 475) scale(0.47)"/><use xlink:href="#s-tree" transform="translate(1343 474) scale(0.63)"/><use xlink:href="#s-bush" transform="translate(1349 473) scale(0.59)"/><use xlink:href="#s-tree" transform="translate(1363 471) scale(0.55)"/><use xlink:href="#s-tree" transform="translate(1369 471) scale(0.59)"/><use xlink:href="#s-bush" transform="translate(1376 470) scale(0.66)"/><use xlink:href="#s-bush" transform="translate(1382 469) scale(0.43)"/><use xlink:href="#s-bush" transform="translate(1391 468) scale(0.35)"/><use xlink:href="#s-bush" transform="translate(1402 467) scale(0.31)"/><use xlink:href="#s-bush" transform="translate(1412 466) scale(0.42)"/><use xlink:href="#s-bush" transform="translate(1421 465) scale(0.51)"/><use xlink:href="#s-bush" transform="translate(1433 463) scale(0.60)"/><use xlink:href="#s-bush" transform="translate(1445 462) scale(0.41)"/><use xlink:href="#s-bush" transform="translate(1458 460) scale(0.49)"/><use xlink:href="#s-bush" transform="translate(1468 459) scale(0.52)"/><use xlink:href="#s-bush" transform="translate(1477 458) scale(0.50)"/><use xlink:href="#s-bush" transform="translate(1484 457) scale(0.50)"/><use xlink:href="#s-bush" transform="translate(1496 456) scale(0.61)"/><use xlink:href="#s-bush" transform="translate(1503 455) scale(0.63)"/><use xlink:href="#s-tree" transform="translate(1513 454) scale(0.43)"/><use xlink:href="#s-tree" transform="translate(1521 453) scale(0.34)"/><use xlink:href="#s-bush" transform="translate(1532 452) scale(0.44)"/><use xlink:href="#s-tree" transform="translate(1546 450) scale(0.65)"/><use xlink:href="#s-bush" transform="translate(1558 449) scale(0.43)"/><use xlink:href="#s-bush" transform="translate(1567 448) scale(0.51)"/><use xlink:href="#s-bush" transform="translate(1576 447) scale(0.45)"/></g>
+<path fill="#614149" d="M1068 508L1467 453 1600 382V517L1347 514Z"/>
+<path fill="#3f3540" d="M0 350L591 402 869 488 989 523 1143 552 888 559 689 740H0Z"/>
+<g color="#3f3540"><use xlink:href="#s-tree" transform="translate(723 445) scale(0.70)"/><use xlink:href="#s-bush" transform="translate(737 449) scale(0.86)"/><use xlink:href="#s-bush" transform="translate(752 454) scale(0.73)"/><use xlink:href="#s-bush" transform="translate(763 458) scale(0.86)"/><use xlink:href="#s-bush" transform="translate(778 463) scale(1.21)"/><use xlink:href="#s-bush" transform="translate(801 470) scale(0.81)"/><use xlink:href="#s-tree" transform="translate(815 474) scale(0.76)"/><use xlink:href="#s-bush" transform="translate(833 480) scale(1.15)"/><use xlink:href="#s-tree" transform="translate(857 488) scale(0.63)"/><use xlink:href="#s-tree" transform="translate(877 494) scale(0.76)"/><use xlink:href="#s-bush" transform="translate(902 502) scale(1.12)"/><use xlink:href="#s-tree" transform="translate(927 510) scale(0.95)"/><use xlink:href="#s-bush" transform="translate(941 515) scale(0.91)"/><use xlink:href="#s-bush" transform="translate(955 519) scale(0.74)"/><use xlink:href="#s-tree" transform="translate(982 528) scale(0.69)"/><use xlink:href="#s-bush" transform="translate(1007 536) scale(0.91)"/><use xlink:href="#s-tree" transform="translate(1025 542) scale(0.76)"/></g>
+<path fill="#203742" d="M0 437L528 435 952 579 1074 596 919 620 754 738H0ZM1245 575L1489 534 1600 467V641L1330 600Z"/>
+<g color="#203742"><use xlink:href="#s-bush" transform="translate(1328 568) scale(0.64)"/><use xlink:href="#s-bush" transform="translate(1352 563) scale(0.66)"/><use xlink:href="#s-bush" transform="translate(1364 560) scale(0.71)"/><use xlink:href="#s-bush" transform="translate(1388 555) scale(0.96)"/><use xlink:href="#s-tree" transform="translate(1404 552) scale(1.04)"/><use xlink:href="#s-bush" transform="translate(1425 548) scale(0.83)"/><use xlink:href="#s-bush" transform="translate(1443 544) scale(0.70)"/><use xlink:href="#s-bush" transform="translate(1468 539) scale(1.01)"/><use xlink:href="#s-bush" transform="translate(1493 533) scale(0.64)"/><use xlink:href="#s-tree" transform="translate(1503 531) scale(0.56)"/><use xlink:href="#s-bush" transform="translate(1519 528) scale(0.81)"/><use xlink:href="#s-bush" transform="translate(1536 524) scale(1.14)"/><use xlink:href="#s-bush" transform="translate(1559 520) scale(0.88)"/><use xlink:href="#s-tree" transform="translate(1581 515) scale(0.55)"/><use xlink:href="#s-bush" transform="translate(1594 512) scale(0.63)"/></g>
+<path stroke="#d4d4d4" d="M875 562h145m-119 44h280m11-11h65m-185-19h41m-84-5h30m81-34h75m170 7h55m-448 67h64" opacity=".7" stroke-width="1.5"/>
+<path fill="#0c2933" d="M0 555L594 533 846 644 1163 625 1290 597 1600 574V900H0Z"/>
+<g color="#0c2933"><use xlink:href="#s-tree" transform="translate(545 543) scale(1.84)"/><use xlink:href="#s-bush" transform="translate(571 552) scale(1.47)"/><use xlink:href="#s-tree" transform="translate(598 561) scale(1.22)"/><use xlink:href="#s-bush" transform="translate(635 573) scale(1.59)"/><use xlink:href="#s-bush" transform="translate(675 587) scale(1.63)"/><use xlink:href="#s-bush" transform="translate(713 600) scale(1.15)"/><use xlink:href="#s-bush" transform="translate(745 611) scale(1.31)"/><use xlink:href="#s-tree" transform="translate(780 623) scale(1.86)"/><use xlink:href="#s-bush" transform="translate(799 629) scale(1.54)"/><use xlink:href="#s-bush" transform="translate(820 637) scale(1.35)"/><use xlink:href="#s-bush" transform="translate(839 643) scale(1.24)"/><use xlink:href="#s-bush" transform="translate(883 658) scale(1.09)"/><use xlink:href="#s-tree" transform="translate(902 664) scale(1.39)"/></g>
+<g color="#0c2933"><use xlink:href="#s-tree" transform="translate(1572 602) scale(2.65)"/><use xlink:href="#s-tree" transform="translate(1496 606) scale(1.5)"/></g>
+<path fill="#5b5b5b" d="M758 676L920 933V964L754 692Z"/>
+<path fill="#0e202e" stroke="#d3d3d3" stroke-width="3" d="M758 676L1468 586 1754 760 920 933Z"/>
+<g clip-path="url(#s-crop)">
+ <path fill="url(#s-tiles)" d="M748 570H1610V903H748Z"/>
+ <path fill="url(#s-flare)" class="reflection" d="M968 560H1274L1550 910H1260Z"/>
+ <path stroke="#dddddd" opacity="0.52" stroke-width="1" d="M773 674L937 929M788 672L955 926M802 670L972 922M832 667L1007 915M847 665L1024 911M862 663L1042 908M891 659L1076 901M906 657L1094 897M921 655L1111 893M950 652L1146 886M965 650L1163 883M980 648L1181 879M1009 644L1215 872M1024 642L1233 868M1039 640L1250 865M1069 637L1285 857M1083 635L1302 854M1098 633L1320 850M1128 629L1354 843M1143 627L1372 839M1157 625L1389 836M1187 622L1424 828M1202 620L1441 825M1217 618L1459 821M1246 614L1493 814M1261 612L1511 810M1276 610L1528 807M1305 607L1563 800M1320 605L1580 796M1335 603L1598 792M1364 599L1632 785M1379 597L1650 782M1394 595L1667 778M1424 592L1702 771M1438 590L1719 767M1453 588L1737 764M766 689L1482 595M774 702L1497 603M782 715L1511 612M790 727L1525 621M807 753L1554 638M815 766L1568 647M823 779L1582 656M831 792L1597 664M847 817L1625 682M855 830L1640 690M863 843L1654 699M871 856L1668 708M888 882L1697 725M896 894L1711 734M904 907L1725 743M912 920L1740 751"/>
+<path stroke="#dddddd" opacity="0.52" stroke-width="2.3" d="M817 669L990 919M936 654L1129 890M1054 639L1268 861M1172 624L1407 832M1291 609L1546 803M1409 594L1685 774M799 740L1540 630M880 869L1683 717"/>
+<path stroke="#d5d5d5" opacity="0.9" stroke-width="5" d="M758 676L920 933M876 661L1059 904M995 646L1198 875M1113 631L1337 847M1231 616L1476 818M1350 601L1615 789M1468 586L1754 760M758 676L1468 586M839 805L1611 673M920 933L1754 760"/>
+
+</g>
+<path stroke="#ffdfc9" stroke-width="3" d="M760 675L1468 585 1601 665"/>
+<path fill="#0a212b" d="M0 681L500 689 718 784 989 900H0Z"/>
+<g color="#081f26"><use xlink:href="#s-bush" transform="translate(565 747) scale(1.02)"/><use xlink:href="#s-tree" transform="translate(592 758) scale(1.28)"/><use xlink:href="#s-bush" transform="translate(625 773) scale(1.08)"/><use xlink:href="#s-bush" transform="translate(651 784) scale(1.54)"/><use xlink:href="#s-bush" transform="translate(677 795) scale(1.61)"/><use xlink:href="#s-bush" transform="translate(705 807) scale(1.19)"/><use xlink:href="#s-bush" transform="translate(738 821) scale(0.82)"/><use xlink:href="#s-bush" transform="translate(766 833) scale(1.53)"/><use xlink:href="#s-bush" transform="translate(794 845) scale(1.55)"/><use xlink:href="#s-bush" transform="translate(819 856) scale(1.49)"/><use xlink:href="#s-bush" transform="translate(850 869) scale(0.99)"/><use xlink:href="#s-bush" transform="translate(875 880) scale(1.61)"/><use xlink:href="#s-bush" transform="translate(896 889) scale(0.97)"/><use xlink:href="#s-bush" transform="translate(915 897) scale(1.56)"/><use xlink:href="#s-bush" transform="translate(936 907) scale(1.45)"/></g>
+</svg>
+</div>
+  <div class="wrap">
+    <div class="intro">
+      <p class="kicker"><svg class="ico" aria-hidden="true"><use href="#sun"/></svg> Solar engineering in Myanmar</p>
+      <h1 id="dawn-title">Power beyond<br><em>daylight.</em></h1>
+      <p class="lead">We design and install solar and battery systems that keep homes, businesses and factories running after sunset.</p>
+      <a href="#solutions" class="cta">Explore solutions</a>
+    </div>
+    <div class="dawn-end">
+      <a class="plain" href="#profile">Our company</a>
+      <button class="round play" aria-label="Pause sunrise animation" hidden><svg class="ico" aria-hidden="true"><use href="#pause"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<section id="figures" class="facts" aria-label="Power Bolt in numbers">
+  <div class="wrap measures" data-stagger>
+    <a href="#projects"><strong><span data-count="1200">1,200</span><em>+</em></strong>Solar installations</a>
+    <a href="#solutions"><strong>2.5 MW<em>+</em></strong>Industrial system scale</a>
+    <a href="#contact"><strong>03</strong>Offices in Myanmar</a>
+    <a href="#about"><strong>2020</strong>Year established</a>
+  </div>
+</section>
+<section id="profile" class="profile wrap block">
+  <div class="overview">
+    <div class="profile-copy" data-rise>
+      <p class="tag">Company profile</p>
+      <h2>Power Bolt<br>Engineering<em>.</em></h2>
+      <p class="profile-lead">We design and install solar power and battery storage systems across Myanmar, from family homes to <span>multi-megawatt</span> industrial sites.</p>
+      <p>Our team also provides mechanical and electrical engineering, system monitoring and maintenance.</p>
+    </div>
+    <figure class="products" data-rise>
+      <img src="assets/products.webp" alt="SOLEVO lithium battery, solar panel and Growatt inverter" width="1005" height="670" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section id="about" class="wrap block">
+  <div class="company">
+    <div data-rise><p class="tag">About Power Bolt</p><h2>Built in Myanmar<em>.</em></h2>
+      <ol class="milestones">
+  <li><strong>2020</strong><p>We started with residential solar, helping families cope with unreliable power.</p></li>
+  <li><strong>2024</strong><p>Power Bolt Engineering Company Limited was registered in Myanmar.</p></li>
+  <li><strong>Today</strong><p>Our teams in Yangon, Mandalay and Taunggyi design, install and look after energy systems for homes, businesses and communities.</p></li>
+</ol>
+    </div>
+    <figure class="staff" data-rise><img src="assets/staff.webp" width="858" height="573" loading="lazy" alt="The Power Bolt team outside the company office"><figcaption>Power Bolt Engineering Company Limited</figcaption></figure>
+  </div>
+    <div id="purpose" aria-label="Vision and mission" role="group">
+    <article data-scene>
+      <figure><img src="assets/field.webp" alt="Power Bolt installers positioning a solar panel on a rooftop" width="563" height="739" loading="lazy"></figure>
+      <div><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M4 32H44M9 38H31M17 44H25M5 25H9M39 25H43M24 5V10M10 11L14 15M38 11L34 15"/><path pathLength="1" d="M12 31A13 13 0 1 1 36 31Z"/></svg><h3>Our vision</h3>
+        <p>To be Myanmar’s most trusted energy solutions company, known for excellence in solar energy, power systems and engineering services.</p>
+      </div>
+    </article>
+    <article data-scene>
+      <figure><img src="assets/exhibition.webp" alt="Visitors exploring energy systems with the Power Bolt team at an exhibition" width="868" height="651" loading="lazy"></figure>
+      <div><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M24 3V9M24 39V45M3 24H9M39 24H45M42 24A18 18 0 1 1 6 24A18 18 0 1 1 42 24Z"/><path pathLength="1" d="M34 14L27 27L14 34L21 21ZM21 21L27 27"/></svg><h3>Our mission</h3>
+        <p>To give homes, businesses and communities reliable, high-quality power through innovation, engineering expertise and trusted partnerships.</p>
+      </div>
+    </article>
+  </div>
+  <div class="principles" id="values">
+    <h3>Our core values<em>.</em></h3>
+    <div class="values">
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M16 19A7 7 0 1 0 16 5A7 7 0 1 0 16 19ZM4 39V34Q4 24 16 24Q20 24 22 25M4 39H21"/><path pathLength="1" d="M34 40L25 31C18 23 29 16 34 23C39 16 50 23 43 31Z"/></svg><div><h4>Customers first</h4><p>We listen to what each customer needs and stay involved after installation.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M24 4Q14 10 7 10V22C7 33 16 40 24 44C32 40 41 33 41 22V10Q34 10 24 4Z"/><path pathLength="1" d="M16 23L22 29L33 17"/></svg><div><h4>Quality &amp; reliability</h4><p>We choose equipment that can perform consistently in the conditions at each site.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M20 41H8V5H28L36 13V18M28 5V14H36M14 14H20M14 21H22M14 28H17"/><path pathLength="1" d="M39 30A8 8 0 1 1 23 30A8 8 0 1 1 39 30ZM37 36L44 43"/></svg><div><h4>Integrity &amp; transparency</h4><p>We explain our recommendations clearly and conduct business honestly and ethically.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M18 35C18 29 11 28 11 19A13 13 0 1 1 37 19C37 28 30 29 30 35ZM18 40H30M22 44H26M6 7L9 10M42 7L39 10M3 21H6M42 21H45"/><path pathLength="1" d="M26 12L19 21H28L22 29"/></svg><div><h4>Clean energy innovation</h4><p>We adopt new technologies that make solar power more efficient and practical.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M10 34C3 17 19 9 40 6C43 29 35 43 14 38M5 44Q17 29 32 17"/><path pathLength="1" d="M17 22V30H27M26 15V22H32"/></svg><div><h4>Sustainability</h4><p>We use renewable energy and responsible engineering practices to reduce environmental impact.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M4 23L14 15L24 23L34 15L44 23M7 21V38H41V21M14 38V30H20V38M28 38V30H34V38M3 42H45"/><path pathLength="1" d="M18 12A6 6 0 0 1 30 12M24 2V4M13 7L15 8M35 7L33 8"/></svg><div><h4>Community empowerment</h4><p>We help more communities gain access to dependable power.</p></div></article>
+    </div>
+  </div>
+
+  <div class="leadership" id="leadership">
+    <h3>Leadership</h3>
+    <div class="leaders" data-stagger>
+      <figure><div><img src="assets/zwe.webp" width="322" height="482" alt="Zwe Htet Zaw" loading="lazy"></div><figcaption><strong>Zwe Htet Zaw</strong>Managing Director &amp; Co-Founder</figcaption></figure>
+      <figure><div><img src="assets/sein.webp" width="263" height="229" alt="Sein Bo Win" loading="lazy"></div><figcaption><strong>Sein Bo Win</strong>Chief Executive Officer</figcaption></figure>
+      <figure><div><img src="assets/ye.webp" width="189" height="301" alt="Ye Htet Zaw" loading="lazy"></div><figcaption><strong>Ye Htet Zaw</strong>Director</figcaption></figure>
+    </div>
+  </div>
+    <div id="organization" aria-labelledby="team-heading" role="group">
+    <div class="people-intro">
+      <h3 id="team-heading">Team structure<em>.</em></h3>
+      <figure data-scene>
+        <img src="assets/workshop.webp" alt="Power Bolt staff at a technical workshop" width="469" height="313" loading="lazy">
+        <figcaption><strong>21</strong> <span>people across<br>six functions</span></figcaption>
+      </figure>
+    </div>
+    <div class="organisation-chart" data-scene role="group" aria-label="Organisational chart">
+      <div class="officer principal">
+        <strong>Managing Director</strong>
+      </div>
+      <div class="officers" role="group" aria-label="Director and CEO under the Managing Director">
+        <div class="officer"><strong>Director</strong></div>
+        <div class="officer"><strong>Chief Executive Officer (CEO)</strong></div>
+      </div>
+      <h4 id="functions-heading">Our teams</h4>
+      <ul class="departments" aria-labelledby="functions-heading">
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M6 5V41H43M13 31L23 20L29 24L41 10"/><path pathLength="1" d="M29 10H41V22"/></svg><span>Management &amp; business development</span></li>
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M7 5H26M7 5V41H41V23M14 34V22M14 34H26M14 11H18M14 16H18"/><path pathLength="1" d="M21 26L23 18L37 4L44 11L30 25L21 26ZM33 8L40 15"/></svg><span>Engineering &amp; system design</span></li>
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M28 8Q34 3 41 7L33 15L34 20L39 21L44 16Q46 29 31 30L17 44L7 34L22 20Q21 13 28 8Z"/><path pathLength="1" d="M11 34L17 40M15 32L19 36"/></svg><span>Installation &amp; field operations</span></li>
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M6 27V23A18 18 0 0 1 42 23V32Q42 42 29 42H23M12 32H8Q5 32 5 29V23H12ZM36 23H43V29Q43 32 40 32H36Z"/><path pathLength="1" d="M18 25L23 30L31 19"/></svg><span>Technical support &amp; after-sales</span></li>
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M17 8H8V42H40V8H31M17 5H31V13H17Z"/><path pathLength="1" d="M15 26L21 32L33 20"/></svg><span>Project management</span></li>
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M6 8H42V34H25L15 42V34H6Z"/><path pathLength="1" d="M14 17H34M14 25H27"/></svg><span>Sales &amp; customer relations</span></li>
+      </ul>
+    </div>
+  </div>
+
+</section>
+<section id="awards" class="awards">
+  <div class="wrap block">
+    <div class="title" data-rise>
+      <div><p class="tag"><svg class="ico" aria-hidden="true"><use href="#medal"/></svg> Recognition · 2026</p><h2>Awards &amp; honours<em>.</em></h2></div>
+      <p>Power Bolt Engineering and director Ye Htet Zaw were recognised at the Asia SME 100 Awards 2026 with the Business Excellence Award and Asia Rising Star Business of the Year.</p>
+    </div>
+    <div class="accolades" data-stagger><article><a class="award-photo" href="assets/sme.webp" aria-label="View Asia Best Choice SME of the Year"><img loading="lazy" width="280" height="180" alt="Asia Best Choice SME of the Year 2026" src="assets/sme.webp"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Asia SME 100 · 2026</small><h3>Asia Best Choice SME of the Year</h3><p>The plaque recognises business excellence and growth in the region.</p></article>
+<article><a class="award-photo" href="assets/enterprise.webp" aria-label="View Asia Enterprise Excellence Brand of the Year"><img loading="lazy" width="280" height="180" alt="Asia Enterprise Excellence Brand of the Year 2026" src="assets/enterprise.webp"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Asia SME 100 · 2026</small><h3>Asia Enterprise Excellence Brand of the Year</h3><p>Brand recognition at the Business Excellence Summit.</p></article>
+<article><a class="award-photo" href="assets/rising.webp" aria-label="View Asia Rising Star Business of the Year"><img loading="lazy" width="280" height="180" alt="Asia Rising Star Business of the Year 2026" src="assets/rising.webp"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Regional recognition · 2026</small><h3>Asia Rising Star Business of the Year</h3><p>A trophy recognising the growth of Power Bolt and the work of its team.</p></article>
+<article><a class="award-photo" href="assets/visionary.webp" aria-label="View ASEAN Outstanding Visionary Leader of the Year"><img loading="lazy" width="280" height="180" alt="ASEAN Outstanding Visionary Leader of the Year 2026" src="assets/visionary.webp"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Phnom Penh · 2026</small><h3>ASEAN Outstanding Visionary Leader of the Year</h3><p>Recognition for director Ye Htet Zaw’s leadership and innovation in engineering.</p></article></div>
+  </div>
+</section>
+<section id="projects" class="projects">
+  <div class="wrap project-canvas story">
+  <div class="story-opening">
+    <div><p class="tag">Projects</p><h2>Under the same <em>sun.</em></h2></div>
+    <p class="project-intro">Our teams work across Myanmar on residential, commercial, industrial, NGO and institutional projects.</p>
+  </div>
+  <div class="sun-road" data-scene>
+    <svg viewBox="0 0 560 106" aria-hidden="true" fill="none">
+      <path d="M0 96H560M0 90L50 76 88 88 138 58 191 83 211 80 240 96M328 96L389 69 419 78 470 51 494 65 508 62 560 83" stroke="#bdbdbd" stroke-width="1"/>
+      <path pathLength="1" class="route" d="M22 96Q280 -60 538 96" stroke="#d85609" stroke-width="1.4"/>
+      <g fill="#b34400"><circle cx="22" cy="96" r="4"/><circle cx="538" cy="96" r="4"/></g>
+      <g class="day-sun"><circle r="16" fill="#ffffff" stroke="#ff9855"/><circle r="12" fill="#ff7624"/></g>
+    </svg>
+  </div>
+  <div class="essays">
+    <div class="passage" data-scene>
+      <figure><img src="assets/installation.webp" alt="Power Bolt installers positioning panels on a blue roof" loading="lazy" width="623" height="467"><figcaption><i>01</i> Rooftop installation</figcaption></figure>
+      <div><h3>On the roof</h3><p>Our installation team positions the panels on a metal roof. The layout begins with a site survey and an assessment of the space available.</p></div>
+    </div>
+    <div class="passage" data-scene>
+      <figure><img src="assets/roof.webp" alt="Solar array raised on a steel frame" loading="lazy" width="396" height="198"><figcaption><i>02</i> Elevated solar array</figcaption></figure>
+      <div><h3>Above the roofline</h3><p>A raised steel frame carries this array above the existing roof. Mounting systems are part of our equipment portfolio.</p></div>
+    </div>
+    <div class="passage" data-scene>
+      <figure><img src="assets/greenroof.webp" alt="Panels on both sides of a pitched green roof" loading="lazy" width="492" height="492"><figcaption><i>03</i> Pitched roof system</figcaption></figure>
+      <div><h3>Following the slope</h3><p>On this building, solar panels follow both sides of the pitched roof. The installation below shows a different approach on a single-storey building.</p>
+        <figure class="inset-roof"><img src="assets/business.webp" alt="Solar panels above a single-storey building" loading="lazy" width="336" height="189"><figcaption><i>04</i> Roof-mounted panels</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="reference-band"><div id="featured">
+  <div class="reference-title">
+    <h3>Featured projects<em>.</em></h3>
+    <a class="plain accent" href="#contact">Discuss a similar project</a>
+  </div>
+  <div class="project-pair">
+    <article data-scene>
+      <div class="project-mark"><img src="assets/unhabitat.png" alt="" width="144" height="96" loading="lazy"></div>
+      <div><p class="sector">Institutional</p><h4>UN-Habitat</h4><p>Solar installations meeting international standards.</p></div>
+    </article>
+    <article data-scene>
+      <div class="project-mark"><img src="assets/mam.png" alt="" width="116" height="78" loading="lazy"></div>
+      <div><p class="sector">Healthcare</p><h4>Medical Action Myanmar</h4><p>Reliable solar power systems for healthcare facilities.</p></div>
+    </article>
+  </div>
+  <div class="programmes" id="programmes">
+    <h3>Programmes<em>.</em></h3>
+    <div class="project-pair">
+      <article data-scene>
+        <svg viewBox="0 0 164 108" class="programme-art" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <g class="sun-disc"><circle cx="108" cy="39" r="23" fill="var(--orange)" stroke="none"/><path d="M108 6V1M131 16L136 11M141 38H149M84 16L79 11M132 62L138 68"/></g>
+          <path d="M7 96H157M22 96V78M80 96V78M55 96V88M119 96V78M32 96V85H42V96M7 78L34 36H140L113 78Z" fill="var(--paper)"/>
+          <path d="M34 36L8 78H114L140 36Z" fill="var(--orange)" fill-opacity=".2"/>
+          <path d="M60 36L34 78M87 36L61 78M113 36L87 78M21 57H127M140 36L155 78H114M147 78V96"/>
+          <path class="ink-line" pathLength="1" d="M9 77L35 36H140L155 77"/>
+        </svg>
+        <h4>Solar Installation Business Development</h4>
+      </article>
+      <article data-scene>
+        <svg viewBox="0 0 164 108" class="programme-art" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <g class="sun-disc"><circle cx="40" cy="48" r="28" fill="var(--orange)" fill-opacity=".45" stroke="none"/></g>
+          <path d="M6 96H158M13 96V72L34 54L55 72V96M27 96V79H39V96M68 96V51H95V96M76 61H87M76 71H87M76 81H87M106 96V67L129 56V67L151 56V96M114 79H122M132 79H140"/>
+          <path class="ink-line" pathLength="1" d="M18 44Q42 9 79 25T146 11"/>
+          <g fill="var(--orange)"><circle cx="18" cy="44" r="5"/><circle cx="79" cy="25" r="5"/><circle cx="146" cy="11" r="5"/></g>
+        </svg>
+        <h4>Market Expansion Program <span>— VSDP Phase III</span></h4>
+      </article>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+  <div class="wrap partner-group">
+    <h3 class="clients-head" id="partners">Clients &amp; partners</h3>
+    <div class="client-marks marks" data-stagger><div><img class="swisscontact" alt="" src="assets/swisscontact.png" loading="lazy" width="114" height="58"><span>Swisscontact</span></div>
+<div><img class="unhabitat" alt="" src="assets/unhabitat.png" loading="lazy" width="114" height="58"><span>UN-Habitat</span></div>
+<div><img class="drface" alt="" src="assets/drface.png" loading="lazy" width="114" height="58"><span>Dr.Face</span></div>
+<div><img class="medicare" alt="" src="assets/medicare.png" loading="lazy" width="114" height="58"><span>Medicare</span></div>
+<div><img class="mam" alt="" src="assets/mam.png" loading="lazy" width="114" height="58"><span>Medical Action Myanmar</span></div>
+<div><img class="malteser" alt="" src="assets/malteser.png" loading="lazy" width="114" height="58"><span>Malteser International</span></div></div>
+  </div>
+</section>
+<section class="block wrap" id="solutions">
+  <div class="title" data-rise>
+    <div><p class="tag">Solar solutions</p><h2>What do you need<br>to power<em>?</em></h2></div>
+    <p>Every design starts with your daily power use, the space available and the equipment you need during an outage.</p>
+  </div>
+  <div class="ranges" data-stagger>
+    <article id="residential"><svg class="ico" aria-hidden="true"><use href="#house"/></svg> <h3>Residential</h3><strong>1–20 kW</strong><p>Keep home essentials running, from lights and fans to a water pump.</p></article>
+    <article id="commercial"><svg class="ico" aria-hidden="true"><use href="#shop"/></svg> <h3>Commercial</h3><strong>20–200 kW</strong><p>Match solar production to the opening hours of your shop, office or clinic.</p></article>
+    <article id="industrial"><svg class="ico" aria-hidden="true"><use href="#plant"/></svg> <h3>Industrial</h3><strong>200 kW–2.5 MW+</strong><p>Plan around production shifts, motors, critical loads and existing generators.</p></article>
+  </div>
+    <div id="services">
+    <div class="service-intro">
+      <h3>Industry focus<br>&amp; services<em>.</em></h3>
+      <div class="equipment" data-scene>
+        <figure><img src="assets/battery.webp" alt="A modular battery stack beside wall-mounted power equipment" width="308" height="352" loading="lazy"><figcaption>Battery storage</figcaption></figure>
+        <figure><img src="assets/inverter.webp" alt="A solar inverter installed on a metal frame" width="535" height="401" loading="lazy"><figcaption>Solar inverter</figcaption></figure>
+      </div>
+    </div>
+    <div class="capabilities">
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M8 21H40L45 38H3ZM19 21L17 38M29 21L31 38M6 29H42M24 38V44M16 44H32"/><path pathLength="1" d="M17 15A7 7 0 0 1 31 15M24 2V4M12 6L14 8M36 6L34 8"/></svg><div><h4>Solar energy systems</h4><p>We design on-grid and off-grid systems for homes, businesses and industrial sites. We plan panel placement, mounting, inverter selection and connections.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M10 10H38V43H10ZM19 10V4H29V10M14 37H16M32 37H34"/><path pathLength="1" d="M26 16L18 27H29L22 36"/></svg><div><h4>Battery storage &amp; backup</h4><p>Our battery energy storage systems (BESS) store surplus solar power in lithium-ion batteries. We size them for your essential circuits and the hours of backup you need.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M19 13L10 30M29 13L38 30M15 37H33M4 32H14V42H4ZM34 32H44V42H34ZM19 5H29V15H19Z"/><path pathLength="1" d="M25 19L19 26H28L23 33"/></svg><div><h4>Hybrid power systems</h4><p>We integrate solar panels, batteries, the grid and your generator so they can work together as demand changes.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M6 8H42V41H6ZM6 16H42M12 12H14M19 12H21M26 12H28M13 24V32M35 24V32"/><path pathLength="1" d="M26 21L20 29H28L23 36"/></svg><div><h4>Mechanical &amp; electrical engineering</h4><p>Our M&amp;E services cover electrical design, power distribution, lighting installation, generator integration and energy efficiency in buildings.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M4 7H44V35H4ZM24 35V42M15 42H33"/><path pathLength="1" d="M9 25H16L21 15L27 29L32 20H39"/></svg><div><h4>Energy management &amp; maintenance</h4><p>Smart monitoring helps you see where you can reduce energy costs. We check battery health, troubleshoot faults and plan upgrades.</p></div></article>
+      <a class="plain accent" href="#contact">Talk through your site</a>
+    </div>
+  </div>
+
+</section>
+<section id="process" class="process">
+  <div class="wrap block">
+    <p class="tag">Our process</p>
+    <h2 data-rise>From survey to support<em>.</em></h2>
+    <ol class="sequence" data-stagger>
+      <li><span>01</span><h3>Site survey</h3><p>We assess energy use on site and calculate the electrical load of your equipment.</p><img src="assets/survey.webp" alt="Engineers looking at site drawings" loading="lazy" width="620" height="465"></li>
+      <li><span>02</span><h3>System design</h3><p>We size the solar array, batteries and inverter, then plan the electrical layout for efficiency and long-term performance.</p><img src="assets/planning.webp" alt="Planning a system layout" loading="lazy" width="649" height="433"></li>
+      <li><span>03</span><h3>Installation</h3><p>We fit panels, integrate battery storage and set up grid connections following international safety and engineering standards.</p><img src="assets/lift.webp" alt="Installation team lifting a panel" loading="lazy" width="468" height="702"></li>
+      <li><span>04</span><h3>After-sales care</h3><p>We monitor performance, manage battery health, troubleshoot faults and upgrade your system as demand grows.</p><img src="assets/support.webp" alt="Team inspecting inverter connections" loading="lazy" width="476" height="317"></li>
+    </ol>
+  </div>
+</section>
+<section id="technology" class="technology">
+  <div class="wrap block">
+    <div class="title" data-rise><div><p class="tag">Technology partners</p><h2>Equipment brands<em>.</em></h2></div>
+      <p>We match panels, inverters and batteries to each site. Our portfolio also includes mounting systems, charge controllers and our own SOLEVO product line.</p></div>
+    <div class="catalog" data-stagger>
+      <div><h3>Solar panels</h3><div class="marks"><div><img class="jinko" alt="" src="assets/jinko.png" loading="lazy" width="114" height="58"><span>JinkoSolar</span></div>
+<div><img class="prime" alt="" src="assets/prime.png" loading="lazy" width="114" height="58"><span>Prime</span></div></div></div>
+      <div><h3>Inverters</h3><div class="marks"><div><img class="growatt" alt="" src="assets/growatt.png" loading="lazy" width="114" height="58"><span>Growatt</span></div>
+<div><img class="deye" alt="" src="assets/deye.png" loading="lazy" width="114" height="58"><span>Deye</span></div>
+<div><img class="must" alt="" src="assets/must.png" loading="lazy" width="114" height="58"><span>MUST</span></div>
+<div><img class="huawei" alt="" src="assets/huawei.png" loading="lazy" width="114" height="58"><span>Huawei</span></div>
+<div><img class="auxsol" alt="" src="assets/auxsol.png" loading="lazy" width="114" height="58"><span>AUXSOL</span></div>
+<div><img class="roman" alt="" src="assets/roman.png" loading="lazy" width="114" height="58"><span>Roman</span></div></div></div>
+      <div><h3>Batteries</h3><div class="marks"><div><img class="okaya" alt="" src="assets/okaya.png" loading="lazy" width="114" height="58"><span>Okaya</span></div>
+<div><img class="solevo" alt="" src="assets/solevo.png" loading="lazy" width="114" height="58"><span>SOLEVO</span></div></div></div>
+    </div>
+  </div>
+</section>
+<section class="wrap block portfolio" id="portfolio">
+  <div class="title" data-rise>
+    <div><p class="tag">Product portfolio</p><h2>Inside the system<em>.</em></h2></div>
+    <p>We source equipment from global Tier-1 brands and develop our own SOLEVO range. Components undergo quality checks for durability in different environments.</p>
+  </div>
+  <div class="portfolio-grid">
+    <div class="product-list" data-stagger>
+      <h3>Tier-1 solar panels</h3><h3>Solar inverters</h3><h3>Mounting systems</h3><h3>Lithium batteries</h3><h3>Charge controllers</h3><h3>SOLEVO <small>Our own energy product line</small></h3>
+    </div>
+    <div class="expo" data-rise><img src="assets/showroom.webp" alt="Power Bolt equipment display with inverters and battery cabinets" loading="lazy" width="960" height="720"><img src="assets/exhibition.webp" alt="Visitors at Power Bolt’s energy exhibition stand" loading="lazy" width="868" height="651"></div>
+  </div>
+</section>
+
+<section id="strengths" class="strengths">
+  <div class="wrap block">
+    <div><p class="tag">Why Power Bolt</p><h2>Beyond installation<em>.</em></h2>
+      <p>We work with equipment partners to provide quality components, reliable performance and warranty support.</p></div>
+    <ul data-stagger><li>1,200+ installations</li><li>Engineering-led design</li><li>Tier-1 global partners</li><li>Nationwide operations</li><li>Our SOLEVO range</li><li>After-sales support</li></ul>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap block contact-grid">
+    <div data-rise>
+      <p class="tag">Contact us</p><h2>Tell us about<br>your site<em>.</em></h2>
+      <p>Where is your site, what needs to stay on and how long do you need backup power?</p>
+      <div class="contact-actions" role="group" aria-label="Contact Power Bolt Engineering">
+        <a class="contact-action contact-phone" href="tel:+959782405066">
+          <svg class="ico" aria-hidden="true"><use href="#phone"/></svg> <span><small>Call us</small><b>09 782 405 066</b></span>
+        </a>
+        <button type="button" class="contact-action contact-email" data-copy="email">
+          <svg class="ico" aria-hidden="true"><use href="#envelope"/></svg> <span><small>Copy email</small><b>powerboltengineering@gmail.com</b></span> <svg class="ico" aria-hidden="true"><use href="#duplicate"/></svg>
+        </button>
+        <a class="contact-action facebook-link" href="https://www.facebook.com/powerboltengineer/" target="_blank" rel="noopener noreferrer" aria-label="Visit Power Bolt Engineering on Facebook, @powerboltengineer (opens in a new tab)">
+          <svg class="ico" aria-hidden="true"><use href="#facebook"/></svg> <span><small>Visit Facebook</small><b>@powerboltengineer</b></span>
+        </a>
+        <div class="copy-feedback">
+          <span role="status" aria-live="polite" aria-atomic="true"></span>
+          <input type="text" readonly aria-label="Select and copy" hidden>
+        </div>
+      </div>
+    </div>
+    <div class="offices" data-stagger>
+      <article><h3><svg class="ico" aria-hidden="true"><use href="#pin"/></svg> Yangon <small>Head office</small></h3><address>No. 1182, U Wi Sa Ra Road, Ward 42, Yangon, Myanmar</address></article>
+      <article><h3><svg class="ico" aria-hidden="true"><use href="#pin"/></svg> Mandalay</h3><address>33-33B, 65th Street, Mandalay</address></article>
+      <article><h3><svg class="ico" aria-hidden="true"><use href="#pin"/></svg> Taunggyi</h3><address>San Pan Road, Pyidawtha Ward, Ko Ju Building No. 16, Taunggyi</address></article>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">
+  <a class="brand" href="#home"><img src="assets/power-bolt.png" alt="Power Bolt Engineering home" width="740" height="120" loading="lazy"></a>
+  <small>© 2026 Power Bolt Engineering Company Limited</small>
+  <a class="plain" href="#home">Back to top</a>
+</div></footer>
+<dialog aria-labelledby="caption"><button aria-label="Close photograph" class="round"><svg class="ico" aria-hidden="true"><use href="#close"/></svg></button><img alt=""><p id="caption"></p></dialog>
+</body></html>

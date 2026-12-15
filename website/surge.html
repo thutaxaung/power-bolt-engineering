@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="en" data-design="surge">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Power Bolt Engineering | Solar, storage &amp; electrical systems in Myanmar</title>
+  <meta name="description" content="Explore solar power, battery backup and electrical engineering for homes, businesses and industrial sites in Myanmar. Meet the Power Bolt team in Yangon, Mandalay and Taunggyi.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+  <style>.brand img{filter:url(#white-mark)}</style>
+  <script src="showcase.js" defer></script>
+<style>
+header{--header:#fff;background:var(--header);color:var(--ink)}
+header .bar{border-color:var(--rule)}
+header .brand img{filter:url(#ink-mark)}
+:root{--radius:24px;--ink:#1f1f1f}
+.surge{padding-top:var(--head);overflow:clip;background:linear-gradient(#fff 53%,#f6f6f6)}
+.wave-grid{display:grid;grid-template-columns:49% 51%;align-items:center;min-height:clamp(520px,43vw,770px);padding-block:clamp(38px,3.5vw,70px)}
+.wave-story{position:relative;z-index:1}
+.surge .kicker{font-size:clamp(.73rem,.95vw,1rem);letter-spacing:.105em}
+.surge h1{font-size:clamp(3.1rem,7.07vw,7.55rem);letter-spacing:-.039em;line-height:.99;font-weight:610;margin-left:-.046em}
+.surge .lead{max-width:24em}
+.wave-actions{display:flex;gap:clamp(16px,2vw,35px);flex-wrap:wrap;align-items:center}
+.wave-actions .cta{background:#222;color:white}
+.wave-actions .plain{text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--orange);text-decoration-thickness:2px}
+.array-art{width:118%;margin-left:-7%;transform:rotate(-6deg);pointer-events:none}
+.cell-wave{width:100%;display:block;overflow:visible}
+.surge.in-frame .cell-wave g{animation:crest 1.55s var(--ease) var(--lag) backwards}
+.surge.in-frame .wave-story{animation:wave-in .71s var(--ease) backwards}
+@keyframes crest{0%{transform:translateY(38px);opacity:.35}38%{transform:translateY(-23px);opacity:1}70%{transform:translateY(5px)}100%{transform:translateY(0)}}
+@keyframes wave-in{from{opacity:.2;transform:translateX(-18px)}}
+@media(max-width:930px){.surge .lead{max-width:22em}.array-art{width:122%}.wave-grid{min-height:450px}.wave-actions .cta{padding:14px 20px}}
+@media(max-width:740px){
+ .wave-grid{grid-template-columns:1fr;padding:38px 0 8px;gap:6px}
+ .wave-story{text-align:center}.surge .kicker,.wave-actions{justify-content:center}
+ .surge .lead{margin:16px auto 21px;max-width:29em;font-size:1rem}
+ .surge h1{font-size:clamp(2.85rem,13.8vw,5.35rem)}
+ .array-art{width:min(100%,415px);margin:-2% auto 0}
+ .wave-actions a{font-size:.92rem}.surge .kicker{margin-bottom:14px}
+}
+@media(max-width:360px){.wave-actions .cta{padding-inline:14px}.wave-actions{gap:12px}}
+@media(min-width:1040px) and (max-height:780px){
+ .wave-grid{padding-block:22px;min-height:460px}
+ .array-art{width:min(112%,715px);margin-inline:auto}
+ .surge h1{font-size:min(6.65vw,94px)}.surge .lead{font-size:1.1rem}
+}
+
+.surge-projects #featured{margin-top:var(--pad)}
+.array-wall{display:grid;grid-template-columns:1fr 1.35fr 1.2fr 1fr;gap:clamp(10px,1.35vw,24px);align-items:start}
+.array-wall figure{position:relative;overflow:hidden;border-radius:var(--radius);aspect-ratio:.8;background:var(--wash)}
+.array-wall figure:first-child{margin-top:30%}.array-wall figure:nth-child(3){margin-top:19%}.array-wall figure:nth-child(4){margin-top:10%}
+.array-wall figcaption{position:absolute;bottom:0;width:100%;padding:40px 8% 7%;color:#fff;font-weight:600;background:linear-gradient(transparent,#111d)}
+.array-wall.in-frame figure{animation:bank-rise 1s var(--ease) calc(var(--i)*.15s) backwards}
+@keyframes bank-rise{from{transform:translateY(36px) scale(.98);opacity:.15}}
+@media(max-width:740px){.array-wall{grid-template-columns:1fr 1fr;gap:12px}.array-wall figure{border-radius:14px}.array-wall figure:first-child,.array-wall figure:nth-child(3){margin:0}.array-wall figure:nth-child(even){top:20px;margin:0}.array-wall figcaption{font-size:.82rem}}
+
+/* Shared reading scale and drawings */
+:root{--detail-gap:clamp(52px,6.4vw,114px);--pict:var(--orange);--paper:var(--wash);--soft:color-mix(in srgb,var(--orange) 13%,var(--base))}
+#purpose,#services,#values,#programmes,#featured,#organization{scroll-margin-top:clamp(16px,2.3vw,38px)}
+#services,#purpose,#organization{margin-top:var(--detail-gap)}
+:is(#purpose,#services,#values,#featured,#organization) :is(article,div,figure,h4,p,span){min-width:0}
+:is(#services,#values,#featured,#organization) h3{font-size:clamp(1.92rem,3.1vw,3.42rem);line-height:1.07;letter-spacing:-.024em}
+:is(.capabilities,.values,.project-pair) h4{font-size:clamp(1.23rem,1.62vw,1.86rem);line-height:1.2;letter-spacing:-.02em}
+:is(.capabilities,.values,.project-pair) h4+p{margin-top:9px;font-size:clamp(1rem,1.06vw,1.14rem);line-height:1.57}
+.emblem{width:54px;display:block;aspect-ratio:1;flex:none;color:var(--ink)}
+.emblem path+path,.ink-line{stroke:var(--pict);stroke-width:3;stroke-dasharray:1 1}
+.in-frame .emblem path+path,.in-frame .ink-line{animation:detail-trace .95s ease-out var(--lag,0s) backwards}
+@keyframes detail-trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes detail-show{from{transform:translateY(9px);opacity:.58}to{transform:none;opacity:1}}
+@keyframes detail-bloom{from{transform:scale(.78);opacity:.3}to{transform:scale(1);opacity:1}}
+@keyframes detail-panel{from{transform:scale(1.055)}to{transform:scale(1)}}
+@keyframes detail-span{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* Purpose and principles */
+#purpose,.project-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,3.3vw,64px)}
+#purpose figure,.equipment figure,.people-intro figure{overflow:hidden;border-radius:var(--radius)}
+#purpose img,.equipment img,.people-intro img{width:100%;object-fit:cover}
+#purpose img{aspect-ratio:2;object-position:50% 62%}
+#purpose article:first-child img{object-position:50% 81%}
+#purpose .in-frame img,.equipment.in-frame img{animation:detail-panel 1.3s var(--ease) backwards}
+#purpose article>div{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:14px 17px;margin-top:25px}
+#purpose h3{font-size:clamp(1.65rem,2.5vw,3rem)}
+#purpose p{grid-column:1/-1;font-size:clamp(1.11rem,1.45vw,1.64rem);line-height:1.48;letter-spacing:-.015em;max-width:44em}
+#purpose .emblem{width:43px}
+#values .values{gap:clamp(18px,2vw,36px) 4%}
+.values article{border-top:1px solid var(--rule);padding:clamp(22px,2.5vw,41px) 0 6px}
+.values .emblem{margin-bottom:23px}
+.values article:nth-child(3n+2){--lag:.1s}
+.values article:nth-child(3n){--lag:.2s}
+.values .in-frame .emblem{animation:detail-bloom .63s var(--ease) var(--lag,0s) backwards}
+
+/* Shared leadership, then the functions as a single group */
+#organization,#services{display:grid;align-items:center;grid-template-columns:36% minmax(0,1fr);gap:6%}
+.people-intro figure{margin-top:28px}
+.people-intro img{aspect-ratio:1.5}
+.people-intro figcaption{display:flex;gap:20px;align-items:center;background:var(--night);color:#fff;line-height:1.25;padding:20px 7%;font-weight:520}
+.people-intro figcaption strong{font-size:clamp(3.5rem,6.4vw,6.7rem);line-height:1;color:var(--orange);letter-spacing:-.028em}
+.people-intro .in-frame strong{animation:detail-show .75s var(--ease)}
+.organisation-chart{--joint:clamp(32px,3vw,50px);--branch:var(--pict)}
+.officer{position:relative;text-align:center;line-height:1.35;display:grid;align-content:center;background:var(--wash);padding:16px 10px;border-radius:calc(var(--radius) * .68);gap:4px}
+.officer strong{font-size:clamp(1.04rem,1.32vw,1.5rem);letter-spacing:-.02em;font-weight:640;text-wrap:balance;overflow-wrap:anywhere}
+.principal{margin:auto;width:min(86%,345px);background:var(--panel);color:#fff}
+.principal strong{font-size:clamp(1.18rem,1.53vw,1.65rem)}
+.officers{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding-block:var(--joint);background:linear-gradient(var(--branch),var(--branch)) center bottom / 2px calc(var(--joint)*.5 + 1px) no-repeat}
+.officers .officer{margin-inline:3%}
+.principal:after,.officers:before,.officers .officer:before{content:"";position:absolute;background:var(--branch);height:calc(var(--joint) * .5 + 1px);width:2px;left:calc(50% - 1px);top:100%}
+.officers:before{top:calc(var(--joint) * .5);height:2px;left:25%;width:50%}
+.officers .officer:before{top:auto;bottom:100%}
+.officers:after{content:"";position:absolute;left:calc(25% - 1px);right:calc(25% - 1px);bottom:calc(var(--joint) * .5);height:calc(var(--joint) * .5);border:2px solid var(--branch);border-top:0;box-sizing:border-box}
+.organisation-chart.in-frame .officers:before{animation:detail-span .47s var(--ease) backwards}
+.organisation-chart h4{display:flex;align-items:center;gap:16px;margin:8px 0 12px;color:var(--accent);font:690 .79rem/1.5 DM,Arial,sans-serif;text-transform:uppercase;letter-spacing:.13em}
+.organisation-chart h4:before,.organisation-chart h4:after{content:"";height:1px;background:var(--rule);flex:1}
+.departments{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%}
+.departments li{display:flex;align-items:center;gap:15px;padding:14px 0;font-size:clamp(.97rem,1.12vw,1.21rem);line-height:1.33;font-weight:530;text-wrap:pretty}
+.departments li:nth-child(n+3){border-top:1px solid var(--rule)}
+.departments .emblem{width:32px}
+.departments li:nth-child(n+3){--lag:.15s}
+.departments li:nth-child(n+5){--lag:.3s}
+
+/* Services are readable without opening anything */
+#services{align-items:start;grid-template-columns:39% minmax(0,1fr);gap:7%}
+.service-intro h3{margin-bottom:32px}
+.equipment{display:grid;grid-template-columns:1.1fr .9fr;align-items:start;gap:12px}
+.equipment figure{background:var(--wash)}
+.equipment img{aspect-ratio:.8}
+.equipment figure+figure{margin-top:22%}
+.equipment figure+figure img{aspect-ratio:.94}
+.equipment figcaption{font-size:.88rem;color:var(--muted);padding:11px 12px;font-weight:560;text-align:center}
+.capabilities article{display:grid;grid-template-columns:auto 1fr;gap:clamp(16px,2vw,34px);padding-block:24px;border-top:1px solid var(--rule)}
+.capabilities article:first-child{padding-top:0;border-top:0}
+.capabilities .emblem{width:clamp(43px,4.4vw,78px)}
+.capabilities .accent{margin-top:0}
+.capabilities .in-frame .emblem{animation:detail-show .55s var(--ease) backwards}
+@media(min-width:961px) and (min-height:760px){.service-intro{position:sticky;top:calc(var(--head) + 34px)}}
+
+/* Named projects and programmes */
+.reference-title{display:flex;justify-content:space-between;align-items:center;gap:12px 22px;flex-wrap:wrap;margin-bottom:26px}
+.reference-title .plain{margin:0}
+.project-pair{gap:clamp(16px,2vw,34px)}
+.project-pair>article{display:flex;align-items:center;padding:clamp(21px,2.5vw,44px);gap:clamp(18px,2.1vw,42px);border-radius:var(--radius);background:var(--paper)}
+.project-mark{display:grid;place-items:center;flex:none;width:32%;min-height:98px;aspect-ratio:1.24;background:#fff;border-radius:calc(var(--radius) * .56);padding:8px}
+.project-mark img{width:min(100%,148px);height:auto;object-fit:contain}
+.project-mark img[src*="mam."]{max-width:116px}
+.sector{color:var(--accent);font:680 .78rem/1.3 DM,Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;margin-bottom:10px}
+.project-pair .in-frame .project-mark{animation:detail-bloom .66s var(--ease)}
+.programmes{margin-top:clamp(34px,3.6vw,62px)}
+.programmes h3{margin-bottom:22px}
+.programmes article{border:1px solid var(--rule);background:var(--base);--paper:var(--base)}
+.programme-art{flex:none;width:32%;height:auto}
+.programmes .in-frame .sun-disc{transform-origin:center;transform-box:fill-box;animation:detail-bloom .84s var(--ease)}
+.programmes h4 span{color:var(--accent)}
+#featured h4{overflow-wrap:anywhere}
+@media(max-width:1100px){
+ #organization{grid-template-columns:33% minmax(0,1fr);gap:4%}
+ .departments li{gap:10px}
+ .people-intro figcaption{gap:14px}
+ .project-pair>article{padding:19px;gap:17px}
+ .project-mark{min-height:80px}
+}
+@media(max-width:960px){
+ #organization,#services{grid-template-columns:minmax(0,1fr);gap:32px}
+ .people-intro,.service-intro{display:grid;grid-template-columns:34% minmax(0,1fr);gap:6%;align-items:center}
+ .people-intro figure{margin:0;display:flex;align-items:stretch}
+ .people-intro img{width:55%;aspect-ratio:1.2}
+ .people-intro figcaption{flex-direction:column;justify-content:center;gap:4px;flex:1;text-align:center;padding:14px 8px;font-size:.95rem}
+ .equipment img,.equipment figure+figure img{aspect-ratio:1.2}
+ .equipment figure+figure{margin:0}
+ .service-intro h3{margin:0}
+ #values .values{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .project-pair{grid-template-columns:1fr}
+ .project-mark,.programme-art{width:24%;max-width:155px}
+}
+@media(max-width:680px){
+ #purpose,.people-intro,.service-intro,#values .values{grid-template-columns:1fr;gap:22px}
+ #purpose{gap:38px}
+ #purpose article>div{margin-top:18px;gap:10px 12px}
+ #purpose p{font-size:1.07rem}
+ #purpose .emblem{width:36px}
+ .values article{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start;padding:20px 0 0}
+ .values .emblem,.capabilities .emblem{width:41px;margin:0}
+ #organization{gap:23px}
+ .people-intro img{width:55%;aspect-ratio:1.24}
+ .officer{padding:14px 6px}
+ .officers .officer strong{font-size:clamp(.94rem,3.7vw,1.08rem)}
+ .officers .officer{margin:0 4px}
+ .departments{column-gap:18px}
+ .departments li{flex-direction:column;align-items:start}
+ .equipment img,.equipment figure+figure img{aspect-ratio:1}
+ .equipment figcaption{padding:10px 4px;font-size:.83rem}
+ .reference-title{margin-bottom:20px;gap:6px}
+ .project-pair>article{align-items:start;gap:16px}
+ .project-mark,.programme-art{width:28%;min-height:0}
+ .project-mark{padding:4px}
+ .sector{font-size:.72rem}
+}
+@media(max-width:445px){
+ .departments{grid-template-columns:1fr}
+ .departments li{flex-direction:row;align-items:center;gap:16px}
+ .departments li+li{border-top:1px solid var(--rule)}
+ .project-pair>article{flex-direction:column}
+ .project-mark,.programme-art{width:117px}
+ .project-mark{aspect-ratio:1.7}
+ .equipment{gap:7px}
+}
+
+.measures{padding-block:clamp(28px,3vw,55px)}
+.measures strong{letter-spacing:-.03em}
+h2{letter-spacing:-.032em}
+.ranges{gap:18px}
+.ranges article{background:var(--wash);border-radius:var(--radius);border:0;padding:clamp(22px,3vw,52px)}
+.ranges article:nth-child(2){background:#262626;color:white;--accent:var(--bolt-light);--muted:#dedede}
+.ranges .ico,.values .emblem{background:white;border-radius:50%;padding:11px;width:65px;height:65px}
+.ranges article:nth-child(2) .ico{background:#3b3b3b}
+.values article{background:#f4f4f4;padding:clamp(18px,2.3vw,38px);border-radius:var(--radius);border-top:0}
+.values{gap:14px}.officer{border-radius:30px}
+.capabilities .emblem{background:#efefef;padding:6px;border-radius:25%}
+.projects{background:#fafafa}.project-pair article{background:white}
+@media(min-width:961px){#purpose article+article{padding-top:4vw}.overview .products{border-radius:56% 44% 42% 58% / 45% 50% 50% 55%}}
+
+</style>
+</head>
+<body id="home">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- The ink and orange bolt have little blue. Subtract the white paper
+         from both colour and opacity so soft edges inherit the header colour. -->
+    <filter id="ink-mark" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feColorMatrix in="SourceGraphic" type="matrix" result="paper" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 1.4 0 -.36"/>
+      <feComposite in="SourceGraphic" in2="paper" operator="arithmetic" k2="1" k3="-1"/>
+    </filter>
+    <!-- Only the mark contributes opacity. The white matte and empty filter margin stay clear. -->
+    <filter id="white-mark" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="0 0 0 0 1  -1.32 1.32 0 0 1  -1.45 0 1.45 0 1  .34 0 -1.54 1.08 0"/>
+    </filter>
+  </defs>
+  <symbol id="envelope" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="duplicate" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15.5 5V4.5A1.5 1.5 0 0 0 14 3H5a2 2 0 0 0-2 2v9a1.5 1.5 0 0 0 1.5 1.5H5"/></symbol>
+  <symbol id="facebook" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M23 12a11 11 0 1 0-12.72 10.87v-7.69H7.5V12h2.78V9.58c0-2.76 1.65-4.3 4.15-4.3 1.21 0 2.47.23 2.47.23v2.72h-1.4c-1.37 0-1.8.86-1.8 1.72V12h3.06l-.49 3.18H13.7v7.69A11 11 0 0 0 23 12Z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3" d="M8 5v14m8-14v14"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="m7 5 12 7-12 7Z"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M2 9V3h6m8 0h6v6M2 15v6h6m8 0h6v-6"/></symbol>
+  <symbol id="sun" viewBox="0 0 32 32"><circle cx="16" cy="16" r="7"/><path d="M16 1v5m0 20v5M1 16h5m20 0h5M5 5l4 4m14 14 4 4M5 27l4-4M23 9l4-4"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6 3H4a2 2 0 0 0-2 2c.6 9.3 7.7 16.4 17 17a2 2 0 0 0 2-2v-3a2 2 0 0 0-1.6-2l-3.7-.8-2.4 2.4a16 16 0 0 1-6-6L9.6 8l-1-3.6A2 2 0 0 0 6 3Z"/></symbol>
+  <symbol id="layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7Zm-10 10 10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="house" viewBox="0 0 40 40"><path d="m3 19 17-15 17 15M7 16v19h10V23h6v12h10V16"/></symbol>
+  <symbol id="shop" viewBox="0 0 40 40"><path d="M3 36h34M7 36V5h17v31m0-19h9v19M13 12h5m-5 6h5m-5 6h5"/></symbol>
+  <symbol id="plant" viewBox="0 0 40 40"><path d="M4 35V16l10-6v10l10-6v6h3L29 5h5l2 30ZM10 28h3m5 0h3m5 0h3"/></symbol>
+  <symbol id="medal" viewBox="0 0 32 32"><path d="M9 16 6 29l10-5 10 5-3-13"/><circle cx="16" cy="11" r="9"/><path d="m16 6 1.5 3.5L21 10l-2.6 2.5.7 3.5-3.1-1.8-3.1 1.8.7-3.5L11 10l3.5-.5Z"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#home"><img src="assets/power-bolt.png" width="740" height="120" alt="Power Bolt Engineering Company Limited"></a>
+    <nav id="menu" aria-label="Main navigation"><a href="#profile">Overview</a>
+<a href="#solutions">Solutions</a>
+<a href="#projects">Projects</a>
+<a href="#technology">Brands</a>
+<a href="#about">Company</a>
+<a href="#awards">Awards</a></nav>
+    <a class="cta contact-us" href="#contact">Contact us</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu" hidden><b></b><b></b></button>
+  </div>
+  <i class="read-progress"></i>
+</header>
+<main id="main">
+<section class="hero surge" data-scene>
+  <div class="wrap wave-grid">
+    <div class="wave-story">
+      <p class="kicker"><svg class="ico" aria-hidden="true"><use href="#sun"/></svg> Solar engineering · Myanmar</p>
+      <h1>Solar that<br>fits your site<em>.</em></h1>
+      <p class="lead">From a home in Yangon to a factory in Mandalay, we design solar and battery systems around the way you use power.</p>
+      <div class="wave-actions"><a class="cta" href="#solutions">Find your system</a><a class="plain" href="#projects">View projects</a></div>
+    </div>
+    <div class="array-art"><svg viewBox="0 0 746 600" aria-hidden="true" class="cell-wave"><defs><linearGradient id="carbon0" x2="0.35" y2="1"><stop stop-color="#909090"/><stop offset="1" stop-color="#636363"/></linearGradient><linearGradient id="carbon1" x2="0.35" y2="1"><stop stop-color="#696969"/><stop offset="1" stop-color="#494949"/></linearGradient><linearGradient id="carbon2" x2="0.35" y2="1"><stop stop-color="#4c4c4c"/><stop offset="1" stop-color="#303030"/></linearGradient><linearGradient id="carbon3" x2="0.35" y2="1"><stop stop-color="#333333"/><stop offset="1" stop-color="#171717"/></linearGradient><linearGradient id="carbon4" x2="0.35" y2="1"><stop stop-color="#1f1f1f"/><stop offset="1" stop-color="#111111"/></linearGradient><linearGradient id="sunlit" x2="0.35" y2="1"><stop stop-color="#ff9855"/><stop offset="1" stop-color="#ff6812"/></linearGradient><radialGradient id="ground"><stop stop-color="#161616" stop-opacity=".23"/><stop offset="1" stop-color="#686868" stop-opacity="0"/></radialGradient></defs><ellipse cx="394" cy="501" rx="344" ry="74" fill="url(#ground)"/><g style="--lag:0ms"><path fill="#5c5c5c" d="M343.9,144.9 373,130.6 402.1,95.9 402.1,102.9 373,137.6 343.9,151.9Z"/><path fill="#aaaaaa" d="M373,130.6 402.1,95.9 402.1,102.9 373,137.6Z"/><path fill="url(#carbon4)" d="M373,105.2 402.1,95.9 373,130.6 343.9,144.9Z"/><path d="M378.8,103.3L349.7,142M384.6,101.5L355.5,139.2M390.5,99.6L361.4,136.3M396.3,97.8L367.2,133.5M358.5,125.1L387.6,113.3" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M311.9,185.1 341,171.2 370.1,134.1 370.1,141.1 341,178.2 311.9,192.1Z"/><path fill="#aaaaaa" d="M341,171.2 370.1,134.1 370.1,141.1 341,178.2Z"/><path fill="url(#carbon4)" d="M341,148.7 370.1,134.1 341,171.2 311.9,185.1Z"/><path d="M346.8,145.8L317.7,182.3M352.6,142.9L323.5,179.5M358.5,139.9L329.4,176.8M364.3,137L335.2,174M326.5,166.9L355.6,152.6" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M279.9,219.9 309,212.4 338.1,174.9 338.1,181.9 309,219.4 279.9,226.9Z"/><path fill="#aaaaaa" d="M309,212.4 338.1,174.9 338.1,181.9 309,219.4Z"/><path fill="url(#carbon4)" d="M309,188.5 338.1,174.9 309,212.4 279.9,219.9Z"/><path d="M314.8,185.8L285.7,218.4M320.6,183.1L291.5,216.9M326.5,180.3L297.4,215.4M332.3,177.6L303.2,213.9M294.5,204.2L323.6,193.7" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M247.9,247.9 277,251.4 306.1,216 306.1,223 277,258.4 247.9,254.9Z"/><path fill="#aaaaaa" d="M277,251.4 306.1,216 306.1,223 277,258.4Z"/><path fill="url(#carbon3)" d="M277,222.7 306.1,216 277,251.4 247.9,247.9Z"/><path d="M282.8,221.4L253.7,248.6M288.6,220L259.5,249.3M294.5,218.7L265.4,250M300.3,217.3L271.2,250.7M262.5,235.3L291.6,233.7" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M215.9,268.4 245,284.8 274.1,254.7 274.1,261.7 245,291.8 215.9,275.4Z"/><path fill="#aaaaaa" d="M245,284.8 274.1,254.7 274.1,261.7 245,291.8Z"/><path fill="url(#carbon3)" d="M245,250 274.1,254.7 245,284.8 215.9,268.4Z"/><path d="M250.8,250.9L221.7,271.7M256.6,251.9L227.5,275M262.5,252.8L233.4,278.2M268.3,253.8L239.2,281.5M230.5,259.2L259.6,269.8" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M183.9,280.7 213,308.7 242.1,287.3 242.1,294.3 213,315.7 183.9,287.7Z"/><path fill="#aaaaaa" d="M213,308.7 242.1,287.3 242.1,294.3 213,315.7Z"/><path fill="url(#carbon2)" d="M213,269.9 242.1,287.3 213,308.7 183.9,280.7Z"/><path d="M218.8,273.4L189.7,286.3M224.6,276.9L195.5,291.9M230.5,280.3L201.4,297.5M236.3,283.8L207.2,303.1M198.5,275.3L227.6,298" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M151.9,284.4 181,320.4 210.1,310.3 210.1,317.3 181,327.4 151.9,291.4Z"/><path fill="#aaaaaa" d="M181,320.4 210.1,310.3 210.1,317.3 181,327.4Z"/><path fill="url(#carbon1)" d="M181,281.4 210.1,310.3 181,320.4 151.9,284.4Z"/><path d="M186.8,287.2L157.7,291.6M192.6,293L163.5,298.8M198.5,298.7L169.4,306M204.3,304.5L175.2,313.2M166.5,282.9L195.6,315.4" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#b34400" d="M119.9,279.8 149,319.5 178.1,320.9 178.1,327.9 149,326.5 119.9,286.8Z"/><path fill="#d8550a" d="M149,319.5 178.1,320.9 178.1,327.9 149,326.5Z"/><path fill="url(#sunlit)" d="M149,284.3 178.1,320.9 149,319.5 119.9,279.8Z"/><path d="M154.8,291.6L125.7,287.7M160.6,298.9L131.5,295.7M166.5,306.3L137.4,303.6M172.3,313.6L143.2,311.6M134.5,282.1L163.6,320.2" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M87.9,269.1 117,308.3 146.1,318.9 146.1,325.9 117,315.3 87.9,276.1Z"/><path fill="#aaaaaa" d="M117,308.3 146.1,318.9 146.1,325.9 117,315.3Z"/><path fill="url(#carbon0)" d="M117,279 146.1,318.9 117,308.3 87.9,269.1Z"/><path d="M122.8,287L93.7,276.9M128.6,295L99.5,284.8M134.5,302.9L105.4,292.6M140.3,310.9L111.2,300.5M102.5,274.1L131.6,313.6" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M55.9,256.3 85,292.1 114.1,307 114.1,314 85,299.1 55.9,263.3Z"/><path fill="#aaaaaa" d="M85,292.1 114.1,307 114.1,314 85,299.1Z"/><path fill="url(#carbon0)" d="M85,267.9 114.1,307 85,292.1 55.9,256.3Z"/><path d="M90.8,275.7L61.7,263.5M96.6,283.5L67.5,270.6M102.5,291.4L73.4,277.8M108.3,299.2L79.2,284.9M70.5,262.1L99.6,299.6" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M23.9,247.2 53,277.7 82.1,290.6 82.1,297.6 53,284.7 23.9,254.2Z"/><path fill="#aaaaaa" d="M53,277.7 82.1,290.6 82.1,297.6 53,284.7Z"/><path fill="url(#carbon0)" d="M53,255.3 82.1,290.6 53,277.7 23.9,247.2Z"/><path d="M58.8,262.4L29.7,253.3M64.6,269.4L35.5,259.4M70.5,276.5L41.4,265.5M76.3,283.5L47.2,271.6M38.5,251.3L67.6,284.2" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/></g><g style="--lag:82ms"><path fill="#5c5c5c" d="M375.9,129.2 405,117.6 434.1,90 434.1,97 405,124.6 375.9,136.2Z"/><path fill="#aaaaaa" d="M405,117.6 434.1,90 434.1,97 405,124.6Z"/><path fill="url(#carbon4)" d="M405,95.1 434.1,90 405,117.6 375.9,129.2Z"/><path d="M410.8,94.1L381.7,126.9M416.6,93.1L387.5,124.6M422.5,92L393.4,122.2M428.3,91L399.2,119.9M390.5,112.2L419.6,103.8" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M343.9,169.7 373,156.6 402.1,120.7 402.1,127.7 373,163.6 343.9,176.7Z"/><path fill="#aaaaaa" d="M373,156.6 402.1,120.7 402.1,127.7 373,163.6Z"/><path fill="url(#carbon4)" d="M373,132.7 402.1,120.7 373,156.6 343.9,169.7Z"/><path d="M378.8,130.3L349.7,167.1M384.6,127.9L355.5,164.5M390.5,125.5L361.4,161.8M396.3,123.1L367.2,159.2M358.5,151.2L387.6,138.7" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M311.9,211.5 341,202.2 370.1,160.5 370.1,167.5 341,209.2 311.9,218.5Z"/><path fill="#aaaaaa" d="M341,202.2 370.1,160.5 370.1,167.5 341,209.2Z"/><path fill="url(#carbon4)" d="M341,173.5 370.1,160.5 341,202.2 311.9,211.5Z"/><path d="M346.8,170.9L317.7,209.6M352.6,168.3L323.5,207.8M358.5,165.7L329.4,205.9M364.3,163.1L335.2,204.1M326.5,192.5L355.6,181.4" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M279.9,251.5 309,249.9 338.1,206.5 338.1,213.5 309,256.9 279.9,258.5Z"/><path fill="#aaaaaa" d="M309,249.9 338.1,206.5 338.1,213.5 309,256.9Z"/><path fill="url(#carbon4)" d="M309,215.2 338.1,206.5 309,249.9 279.9,251.5Z"/><path d="M314.8,213.5L285.7,251.2M320.6,211.7L291.5,250.9M326.5,210L297.4,250.5M332.3,208.2L303.2,250.2M294.5,233.4L323.6,228.2" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M247.9,286 277,293.7 306.1,254.1 306.1,261.1 277,300.7 247.9,293Z"/><path fill="#aaaaaa" d="M277,293.7 306.1,254.1 306.1,261.1 277,300.7Z"/><path fill="url(#carbon3)" d="M277,254.9 306.1,254.1 277,293.7 247.9,286Z"/><path d="M282.8,254.7L253.7,287.5M288.6,254.6L259.5,289.1M294.5,254.4L265.4,290.6M300.3,254.3L271.2,292.2M262.5,270.5L291.6,273.9" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M215.9,310.9 245,327.7 274.1,297.2 274.1,304.2 245,334.7 215.9,317.9Z"/><path fill="#aaaaaa" d="M245,327.7 274.1,297.2 274.1,304.2 245,334.7Z"/><path fill="url(#carbon3)" d="M245,288.7 274.1,297.2 245,327.7 215.9,310.9Z"/><path d="M250.8,290.4L221.7,314.3M256.6,292.1L227.5,317.6M262.5,293.8L233.4,321M268.3,295.5L239.2,324.3M230.5,299.8L259.6,312.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M183.9,323.5 213,347.8 242.1,330.1 242.1,337.1 213,354.8 183.9,330.5Z"/><path fill="#aaaaaa" d="M213,347.8 242.1,330.1 242.1,337.1 213,354.8Z"/><path fill="url(#carbon2)" d="M213,312.6 242.1,330.1 213,347.8 183.9,323.5Z"/><path d="M218.8,316.1L189.7,328.4M224.6,319.6L195.5,333.2M230.5,323.1L201.4,338.1M236.3,326.6L207.2,342.9M198.5,318.1L227.6,339" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#b34400" d="M151.9,323 181,353.2 210.1,348.9 210.1,355.9 181,360.2 151.9,330Z"/><path fill="#d8550a" d="M181,353.2 210.1,348.9 210.1,355.9 181,360.2Z"/><path fill="url(#sunlit)" d="M181,324 210.1,348.9 181,353.2 151.9,323Z"/><path d="M186.8,329L157.7,329M192.6,334L163.5,335.1M198.5,338.9L169.4,341.1M204.3,343.9L175.2,347.2M166.5,323.5L195.6,351" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M119.9,312 149,346.6 178.1,353.1 178.1,360.1 149,353.6 119.9,319Z"/><path fill="#aaaaaa" d="M149,346.6 178.1,353.1 178.1,360.1 149,353.6Z"/><path fill="url(#carbon0)" d="M149,322.4 178.1,353.1 149,346.6 119.9,312Z"/><path d="M154.8,328.5L125.7,318.9M160.6,334.7L131.5,325.8M166.5,340.8L137.4,332.8M172.3,347L143.2,339.7M134.5,317.2L163.6,349.9" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M87.9,295.7 117,333.1 146.1,345.5 146.1,352.5 117,340.1 87.9,302.7Z"/><path fill="#aaaaaa" d="M117,333.1 146.1,345.5 146.1,352.5 117,340.1Z"/><path fill="url(#carbon0)" d="M117,310.6 146.1,345.5 117,333.1 87.9,295.7Z"/><path d="M122.8,317.6L93.7,303.2M128.6,324.6L99.5,310.7M134.5,331.5L105.4,318.1M140.3,338.5L111.2,325.6M102.5,303.2L131.6,339.3" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M55.9,281.1 85,319.2 114.1,331.7 114.1,338.7 85,326.2 55.9,288.1Z"/><path fill="#aaaaaa" d="M85,319.2 114.1,331.7 114.1,338.7 85,326.2Z"/><path fill="url(#carbon0)" d="M85,294.3 114.1,331.7 85,319.2 55.9,281.1Z"/><path d="M90.8,301.8L61.7,288.7M96.6,309.3L67.5,296.3M102.5,316.7L73.4,304M108.3,324.2L79.2,311.6M70.5,287.7L99.6,325.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/></g><g style="--lag:164ms"><path fill="#5c5c5c" d="M407.9,116.8 437,113.7 466.1,93.5 466.1,100.5 437,120.7 407.9,123.8Z"/><path fill="#aaaaaa" d="M437,113.7 466.1,93.5 466.1,100.5 437,120.7Z"/><path fill="url(#carbon3)" d="M437,89.8 466.1,93.5 437,113.7 407.9,116.8Z"/><path d="M442.8,90.5L413.7,116.2M448.6,91.3L419.5,115.6M454.5,92L425.4,114.9M460.3,92.8L431.2,114.3M422.5,103.3L451.6,103.6" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M375.9,155.5 405,148.6 434.1,116.3 434.1,123.3 405,155.6 375.9,162.5Z"/><path fill="#aaaaaa" d="M405,148.6 434.1,116.3 434.1,123.3 405,155.6Z"/><path fill="url(#carbon4)" d="M405,119.9 434.1,116.3 405,148.6 375.9,155.5Z"/><path d="M410.8,119.2L381.7,154.1M416.6,118.5L387.5,152.7M422.5,117.7L393.4,151.4M428.3,117L399.2,150M390.5,137.7L419.6,132.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M343.9,201.3 373,194.1 402.1,152.4 402.1,159.4 373,201.1 343.9,208.3Z"/><path fill="#aaaaaa" d="M373,194.1 402.1,152.4 402.1,159.4 373,201.1Z"/><path fill="url(#carbon4)" d="M373,159.4 402.1,152.4 373,194.1 343.9,201.3Z"/><path d="M378.8,158L349.7,199.9M384.6,156.6L355.5,198.4M390.5,155.2L361.4,197M396.3,153.8L367.2,195.5M358.5,180.4L387.6,173.3" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M311.9,249.5 341,244.5 370.1,198.5 370.1,205.5 341,251.5 311.9,256.5Z"/><path fill="#aaaaaa" d="M341,244.5 370.1,198.5 370.1,205.5 341,251.5Z"/><path fill="url(#carbon4)" d="M341,205.7 370.1,198.5 341,244.5 311.9,249.5Z"/><path d="M346.8,204.3L317.7,248.5M352.6,202.8L323.5,247.5M358.5,201.4L329.4,246.5M364.3,199.9L335.2,245.5M326.5,227.6L355.6,221.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M279.9,294 309,292.8 338.1,249 338.1,256 309,299.8 279.9,301Z"/><path fill="#aaaaaa" d="M309,292.8 338.1,249 338.1,256 309,299.8Z"/><path fill="url(#carbon4)" d="M309,253.8 338.1,249 309,292.8 279.9,294Z"/><path d="M314.8,252.8L285.7,293.8M320.6,251.9L291.5,293.5M326.5,250.9L297.4,293.3M332.3,250L303.2,293M294.5,273.9L323.6,270.9" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M247.9,328.7 277,332.8 306.1,296.8 306.1,303.8 277,339.8 247.9,335.7Z"/><path fill="#aaaaaa" d="M277,332.8 306.1,296.8 306.1,303.8 277,339.8Z"/><path fill="url(#carbon3)" d="M277,297.6 306.1,296.8 277,332.8 247.9,328.7Z"/><path d="M282.8,297.4L253.7,329.5M288.6,297.3L259.5,330.3M294.5,297.1L265.4,331.2M300.3,297L271.2,332M262.5,313.2L291.6,314.8" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#b34400" d="M215.9,349.6 245,360.5 274.1,335.8 274.1,342.8 245,367.5 215.9,356.6Z"/><path fill="#d8550a" d="M245,360.5 274.1,335.8 274.1,342.8 245,367.5Z"/><path fill="url(#sunlit)" d="M245,331.2 274.1,335.8 245,360.5 215.9,349.6Z"/><path d="M250.8,332.1L221.7,351.8M256.6,333L227.5,354M262.5,334L233.4,356.1M268.3,334.9L239.2,358.3M230.5,340.4L259.6,348.2" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M183.9,355.7 213,374.9 242.1,362.3 242.1,369.3 213,381.9 183.9,362.7Z"/><path fill="#aaaaaa" d="M213,374.9 242.1,362.3 242.1,369.3 213,381.9Z"/><path fill="url(#carbon2)" d="M213,350.7 242.1,362.3 213,374.9 183.9,355.7Z"/><path d="M218.8,353L189.7,359.5M224.6,355.3L195.5,363.4M230.5,357.7L201.4,367.2M236.3,360L207.2,371.1M198.5,353.2L227.6,368.6" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M151.9,349.7 181,378 210.1,375.6 210.1,382.6 181,385 151.9,356.7Z"/><path fill="#aaaaaa" d="M181,378 210.1,375.6 210.1,382.6 181,385Z"/><path fill="url(#carbon1)" d="M181,355.6 210.1,375.6 181,378 151.9,349.7Z"/><path d="M186.8,359.6L157.7,355.4M192.6,363.6L163.5,361M198.5,367.6L169.4,366.7M204.3,371.6L175.2,372.3M166.5,352.7L195.6,376.8" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M119.9,336.8 149,373.6 178.1,377.8 178.1,384.8 149,380.6 119.9,343.8Z"/><path fill="#aaaaaa" d="M149,373.6 178.1,377.8 178.1,384.8 149,380.6Z"/><path fill="url(#carbon0)" d="M149,348.7 178.1,377.8 149,373.6 119.9,336.8Z"/><path d="M154.8,354.5L125.7,344.2M160.6,360.3L131.5,351.5M166.5,366.2L137.4,358.9M172.3,372L143.2,366.2M134.5,342.8L163.6,375.7" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M87.9,323.2 117,365.9 146.1,373 146.1,380 117,372.9 87.9,330.2Z"/><path fill="#aaaaaa" d="M117,365.9 146.1,373 146.1,380 117,372.9Z"/><path fill="url(#carbon0)" d="M117,335.5 146.1,373 117,365.9 87.9,323.2Z"/><path d="M122.8,343L93.7,331.7M128.6,350.5L99.5,340.3M134.5,358L105.4,348.8M140.3,365.5L111.2,357.4M102.5,329.4L131.6,369.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/></g><g style="--lag:246ms"><path fill="#5c5c5c" d="M439.9,113.9 469,123.2 498.1,110.3 498.1,117.3 469,130.2 439.9,120.9Z"/><path fill="#aaaaaa" d="M469,123.2 498.1,110.3 498.1,117.3 469,130.2Z"/><path fill="url(#carbon2)" d="M469,94.5 498.1,110.3 469,123.2 439.9,113.9Z"/><path d="M474.8,97.7L445.7,115.8M480.6,100.8L451.5,117.6M486.5,104L457.4,119.5M492.3,107.1L463.2,121.3M454.5,104.2L483.6,116.8" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M407.9,148.4 437,151.2 466.1,125.1 466.1,132.1 437,158.2 407.9,155.4Z"/><path fill="#aaaaaa" d="M437,151.2 466.1,125.1 466.1,132.1 437,158.2Z"/><path fill="url(#carbon3)" d="M437,116.5 466.1,125.1 437,151.2 407.9,148.4Z"/><path d="M442.8,118.2L413.7,149M448.6,119.9L419.5,149.5M454.5,121.7L425.4,150.1M460.3,123.4L431.2,150.6M422.5,132.5L451.6,138.1" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M375.9,193.6 405,190.9 434.1,154.4 434.1,161.4 405,197.9 375.9,200.6Z"/><path fill="#aaaaaa" d="M405,190.9 434.1,154.4 434.1,161.4 405,197.9Z"/><path fill="url(#carbon4)" d="M405,152.1 434.1,154.4 405,190.9 375.9,193.6Z"/><path d="M410.8,152.6L381.7,193.1M416.6,153L387.5,192.5M422.5,153.5L393.4,192M428.3,153.9L399.2,191.4M390.5,172.9L419.6,172.7" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M343.9,243.9 373,237 402.1,194.9 402.1,201.9 373,244 343.9,250.9Z"/><path fill="#aaaaaa" d="M373,237 402.1,194.9 402.1,201.9 373,244Z"/><path fill="url(#carbon4)" d="M373,198 402.1,194.9 373,237 343.9,243.9Z"/><path d="M378.8,197.4L349.7,242.5M384.6,196.8L355.5,241.1M390.5,196.1L361.4,239.8M396.3,195.5L367.2,238.4M358.5,221L387.6,216" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M311.9,292.3 341,283.6 370.1,241.3 370.1,248.3 341,290.6 311.9,299.3Z"/><path fill="#aaaaaa" d="M341,283.6 370.1,241.3 370.1,248.3 341,290.6Z"/><path fill="url(#carbon4)" d="M341,248.4 370.1,241.3 341,283.6 311.9,292.3Z"/><path d="M346.8,247L317.7,290.6M352.6,245.6L323.5,288.8M358.5,244.1L329.4,287.1M364.3,242.7L335.2,285.3M326.5,270.4L355.6,262.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M279.9,332.6 309,325.6 338.1,287.6 338.1,294.6 309,332.6 279.9,339.6Z"/><path fill="#aaaaaa" d="M309,325.6 338.1,287.6 338.1,294.6 309,332.6Z"/><path fill="url(#carbon4)" d="M309,296.3 338.1,287.6 309,325.6 279.9,332.6Z"/><path d="M314.8,294.6L285.7,331.2M320.6,292.8L291.5,329.8M326.5,291.1L297.4,328.4M332.3,289.3L303.2,327M294.5,314.5L323.6,306.6" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#b34400" d="M247.9,360.9 277,359.9 306.1,329 306.1,336 277,366.9 247.9,367.9Z"/><path fill="#d8550a" d="M277,359.9 306.1,329 306.1,336 277,366.9Z"/><path fill="url(#sunlit)" d="M277,335.7 306.1,329 277,359.9 247.9,360.9Z"/><path d="M282.8,334.4L253.7,360.7M288.6,333L259.5,360.5M294.5,331.7L265.4,360.3M300.3,330.3L271.2,360.1M262.5,348.3L291.6,344.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M215.9,376.2 245,385.2 274.1,362.5 274.1,369.5 245,392.2 215.9,383.2Z"/><path fill="#aaaaaa" d="M245,385.2 274.1,362.5 274.1,369.5 245,392.2Z"/><path fill="url(#carbon3)" d="M245,362.8 274.1,362.5 245,385.2 215.9,376.2Z"/><path d="M250.8,362.7L221.7,378M256.6,362.7L227.5,379.8M262.5,362.6L233.4,381.6M268.3,362.6L239.2,383.4M230.5,369.5L259.6,373.9" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M183.9,380.5 213,401.9 242.1,387.1 242.1,394.1 213,408.9 183.9,387.5Z"/><path fill="#aaaaaa" d="M213,401.9 242.1,387.1 242.1,394.1 213,408.9Z"/><path fill="url(#carbon2)" d="M213,377 242.1,387.1 213,401.9 183.9,380.5Z"/><path d="M218.8,379L189.7,384.8M224.6,381L195.5,389.1M230.5,383.1L201.4,393.3M236.3,385.1L207.2,397.6M198.5,378.8L227.6,394.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M151.9,377.2 181,410.8 210.1,403 210.1,410 181,417.8 151.9,384.2Z"/><path fill="#aaaaaa" d="M181,410.8 210.1,403 210.1,410 181,417.8Z"/><path fill="url(#carbon1)" d="M181,380.4 210.1,403 181,410.8 151.9,377.2Z"/><path d="M186.8,384.9L157.7,383.9M192.6,389.4L163.5,390.6M198.5,394L169.4,397.4M204.3,398.5L175.2,404.1M166.5,378.8L195.6,406.9" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M119.9,370.2 149,412.8 178.1,411.3 178.1,418.3 149,419.8 119.9,377.2Z"/><path fill="#aaaaaa" d="M149,412.8 178.1,411.3 178.1,418.3 149,419.8Z"/><path fill="url(#carbon0)" d="M149,376.6 178.1,411.3 149,412.8 119.9,370.2Z"/><path d="M154.8,383.5L125.7,378.7M160.6,390.5L131.5,387.2M166.5,397.4L137.4,395.8M172.3,404.4L143.2,404.3M134.5,373.4L163.6,412.1" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/></g><g style="--lag:328ms"><path fill="#5c5c5c" d="M471.9,124.8 501,147.2 530.1,141.3 530.1,148.3 501,154.2 471.9,131.8Z"/><path fill="#aaaaaa" d="M501,147.2 530.1,141.3 530.1,148.3 501,154.2Z"/><path fill="url(#carbon1)" d="M501,112.5 530.1,141.3 501,147.2 471.9,124.8Z"/><path d="M506.8,118.3L477.7,129.3M512.6,124L483.5,133.8M518.5,129.8L489.4,138.2M524.3,135.5L495.2,142.7M486.5,118.7L515.6,144.3" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M439.9,152 469,165.5 498.1,148.4 498.1,155.4 469,172.5 439.9,159Z"/><path fill="#aaaaaa" d="M469,165.5 498.1,148.4 498.1,155.4 469,172.5Z"/><path fill="url(#carbon2)" d="M469,126.6 498.1,148.4 469,165.5 439.9,152Z"/><path d="M474.8,131L445.7,154.7M480.6,135.3L451.5,157.4M486.5,139.7L457.4,160.1M492.3,144L463.2,162.8M454.5,139.3L483.6,157" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M407.9,190.9 437,194.1 466.1,167.7 466.1,174.7 437,201.1 407.9,197.9Z"/><path fill="#aaaaaa" d="M437,194.1 466.1,167.7 466.1,174.7 437,201.1Z"/><path fill="url(#carbon3)" d="M437,155.1 466.1,167.7 437,194.1 407.9,190.9Z"/><path d="M442.8,157.6L413.7,191.5M448.6,160.1L419.5,192.2M454.5,162.7L425.4,192.8M460.3,165.2L431.2,193.5M422.5,173L451.6,180.9" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M375.9,236.3 405,230 434.1,197.1 434.1,204.1 405,237 375.9,243.3Z"/><path fill="#aaaaaa" d="M405,230 434.1,197.1 434.1,204.1 405,237Z"/><path fill="url(#carbon4)" d="M405,194.8 434.1,197.1 405,230 375.9,236.3Z"/><path d="M410.8,195.3L381.7,235M416.6,195.7L387.5,233.8M422.5,196.2L393.4,232.5M428.3,196.6L399.2,231.3M390.5,215.6L419.6,213.6" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M343.9,282.5 373,269.8 402.1,233.5 402.1,240.5 373,276.8 343.9,289.5Z"/><path fill="#aaaaaa" d="M373,269.8 402.1,233.5 402.1,240.5 373,276.8Z"/><path fill="url(#carbon4)" d="M373,240.5 402.1,233.5 373,269.8 343.9,282.5Z"/><path d="M378.8,239.1L349.7,280M384.6,237.7L355.5,277.4M390.5,236.3L361.4,274.9M396.3,234.9L367.2,272.3M358.5,261.5L387.6,251.7" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#b34400" d="M311.9,324.5 341,310.6 370.1,273.5 370.1,280.5 341,317.6 311.9,331.5Z"/><path fill="#d8550a" d="M341,310.6 370.1,273.5 370.1,280.5 341,317.6Z"/><path fill="url(#sunlit)" d="M341,286.5 370.1,273.5 341,310.6 311.9,324.5Z"/><path d="M346.8,283.9L317.7,321.7M352.6,281.3L323.5,318.9M358.5,278.7L329.4,316.2M364.3,276.1L335.2,313.4M326.5,305.5L355.6,292.1" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M279.9,359.3 309,350.4 338.1,314.3 338.1,321.3 309,357.4 279.9,366.3Z"/><path fill="#aaaaaa" d="M309,350.4 338.1,314.3 338.1,321.3 309,357.4Z"/><path fill="url(#carbon4)" d="M309,327.9 338.1,314.3 309,350.4 279.9,359.3Z"/><path d="M314.8,325.2L285.7,357.5M320.6,322.5L291.5,355.7M326.5,319.7L297.4,354M332.3,317L303.2,352.2M294.5,343.6L323.6,332.4" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M247.9,385.7 277,386.9 306.1,353.8 306.1,360.8 277,393.9 247.9,392.7Z"/><path fill="#aaaaaa" d="M277,386.9 306.1,353.8 306.1,360.8 277,393.9Z"/><path fill="url(#carbon3)" d="M277,362 306.1,353.8 277,386.9 247.9,385.7Z"/><path d="M282.8,360.4L253.7,385.9M288.6,358.7L259.5,386.2M294.5,357.1L265.4,386.4M300.3,355.4L271.2,386.7M262.5,373.9L291.6,370.4" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M215.9,403.7 245,418 274.1,390 274.1,397 245,425 215.9,410.7Z"/><path fill="#aaaaaa" d="M245,418 274.1,390 274.1,397 245,425Z"/><path fill="url(#carbon3)" d="M245,387.6 274.1,390 245,418 215.9,403.7Z"/><path d="M250.8,388.1L221.7,406.6M256.6,388.6L227.5,409.4M262.5,389L233.4,412.3M268.3,389.5L239.2,415.1M230.5,395.7L259.6,404" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M183.9,413.9 213,441.1 242.1,420.5 242.1,427.5 213,448.1 183.9,420.9Z"/><path fill="#aaaaaa" d="M213,441.1 242.1,420.5 242.1,427.5 213,448.1Z"/><path fill="url(#carbon2)" d="M213,404.9 242.1,420.5 213,441.1 183.9,413.9Z"/><path d="M218.8,408L189.7,419.3M224.6,411.1L195.5,424.8M230.5,414.3L201.4,430.2M236.3,417.4L207.2,435.7M198.5,409.4L227.6,430.8" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M151.9,416.8 181,453.7 210.1,442.7 210.1,449.7 181,460.7 151.9,423.8Z"/><path fill="#aaaaaa" d="M181,453.7 210.1,442.7 210.1,449.7 181,460.7Z"/><path fill="url(#carbon1)" d="M181,414.4 210.1,442.7 181,453.7 151.9,416.8Z"/><path d="M186.8,420.1L157.7,424.2M192.6,425.7L163.5,431.6M198.5,431.4L169.4,438.9M204.3,437L175.2,446.3M166.5,415.6L195.6,448.2" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/></g><g style="--lag:410ms"><path fill="#5c5c5c" d="M503.9,150.1 533,183.6 562.1,184.2 562.1,191.2 533,190.6 503.9,157.1Z"/><path fill="#aaaaaa" d="M533,183.6 562.1,184.2 562.1,191.2 533,190.6Z"/><path fill="url(#carbon1)" d="M533,144.8 562.1,184.2 533,183.6 503.9,150.1Z"/><path d="M538.8,152.7L509.7,156.8M544.6,160.6L515.5,163.5M550.5,168.4L521.4,170.2M556.3,176.3L527.2,176.9M518.5,147.5L547.6,183.9" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M471.9,167.3 501,190.2 530.1,183.9 530.1,190.9 501,197.2 471.9,174.3Z"/><path fill="#aaaaaa" d="M501,190.2 530.1,183.9 530.1,190.9 501,197.2Z"/><path fill="url(#carbon1)" d="M501,151.1 530.1,183.9 501,190.2 471.9,167.3Z"/><path d="M506.8,157.7L477.7,171.9M512.6,164.2L483.5,176.5M518.5,170.8L489.4,181M524.3,177.3L495.2,185.6M486.5,159.2L515.6,187.1" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M439.9,194.8 469,204.6 498.1,191.1 498.1,198.1 469,211.6 439.9,201.8Z"/><path fill="#aaaaaa" d="M469,204.6 498.1,191.1 498.1,198.1 469,211.6Z"/><path fill="url(#carbon2)" d="M469,169.4 498.1,191.1 469,204.6 439.9,194.8Z"/><path d="M474.8,173.7L445.7,196.8M480.6,178.1L451.5,198.7M486.5,182.4L457.4,200.7M492.3,186.8L463.2,202.6M454.5,182.1L483.6,197.9" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M407.9,229.5 437,226.9 466.1,206.3 466.1,213.3 437,233.9 407.9,236.5Z"/><path fill="#aaaaaa" d="M437,226.9 466.1,206.3 466.1,213.3 437,233.9Z"/><path fill="url(#carbon3)" d="M437,197.6 466.1,206.3 437,226.9 407.9,229.5Z"/><path d="M442.8,199.3L413.7,229M448.6,201.1L419.5,228.5M454.5,202.8L425.4,227.9M460.3,204.6L431.2,227.4M422.5,213.6L451.6,216.6" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M375.9,268.5 405,257.1 434.1,229.3 434.1,236.3 405,264.1 375.9,275.5Z"/><path fill="#aaaaaa" d="M405,257.1 434.1,229.3 434.1,236.3 405,264.1Z"/><path fill="url(#carbon4)" d="M405,232.9 434.1,229.3 405,257.1 375.9,268.5Z"/><path d="M410.8,232.2L381.7,266.2M416.6,231.5L387.5,263.9M422.5,230.7L393.4,261.7M428.3,230L399.2,259.4M390.5,250.7L419.6,243.2" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#b34400" d="M343.9,309.1 373,294.6 402.1,260.2 402.1,267.2 373,301.6 343.9,316.1Z"/><path fill="#d8550a" d="M373,294.6 402.1,260.2 402.1,267.2 373,301.6Z"/><path fill="url(#sunlit)" d="M373,272.1 402.1,260.2 373,294.6 343.9,309.1Z"/><path d="M378.8,269.7L349.7,306.2M384.6,267.3L355.5,303.3M390.5,265L361.4,300.4M396.3,262.6L367.2,297.5M358.5,290.6L387.6,277.4" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M311.9,349.3 341,337.7 370.1,298.3 370.1,305.3 341,344.7 311.9,356.3Z"/><path fill="#aaaaaa" d="M341,337.7 370.1,298.3 370.1,305.3 341,344.7Z"/><path fill="url(#carbon4)" d="M341,312.8 370.1,298.3 341,337.7 311.9,349.3Z"/><path d="M346.8,309.9L317.7,347M352.6,307L323.5,344.7M358.5,304.1L329.4,342.3M364.3,301.2L335.2,340M326.5,331.1L355.6,318" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M279.9,386.8 309,383.2 338.1,341.8 338.1,348.8 309,390.2 279.9,393.8Z"/><path fill="#aaaaaa" d="M309,383.2 338.1,341.8 338.1,348.8 309,390.2Z"/><path fill="url(#carbon4)" d="M309,352.8 338.1,341.8 309,383.2 279.9,386.8Z"/><path d="M314.8,350.6L285.7,386.1M320.6,348.4L291.5,385.4M326.5,346.2L297.4,384.6M332.3,344L303.2,383.9M294.5,369.8L323.6,362.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M247.9,419.1 277,426.1 306.1,387.2 306.1,394.2 277,433.1 247.9,426.1Z"/><path fill="#aaaaaa" d="M277,426.1 306.1,387.2 306.1,394.2 277,433.1Z"/><path fill="url(#carbon3)" d="M277,389.9 306.1,387.2 277,426.1 247.9,419.1Z"/><path d="M282.8,389.4L253.7,420.5M288.6,388.8L259.5,421.9M294.5,388.3L265.4,423.3M300.3,387.7L271.2,424.7M262.5,404.5L291.6,406.7" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M215.9,443.3 245,461 274.1,429.6 274.1,436.6 245,468 215.9,450.3Z"/><path fill="#aaaaaa" d="M245,461 274.1,429.6 274.1,436.6 245,468Z"/><path fill="url(#carbon3)" d="M245,421.6 274.1,429.6 245,461 215.9,443.3Z"/><path d="M250.8,423.2L221.7,446.8M256.6,424.8L227.5,450.4M262.5,426.4L233.4,453.9M268.3,428L239.2,457.5M230.5,432.5L259.6,445.3" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M183.9,456.9 213,483.3 242.1,463.5 242.1,470.5 213,490.3 183.9,463.9Z"/><path fill="#aaaaaa" d="M213,483.3 242.1,463.5 242.1,470.5 213,490.3Z"/><path fill="url(#carbon2)" d="M213,445 242.1,463.5 213,483.3 183.9,456.9Z"/><path d="M218.8,448.7L189.7,462.2M224.6,452.4L195.5,467.5M230.5,456.1L201.4,472.7M236.3,459.8L207.2,478M198.5,451L227.6,473.4" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/></g><g style="--lag:492ms"><path fill="#5c5c5c" d="M535.9,187.3 565,227.5 594.1,233.7 594.1,240.7 565,234.5 535.9,194.3Z"/><path fill="#aaaaaa" d="M565,227.5 594.1,233.7 594.1,240.7 565,234.5Z"/><path fill="url(#carbon0)" d="M565,188.5 594.1,233.7 565,227.5 535.9,187.3Z"/><path d="M570.8,197.5L541.7,195.3M576.6,206.6L547.5,203.4M582.5,215.6L553.4,211.4M588.3,224.7L559.2,219.5M550.5,187.9L579.6,230.6" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M503.9,192.8 533,222.7 562.1,227 562.1,234 533,229.7 503.9,199.8Z"/><path fill="#aaaaaa" d="M533,222.7 562.1,227 562.1,234 533,229.7Z"/><path fill="url(#carbon1)" d="M533,187.5 562.1,227 533,222.7 503.9,192.8Z"/><path d="M538.8,195.4L509.7,198.8M544.6,203.3L515.5,204.8M550.5,211.2L521.4,210.7M556.3,219.1L527.2,216.7M518.5,190.2L547.6,224.9" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M471.9,205.9 501,222.9 530.1,222.5 530.1,229.5 501,229.9 471.9,212.9Z"/><path fill="#aaaaaa" d="M501,222.9 530.1,222.5 530.1,229.5 501,229.9Z"/><path fill="url(#carbon1)" d="M501,193.7 530.1,222.5 501,222.9 471.9,205.9Z"/><path d="M506.8,199.5L477.7,209.3M512.6,205.2L483.5,212.7M518.5,211L489.4,216.1M524.3,216.7L495.2,219.5M486.5,199.8L515.6,222.7" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M439.9,227 469,231.6 498.1,223.3 498.1,230.3 469,238.6 439.9,234Z"/><path fill="#aaaaaa" d="M469,231.6 498.1,223.3 498.1,230.3 469,238.6Z"/><path fill="url(#carbon2)" d="M469,207.5 498.1,223.3 469,231.6 439.9,227Z"/><path d="M474.8,210.7L445.7,227.9M480.6,213.8L451.5,228.8M486.5,217L457.4,229.8M492.3,220.1L463.2,230.7M454.5,217.3L483.6,227.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#b34400" d="M407.9,256.2 437,251.7 466.1,232.9 466.1,239.9 437,258.7 407.9,263.2Z"/><path fill="#d8550a" d="M437,251.7 466.1,232.9 466.1,239.9 437,258.7Z"/><path fill="url(#sunlit)" d="M437,229.3 466.1,232.9 437,251.7 407.9,256.2Z"/><path d="M442.8,230L413.7,255.3M448.6,230.7L419.5,254.4M454.5,231.5L425.4,253.5M460.3,232.2L431.2,252.6M422.5,242.8L451.6,242.3" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M375.9,293.3 405,284.1 434.1,254.1 434.1,261.1 405,291.1 375.9,300.3Z"/><path fill="#aaaaaa" d="M405,284.1 434.1,254.1 434.1,261.1 405,291.1Z"/><path fill="url(#carbon4)" d="M405,259.2 434.1,254.1 405,284.1 375.9,293.3Z"/><path d="M410.8,258.2L381.7,291.5M416.6,257.2L387.5,289.6M422.5,256.1L393.4,287.8M428.3,255.1L399.2,285.9M390.5,276.3L419.6,269.1" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M343.9,336.6 373,327.4 402.1,287.6 402.1,294.6 373,334.4 343.9,343.6Z"/><path fill="#aaaaaa" d="M373,327.4 402.1,287.6 402.1,294.6 373,334.4Z"/><path fill="url(#carbon4)" d="M373,297 402.1,287.6 373,327.4 343.9,336.6Z"/><path d="M378.8,295.1L349.7,334.8M384.6,293.2L355.5,332.9M390.5,291.4L361.4,331.1M396.3,289.5L367.2,329.2M358.5,316.8L387.6,307.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M311.9,382.7 341,376.9 370.1,331.7 370.1,338.7 341,383.9 311.9,389.7Z"/><path fill="#aaaaaa" d="M341,376.9 370.1,331.7 370.1,338.7 341,383.9Z"/><path fill="url(#carbon4)" d="M341,340.7 370.1,331.7 341,376.9 311.9,382.7Z"/><path d="M346.8,338.9L317.7,381.5M352.6,337.1L323.5,380.4M358.5,335.3L329.4,379.2M364.3,333.5L335.2,378.1M326.5,361.7L355.6,354.3" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M279.9,426.4 309,426.1 338.1,381.4 338.1,388.4 309,433.1 279.9,433.4Z"/><path fill="#aaaaaa" d="M309,426.1 338.1,381.4 338.1,388.4 309,433.1Z"/><path fill="url(#carbon4)" d="M309,386.8 338.1,381.4 309,426.1 279.9,426.4Z"/><path d="M314.8,385.7L285.7,426.3M320.6,384.6L291.5,426.3M326.5,383.6L297.4,426.2M332.3,382.5L303.2,426.2M294.5,406.6L323.6,403.8" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M247.9,462.1 277,468.3 306.1,430.3 306.1,437.3 277,475.3 247.9,469.1Z"/><path fill="#aaaaaa" d="M277,468.3 306.1,430.3 306.1,437.3 277,475.3Z"/><path fill="url(#carbon3)" d="M277,430 306.1,430.3 277,468.3 247.9,462.1Z"/><path d="M282.8,430.1L253.7,463.3M288.6,430.1L259.5,464.6M294.5,430.2L265.4,465.8M300.3,430.2L271.2,467.1M262.5,446.1L291.6,449.3" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M215.9,485.3 245,498.5 274.1,471.6 274.1,478.6 245,505.5 215.9,492.3Z"/><path fill="#aaaaaa" d="M245,498.5 274.1,471.6 274.1,478.6 245,505.5Z"/><path fill="url(#carbon3)" d="M245,464.8 274.1,471.6 245,498.5 215.9,485.3Z"/><path d="M250.8,466.2L221.7,487.9M256.6,467.5L227.5,490.6M262.5,468.9L233.4,493.2M268.3,470.2L239.2,495.9M230.5,475.1L259.6,485.1" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/></g><g style="--lag:574ms"><path fill="#5c5c5c" d="M567.9,231.7 597,273.4 626.1,282.9 626.1,289.9 597,280.4 567.9,238.7Z"/><path fill="#aaaaaa" d="M597,273.4 626.1,282.9 626.1,289.9 597,280.4Z"/><path fill="url(#carbon0)" d="M597,238.2 626.1,282.9 597,273.4 567.9,231.7Z"/><path d="M602.8,247.1L573.7,240M608.6,256.1L579.5,248.4M614.5,265L585.4,256.7M620.3,274L591.2,265.1M582.5,235L611.6,278.2" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M535.9,225.9 565,260.3 594.1,272.3 594.1,279.3 565,267.3 535.9,232.9Z"/><path fill="#aaaaaa" d="M565,260.3 594.1,272.3 594.1,279.3 565,267.3Z"/><path fill="url(#carbon0)" d="M565,231 594.1,272.3 565,260.3 535.9,225.9Z"/><path d="M570.8,239.3L541.7,232.8M576.6,247.5L547.5,239.7M582.5,255.8L553.4,246.5M588.3,264L559.2,253.4M550.5,228.5L579.6,266.3" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M503.9,225 533,249.8 562.1,259.2 562.1,266.2 533,256.8 503.9,232Z"/><path fill="#aaaaaa" d="M533,249.8 562.1,259.2 562.1,266.2 533,256.8Z"/><path fill="url(#carbon1)" d="M533,225.6 562.1,259.2 533,249.8 503.9,225Z"/><path d="M538.8,232.3L509.7,230M544.6,239L515.5,234.9M550.5,245.8L521.4,239.9M556.3,252.5L527.2,244.8M518.5,225.3L547.6,254.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M471.9,232.6 501,247.7 530.1,249.2 530.1,256.2 501,254.7 471.9,239.6Z"/><path fill="#aaaaaa" d="M501,247.7 530.1,249.2 530.1,256.2 501,254.7Z"/><path fill="url(#carbon1)" d="M501,225.3 530.1,249.2 501,247.7 471.9,232.6Z"/><path d="M506.8,230.1L477.7,235.6M512.6,234.9L483.5,238.6M518.5,239.6L489.4,241.7M524.3,244.4L495.2,244.7M486.5,229L515.6,248.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#b34400" d="M439.9,251.7 469,258.7 498.1,248.1 498.1,255.1 469,265.7 439.9,258.7Z"/><path fill="#d8550a" d="M469,258.7 498.1,248.1 498.1,255.1 469,265.7Z"/><path fill="url(#sunlit)" d="M469,233.8 498.1,248.1 469,258.7 439.9,251.7Z"/><path d="M474.8,236.7L445.7,253.1M480.6,239.5L451.5,254.5M486.5,242.4L457.4,255.9M492.3,245.2L463.2,257.3M454.5,242.8L483.6,253.4" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M407.9,283.7 437,284.5 466.1,260.4 466.1,267.4 437,291.5 407.9,290.7Z"/><path fill="#aaaaaa" d="M437,284.5 466.1,260.4 466.1,267.4 437,291.5Z"/><path fill="url(#carbon3)" d="M437,254.1 466.1,260.4 437,284.5 407.9,283.7Z"/><path d="M442.8,255.4L413.7,283.9M448.6,256.6L419.5,284M454.5,257.9L425.4,284.2M460.3,259.1L431.2,284.3M422.5,268.9L451.6,272.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M375.9,326.7 405,323.3 434.1,287.5 434.1,294.5 405,330.3 375.9,333.7Z"/><path fill="#aaaaaa" d="M405,323.3 434.1,287.5 434.1,294.5 405,330.3Z"/><path fill="url(#carbon4)" d="M405,287.1 434.1,287.5 405,323.3 375.9,326.7Z"/><path d="M410.8,287.2L381.7,326M416.6,287.3L387.5,325.3M422.5,287.3L393.4,324.7M428.3,287.4L399.2,324M390.5,306.9L419.6,305.4" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M343.9,376.2 373,370.3 402.1,327.3 402.1,334.3 373,377.3 343.9,383.2Z"/><path fill="#aaaaaa" d="M373,370.3 402.1,327.3 402.1,334.3 373,377.3Z"/><path fill="url(#carbon4)" d="M373,331 402.1,327.3 373,370.3 343.9,376.2Z"/><path d="M378.8,330.3L349.7,375M384.6,329.5L355.5,373.8M390.5,328.8L361.4,372.7M396.3,328L367.2,371.5M358.5,353.6L387.6,348.8" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M311.9,425.7 341,419.1 370.1,374.7 370.1,381.7 341,426.1 311.9,432.7Z"/><path fill="#aaaaaa" d="M341,419.1 370.1,374.7 370.1,381.7 341,426.1Z"/><path fill="url(#carbon4)" d="M341,380.8 370.1,374.7 341,419.1 311.9,425.7Z"/><path d="M346.8,379.6L317.7,424.4M352.6,378.4L323.5,423.1M358.5,377.1L329.4,421.7M364.3,375.9L335.2,420.4M326.5,403.3L355.6,396.9" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M279.9,468.4 309,463.6 338.1,423.4 338.1,430.4 309,470.6 279.9,475.4Z"/><path fill="#aaaaaa" d="M309,463.6 338.1,423.4 338.1,430.4 309,470.6Z"/><path fill="url(#carbon4)" d="M309,429.9 338.1,423.4 309,463.6 279.9,468.4Z"/><path d="M314.8,428.6L285.7,467.4M320.6,427.3L291.5,466.5M326.5,426L297.4,465.5M332.3,424.7L303.2,464.6M294.5,449.2L323.6,443.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M247.9,499.1 277,499.4 306.1,467.2 306.1,474.2 277,506.4 247.9,506.1Z"/><path fill="#aaaaaa" d="M277,499.4 306.1,467.2 306.1,474.2 277,506.4Z"/><path fill="url(#carbon3)" d="M277,471.7 306.1,467.2 277,499.4 247.9,499.1Z"/><path d="M282.8,470.8L253.7,499.2M288.6,469.9L259.5,499.2M294.5,469L265.4,499.3M300.3,468.1L271.2,499.3M262.5,485.4L291.6,483.3" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/></g><g style="--lag:656ms"><path fill="#5c5c5c" d="M599.9,277.5 629,316.3 658.1,325.5 658.1,332.5 629,323.3 599.9,284.5Z"/><path fill="#aaaaaa" d="M629,316.3 658.1,325.5 658.1,332.5 629,323.3Z"/><path fill="url(#carbon0)" d="M629,287.1 658.1,325.5 629,316.3 599.9,277.5Z"/><path d="M634.8,294.8L605.7,285.3M640.6,302.5L611.5,293M646.5,310.1L617.4,300.8M652.3,317.8L623.2,308.5M614.5,282.3L643.6,320.9" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M567.9,263.8 597,300.5 626.1,315.1 626.1,322.1 597,307.5 567.9,270.8Z"/><path fill="#aaaaaa" d="M597,300.5 626.1,315.1 626.1,322.1 597,307.5Z"/><path fill="url(#carbon0)" d="M597,276.3 626.1,315.1 597,300.5 567.9,263.8Z"/><path d="M602.8,284.1L573.7,271.1M608.6,291.8L579.5,278.5M614.5,299.6L585.4,285.8M620.3,307.3L591.2,293.2M582.5,270.1L611.6,307.8" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M535.9,252.6 565,285.1 594.1,299 594.1,306 565,292.1 535.9,259.6Z"/><path fill="#aaaaaa" d="M565,285.1 594.1,299 594.1,306 565,292.1Z"/><path fill="url(#carbon0)" d="M565,262.6 594.1,299 565,285.1 535.9,252.6Z"/><path d="M570.8,269.9L541.7,259.1M576.6,277.2L547.5,265.6M582.5,284.4L553.4,272.1M588.3,291.7L559.2,278.6M550.5,257.6L579.6,292.1" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M503.9,249.8 533,276.8 562.1,284 562.1,291 533,283.8 503.9,256.8Z"/><path fill="#aaaaaa" d="M533,276.8 562.1,284 562.1,291 533,283.8Z"/><path fill="url(#carbon1)" d="M533,251.9 562.1,284 533,276.8 503.9,249.8Z"/><path d="M538.8,258.3L509.7,255.2M544.6,264.7L515.5,260.6M550.5,271.2L521.4,266M556.3,277.6L527.2,271.4M518.5,250.9L547.6,280.4" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M471.9,260.1 501,280.5 530.1,276.6 530.1,283.6 501,287.5 471.9,267.1Z"/><path fill="#aaaaaa" d="M501,280.5 530.1,276.6 530.1,283.6 501,287.5Z"/><path fill="url(#carbon1)" d="M501,250.1 530.1,276.6 501,280.5 471.9,260.1Z"/><path d="M506.8,255.4L477.7,264.2M512.6,260.7L483.5,268.3M518.5,266L489.4,272.3M524.3,271.3L495.2,276.4M486.5,255.1L515.6,278.6" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#b34400" d="M439.9,285.1 469,297.8 498.1,281.5 498.1,288.5 469,304.8 439.9,292.1Z"/><path fill="#d8550a" d="M469,297.8 498.1,281.5 498.1,288.5 469,304.8Z"/><path fill="url(#sunlit)" d="M469,261.7 498.1,281.5 469,297.8 439.9,285.1Z"/><path d="M474.8,265.7L445.7,287.6M480.6,269.6L451.5,290.2M486.5,273.6L457.4,292.7M492.3,277.5L463.2,295.3M454.5,273.4L483.6,289.7" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M407.9,323.3 437,327.4 466.1,300 466.1,307 437,334.4 407.9,330.3Z"/><path fill="#aaaaaa" d="M437,327.4 466.1,300 466.1,307 437,334.4Z"/><path fill="url(#carbon3)" d="M437,288.1 466.1,300 437,327.4 407.9,323.3Z"/><path d="M442.8,290.5L413.7,324.1M448.6,292.9L419.5,324.9M454.5,295.2L425.4,325.8M460.3,297.6L431.2,326.6M422.5,305.7L451.6,313.7" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M375.9,369.8 405,365.6 434.1,330.6 434.1,337.6 405,372.6 375.9,376.8Z"/><path fill="#aaaaaa" d="M405,365.6 434.1,330.6 434.1,337.6 405,372.6Z"/><path fill="url(#carbon4)" d="M405,327.2 434.1,330.6 405,365.6 375.9,369.8Z"/><path d="M410.8,327.9L381.7,369M416.6,328.6L387.5,368.1M422.5,329.2L393.4,367.3M428.3,329.9L399.2,366.4M390.5,348.5L419.6,348.1" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M343.9,418.2 373,407.8 402.1,369.3 402.1,376.3 373,414.8 343.9,425.2Z"/><path fill="#aaaaaa" d="M373,407.8 402.1,369.3 402.1,376.3 373,414.8Z"/><path fill="url(#carbon4)" d="M373,374.1 402.1,369.3 373,407.8 343.9,418.2Z"/><path d="M378.8,373.1L349.7,416.1M384.6,372.2L355.5,414M390.5,371.2L361.4,412M396.3,370.3L367.2,409.9M358.5,396.2L387.6,388.6" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M311.9,462.7 341,450.1 370.1,411.7 370.1,418.7 341,457.1 311.9,469.7Z"/><path fill="#aaaaaa" d="M341,450.1 370.1,411.7 370.1,418.7 341,457.1Z"/><path fill="url(#carbon4)" d="M341,422.5 370.1,411.7 341,450.1 311.9,462.7Z"/><path d="M346.8,420.3L317.7,460.2M352.6,418.2L323.5,457.7M358.5,416L329.4,455.1M364.3,413.9L335.2,452.6M326.5,442.6L355.6,430.9" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M279.9,498.8 309,489.6 338.1,453.9 338.1,460.9 309,496.6 279.9,505.8Z"/><path fill="#aaaaaa" d="M309,489.6 338.1,453.9 338.1,460.9 309,496.6Z"/><path fill="url(#carbon4)" d="M309,466.3 338.1,453.9 309,489.6 279.9,498.8Z"/><path d="M314.8,463.8L285.7,497M320.6,461.3L291.5,495.1M326.5,458.9L297.4,493.3M332.3,456.4L303.2,491.4M294.5,482.6L323.6,471.8" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/></g><g style="--lag:738ms"><path fill="#5c5c5c" d="M631.9,319.9 661,353 690.1,357.1 690.1,364.1 661,360 631.9,326.9Z"/><path fill="#aaaaaa" d="M661,353 690.1,357.1 690.1,364.1 661,360Z"/><path fill="url(#carbon1)" d="M661,328.8 690.1,357.1 661,353 631.9,319.9Z"/><path d="M666.8,334.5L637.7,326.5M672.6,340.1L643.5,333.1M678.5,345.8L649.4,339.8M684.3,351.4L655.2,346.4M646.5,324.4L675.6,355.1" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M599.9,304.1 629,341.1 658.1,352.1 658.1,359.1 629,348.1 599.9,311.1Z"/><path fill="#aaaaaa" d="M629,341.1 658.1,352.1 658.1,359.1 629,348.1Z"/><path fill="url(#carbon0)" d="M629,318.7 658.1,352.1 629,341.1 599.9,304.1Z"/><path d="M634.8,325.4L605.7,311.5M640.6,332.1L611.5,318.9M646.5,338.7L617.4,326.3M652.3,345.4L623.2,333.7M614.5,311.4L643.6,346.6" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M567.9,288.6 597,327.5 626.1,339.9 626.1,346.9 597,334.5 567.9,295.6Z"/><path fill="#aaaaaa" d="M597,327.5 626.1,339.9 626.1,346.9 597,334.5Z"/><path fill="url(#carbon0)" d="M597,302.6 626.1,339.9 597,327.5 567.9,288.6Z"/><path d="M602.8,310.1L573.7,296.4M608.6,317.5L579.5,304.2M614.5,325L585.4,311.9M620.3,332.4L591.2,319.7M582.5,295.6L611.6,333.7" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M535.9,280.1 565,317.9 594.1,326.4 594.1,333.4 565,324.9 535.9,287.1Z"/><path fill="#aaaaaa" d="M565,317.9 594.1,326.4 594.1,333.4 565,324.9Z"/><path fill="url(#carbon0)" d="M565,287.5 594.1,326.4 565,317.9 535.9,280.1Z"/><path d="M570.8,295.3L541.7,287.7M576.6,303.1L547.5,295.2M582.5,310.8L553.4,302.8M588.3,318.6L559.2,310.3M550.5,283.8L579.6,322.2" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M503.9,283.2 533,316 562.1,317.4 562.1,324.4 533,323 503.9,290.2Z"/><path fill="#aaaaaa" d="M533,316 562.1,317.4 562.1,324.4 533,323Z"/><path fill="url(#carbon1)" d="M533,279.8 562.1,317.4 533,316 503.9,283.2Z"/><path d="M538.8,287.3L509.7,289.8M544.6,294.8L515.5,296.3M550.5,302.4L521.4,302.9M556.3,309.9L527.2,309.4M518.5,281.5L547.6,316.7" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#b34400" d="M471.9,299.7 501,323.4 530.1,316.3 530.1,323.3 501,330.4 471.9,306.7Z"/><path fill="#d8550a" d="M501,323.4 530.1,316.3 530.1,323.3 501,330.4Z"/><path fill="url(#sunlit)" d="M501,284.1 530.1,316.3 501,323.4 471.9,299.7Z"/><path d="M506.8,290.5L477.7,304.4M512.6,297L483.5,309.2M518.5,303.4L489.4,313.9M524.3,309.9L495.2,318.7M486.5,291.9L515.6,319.9" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M439.9,328.2 469,340.1 498.1,324.6 498.1,331.6 469,347.1 439.9,335.2Z"/><path fill="#aaaaaa" d="M469,340.1 498.1,324.6 498.1,331.6 469,347.1Z"/><path fill="url(#carbon2)" d="M469,301.8 498.1,324.6 469,340.1 439.9,328.2Z"/><path d="M474.8,306.4L445.7,330.6M480.6,310.9L451.5,333M486.5,315.5L457.4,335.3M492.3,320L463.2,337.7M454.5,315L483.6,332.4" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M407.9,365.3 437,364.9 466.1,342 466.1,349 437,371.9 407.9,372.3Z"/><path fill="#aaaaaa" d="M437,364.9 466.1,342 466.1,349 437,371.9Z"/><path fill="url(#carbon3)" d="M437,331.3 466.1,342 437,364.9 407.9,365.3Z"/><path d="M442.8,333.4L413.7,365.2M448.6,335.6L419.5,365.1M454.5,337.7L425.4,365.1M460.3,339.9L431.2,365M422.5,348.3L451.6,353.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M375.9,406.7 405,396.6 434.1,367.5 434.1,374.5 405,403.6 375.9,413.7Z"/><path fill="#aaaaaa" d="M405,396.6 434.1,367.5 434.1,374.5 405,403.6Z"/><path fill="url(#carbon4)" d="M405,368.9 434.1,367.5 405,396.6 375.9,406.7Z"/><path d="M410.8,368.6L381.7,404.7M416.6,368.3L387.5,402.7M422.5,368.1L393.4,400.6M428.3,367.8L399.2,398.6M390.5,387.8L419.6,382.1" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M343.9,448.7 373,433.8 402.1,399.7 402.1,406.7 373,440.8 343.9,455.7Z"/><path fill="#aaaaaa" d="M373,433.8 402.1,399.7 402.1,406.7 373,440.8Z"/><path fill="url(#carbon4)" d="M373,410.5 402.1,399.7 373,433.8 343.9,448.7Z"/><path d="M378.8,408.3L349.7,445.7M384.6,406.2L355.5,442.7M390.5,404L361.4,439.8M396.3,401.9L367.2,436.8M358.5,429.6L387.6,416.8" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M311.9,488.4 341,475.1 370.1,437.4 370.1,444.4 341,482.1 311.9,495.4Z"/><path fill="#aaaaaa" d="M341,475.1 370.1,437.4 370.1,444.4 341,482.1Z"/><path fill="url(#carbon4)" d="M341,452.4 370.1,437.4 341,475.1 311.9,488.4Z"/><path d="M346.8,449.4L317.7,485.7M352.6,446.4L323.5,483.1M358.5,443.4L329.4,480.4M364.3,440.4L335.2,477.8M326.5,470.4L355.6,456.3" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/></g><g style="--lag:820ms"><path fill="#5c5c5c" d="M663.9,355.9 693,381.8 722.1,376.5 722.1,383.5 693,388.8 663.9,362.9Z"/><path fill="#aaaaaa" d="M693,381.8 722.1,376.5 722.1,383.5 693,388.8Z"/><path fill="url(#carbon1)" d="M693,359.4 722.1,376.5 693,381.8 663.9,355.9Z"/><path d="M698.8,362.8L669.7,361.1M704.6,366.2L675.5,366.3M710.5,369.7L681.4,371.4M716.3,373.1L687.2,376.6M678.5,357.7L707.6,379.2" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M631.9,344.7 661,380 690.1,381.9 690.1,388.9 661,387 631.9,351.7Z"/><path fill="#aaaaaa" d="M661,380 690.1,381.9 690.1,388.9 661,387Z"/><path fill="url(#carbon1)" d="M661,355.1 690.1,381.9 661,380 631.9,344.7Z"/><path d="M666.8,360.5L637.7,351.8M672.6,365.8L643.5,358.8M678.5,371.2L649.4,365.9M684.3,376.5L655.2,372.9M646.5,349.9L675.6,381" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M599.9,331.6 629,373.9 658.1,379.6 658.1,386.6 629,380.9 599.9,338.6Z"/><path fill="#aaaaaa" d="M629,373.9 658.1,379.6 658.1,386.6 629,380.9Z"/><path fill="url(#carbon0)" d="M629,343.5 658.1,379.6 629,373.9 599.9,331.6Z"/><path d="M634.8,350.7L605.7,340.1M640.6,357.9L611.5,348.5M646.5,365.2L617.4,357M652.3,372.4L623.2,365.4M614.5,337.6L643.6,376.8" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M567.9,322 597,366.7 626.1,373.3 626.1,380.3 597,373.7 567.9,329Z"/><path fill="#aaaaaa" d="M597,366.7 626.1,373.3 626.1,380.3 597,373.7Z"/><path fill="url(#carbon0)" d="M597,330.5 626.1,373.3 597,366.7 567.9,322Z"/><path d="M602.8,339.1L573.7,330.9M608.6,347.6L579.5,339.9M614.5,356.2L585.4,348.8M620.3,364.7L591.2,357.8M582.5,326.3L611.6,370" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M535.9,319.7 565,360.8 594.1,366.1 594.1,373.1 565,367.8 535.9,326.7Z"/><path fill="#aaaaaa" d="M565,360.8 594.1,366.1 594.1,373.1 565,367.8Z"/><path fill="url(#carbon0)" d="M565,321.5 594.1,366.1 565,360.8 535.9,319.7Z"/><path d="M570.8,330.4L541.7,327.9M576.6,339.3L547.5,336.1M582.5,348.3L553.4,344.4M588.3,357.2L559.2,352.6M550.5,320.6L579.6,363.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M503.9,326.3 533,358.3 562.1,360.4 562.1,367.4 533,365.3 503.9,333.3Z"/><path fill="#aaaaaa" d="M533,358.3 562.1,360.4 562.1,367.4 533,365.3Z"/><path fill="url(#carbon1)" d="M533,319.9 562.1,360.4 533,358.3 503.9,326.3Z"/><path d="M538.8,328L509.7,332.7M544.6,336.1L515.5,339.1M550.5,344.2L521.4,345.5M556.3,352.3L527.2,351.9M518.5,323.1L547.6,359.4" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#b34400" d="M471.9,341.7 501,361 530.1,358.2 530.1,365.2 501,368 471.9,348.7Z"/><path fill="#d8550a" d="M501,361 530.1,358.2 530.1,365.2 501,368Z"/><path fill="url(#sunlit)" d="M501,327.3 530.1,358.2 501,361 471.9,341.7Z"/><path d="M506.8,333.5L477.7,345.6M512.6,339.7L483.5,349.4M518.5,345.8L489.4,353.3M524.3,352L495.2,357.1M486.5,334.5L515.6,359.6" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M439.9,365.2 469,371.1 498.1,361.5 498.1,368.5 469,378.1 439.9,372.2Z"/><path fill="#aaaaaa" d="M469,371.1 498.1,361.5 498.1,368.5 469,378.1Z"/><path fill="url(#carbon2)" d="M469,343.5 498.1,361.5 469,371.1 439.9,365.2Z"/><path d="M474.8,347.1L445.7,366.4M480.6,350.7L451.5,367.6M486.5,354.3L457.4,368.7M492.3,357.9L463.2,369.9M454.5,354.4L483.6,366.3" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M407.9,395.8 437,390.9 466.1,372.5 466.1,379.5 437,397.9 407.9,402.8Z"/><path fill="#aaaaaa" d="M437,390.9 466.1,372.5 466.1,379.5 437,397.9Z"/><path fill="url(#carbon3)" d="M437,367.6 466.1,372.5 437,390.9 407.9,395.8Z"/><path d="M442.8,368.6L413.7,394.8M448.6,369.6L419.5,393.8M454.5,370.5L425.4,392.9M460.3,371.5L431.2,391.9M422.5,381.7L451.6,381.7" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M375.9,432.4 405,421.5 434.1,393.2 434.1,400.2 405,428.5 375.9,439.4Z"/><path fill="#aaaaaa" d="M405,421.5 434.1,393.2 434.1,400.2 405,428.5Z"/><path fill="url(#carbon4)" d="M405,398.8 434.1,393.2 405,421.5 375.9,432.4Z"/><path d="M410.8,397.7L381.7,430.2M416.6,396.6L387.5,428M422.5,395.4L393.4,425.9M428.3,394.3L399.2,423.7M390.5,415.6L419.6,407.4" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/><path fill="#5c5c5c" d="M343.9,473.8 373,462.2 402.1,424.8 402.1,431.8 373,469.2 343.9,480.8Z"/><path fill="#aaaaaa" d="M373,462.2 402.1,424.8 402.1,431.8 373,469.2Z"/><path fill="url(#carbon4)" d="M373,436 402.1,424.8 373,462.2 343.9,473.8Z"/><path d="M378.8,433.8L349.7,471.5M384.6,431.5L355.5,469.2M390.5,429.3L361.4,466.8M396.3,427L367.2,464.5M358.5,454.9L387.6,443.5" stroke="#fff" stroke-opacity=".29" stroke-width=".65" fill="none"/></g></svg></div>
+  </div>
+</section>
+
+<section id="figures" class="facts" aria-label="Power Bolt in numbers">
+  <div class="wrap measures" data-stagger>
+    <a href="#projects"><strong><span data-count="1200">1,200</span><em>+</em></strong>Solar installations</a>
+    <a href="#solutions"><strong>2.5 MW<em>+</em></strong>Industrial system scale</a>
+    <a href="#contact"><strong>03</strong>Offices in Myanmar</a>
+    <a href="#about"><strong>2020</strong>Year established</a>
+  </div>
+</section>
+<section id="profile" class="profile wrap block">
+  <div class="overview">
+    <div class="profile-copy" data-rise>
+      <p class="tag">Company profile</p>
+      <h2>Power Bolt<br>Engineering<em>.</em></h2>
+      <p class="profile-lead">We design and install solar power and battery storage systems across Myanmar, from family homes to <span>multi-megawatt</span> industrial sites.</p>
+      <p>Our team also provides mechanical and electrical engineering, system monitoring and maintenance.</p>
+    </div>
+    <figure class="products" data-rise>
+      <img src="assets/products.webp" alt="SOLEVO lithium battery, solar panel and Growatt inverter" width="1005" height="670" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section class="block wrap" id="solutions">
+  <div class="title" data-rise>
+    <div><p class="tag">Solar solutions</p><h2>What do you need<br>to power<em>?</em></h2></div>
+    <p>Every design starts with your daily power use, the space available and the equipment you need during an outage.</p>
+  </div>
+  <div class="ranges" data-stagger>
+    <article id="residential"><svg class="ico" aria-hidden="true"><use href="#house"/></svg> <h3>Residential</h3><strong>1–20 kW</strong><p>Keep home essentials running, from lights and fans to a water pump.</p></article>
+    <article id="commercial"><svg class="ico" aria-hidden="true"><use href="#shop"/></svg> <h3>Commercial</h3><strong>20–200 kW</strong><p>Match solar production to the opening hours of your shop, office or clinic.</p></article>
+    <article id="industrial"><svg class="ico" aria-hidden="true"><use href="#plant"/></svg> <h3>Industrial</h3><strong>200 kW–2.5 MW+</strong><p>Plan around production shifts, motors, critical loads and existing generators.</p></article>
+  </div>
+    <div id="services">
+    <div class="service-intro">
+      <h3>Industry focus<br>&amp; services<em>.</em></h3>
+      <div class="equipment" data-scene>
+        <figure><img src="assets/battery.webp" alt="A modular battery stack beside wall-mounted power equipment" width="308" height="352" loading="lazy"><figcaption>Battery storage</figcaption></figure>
+        <figure><img src="assets/inverter.webp" alt="A solar inverter installed on a metal frame" width="535" height="401" loading="lazy"><figcaption>Solar inverter</figcaption></figure>
+      </div>
+    </div>
+    <div class="capabilities">
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M8 21H40L45 38H3ZM19 21L17 38M29 21L31 38M6 29H42M24 38V44M16 44H32"/><path pathLength="1" d="M17 15A7 7 0 0 1 31 15M24 2V4M12 6L14 8M36 6L34 8"/></svg><div><h4>Solar energy systems</h4><p>We design on-grid and off-grid systems for homes, businesses and industrial sites. We plan panel placement, mounting, inverter selection and connections.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M10 10H38V43H10ZM19 10V4H29V10M14 37H16M32 37H34"/><path pathLength="1" d="M26 16L18 27H29L22 36"/></svg><div><h4>Battery storage &amp; backup</h4><p>Our battery energy storage systems (BESS) store surplus solar power in lithium-ion batteries. We size them for your essential circuits and the hours of backup you need.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M19 13L10 30M29 13L38 30M15 37H33M4 32H14V42H4ZM34 32H44V42H34ZM19 5H29V15H19Z"/><path pathLength="1" d="M25 19L19 26H28L23 33"/></svg><div><h4>Hybrid power systems</h4><p>We integrate solar panels, batteries, the grid and your generator so they can work together as demand changes.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M6 8H42V41H6ZM6 16H42M12 12H14M19 12H21M26 12H28M13 24V32M35 24V32"/><path pathLength="1" d="M26 21L20 29H28L23 36"/></svg><div><h4>Mechanical &amp; electrical engineering</h4><p>Our M&amp;E services cover electrical design, power distribution, lighting installation, generator integration and energy efficiency in buildings.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M4 7H44V35H4ZM24 35V42M15 42H33"/><path pathLength="1" d="M9 25H16L21 15L27 29L32 20H39"/></svg><div><h4>Energy management &amp; maintenance</h4><p>Smart monitoring helps you see where you can reduce energy costs. We check battery health, troubleshoot faults and plan upgrades.</p></div></article>
+      <a class="plain accent" href="#contact">Talk through your site</a>
+    </div>
+  </div>
+
+</section>
+<section id="projects" class="projects">
+  <div class="wrap block surge-projects">
+  <div class="title"><div><p class="tag">Projects</p><h2>Built for the roof<em>.</em></h2></div><p class="project-intro">Our teams work across Myanmar on residential, commercial, industrial, NGO and institutional projects.</p></div>
+  <div class="array-wall" data-scene>
+    <figure style="--i:0"><img src="assets/business.webp" alt="Solar panels above a single-storey building" loading="lazy" width="336" height="189"><figcaption>Low roofline</figcaption></figure>
+    <figure style="--i:1"><img src="assets/installation.webp" alt="Power Bolt installers positioning panels on a blue roof" loading="lazy" width="623" height="467"><figcaption>Panel placement</figcaption></figure>
+    <figure style="--i:2"><img src="assets/greenroof.webp" alt="Panels on both sides of a pitched green roof" loading="lazy" width="492" height="492"><figcaption>Pitched roof</figcaption></figure>
+    <figure style="--i:3"><img src="assets/roof.webp" alt="Solar array raised on a steel frame" loading="lazy" width="396" height="198"><figcaption>Raised frame</figcaption></figure>
+  </div>
+  <div id="featured">
+  <div class="reference-title">
+    <h3>Featured projects<em>.</em></h3>
+    <a class="plain accent" href="#contact">Discuss a similar project</a>
+  </div>
+  <div class="project-pair">
+    <article data-scene>
+      <div class="project-mark"><img src="assets/unhabitat.png" alt="" width="144" height="96" loading="lazy"></div>
+      <div><p class="sector">Institutional</p><h4>UN-Habitat</h4><p>Solar installations meeting international standards.</p></div>
+    </article>
+    <article data-scene>
+      <div class="project-mark"><img src="assets/mam.png" alt="" width="116" height="78" loading="lazy"></div>
+      <div><p class="sector">Healthcare</p><h4>Medical Action Myanmar</h4><p>Reliable solar power systems for healthcare facilities.</p></div>
+    </article>
+  </div>
+  <div class="programmes" id="programmes">
+    <h3>Programmes<em>.</em></h3>
+    <div class="project-pair">
+      <article data-scene>
+        <svg viewBox="0 0 164 108" class="programme-art" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <g class="sun-disc"><circle cx="108" cy="39" r="23" fill="var(--orange)" stroke="none"/><path d="M108 6V1M131 16L136 11M141 38H149M84 16L79 11M132 62L138 68"/></g>
+          <path d="M7 96H157M22 96V78M80 96V78M55 96V88M119 96V78M32 96V85H42V96M7 78L34 36H140L113 78Z" fill="var(--paper)"/>
+          <path d="M34 36L8 78H114L140 36Z" fill="var(--orange)" fill-opacity=".2"/>
+          <path d="M60 36L34 78M87 36L61 78M113 36L87 78M21 57H127M140 36L155 78H114M147 78V96"/>
+          <path class="ink-line" pathLength="1" d="M9 77L35 36H140L155 77"/>
+        </svg>
+        <h4>Solar Installation Business Development</h4>
+      </article>
+      <article data-scene>
+        <svg viewBox="0 0 164 108" class="programme-art" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <g class="sun-disc"><circle cx="40" cy="48" r="28" fill="var(--orange)" fill-opacity=".45" stroke="none"/></g>
+          <path d="M6 96H158M13 96V72L34 54L55 72V96M27 96V79H39V96M68 96V51H95V96M76 61H87M76 71H87M76 81H87M106 96V67L129 56V67L151 56V96M114 79H122M132 79H140"/>
+          <path class="ink-line" pathLength="1" d="M18 44Q42 9 79 25T146 11"/>
+          <g fill="var(--orange)"><circle cx="18" cy="44" r="5"/><circle cx="79" cy="25" r="5"/><circle cx="146" cy="11" r="5"/></g>
+        </svg>
+        <h4>Market Expansion Program <span>— VSDP Phase III</span></h4>
+      </article>
+    </div>
+  </div>
+</div>
+
+</div>
+
+  <div class="wrap partner-group">
+    <h3 class="clients-head" id="partners">Clients &amp; partners</h3>
+    <div class="client-marks marks" data-stagger><div><img class="swisscontact" alt="" src="assets/swisscontact.png" loading="lazy" width="114" height="58"><span>Swisscontact</span></div>
+<div><img class="unhabitat" alt="" src="assets/unhabitat.png" loading="lazy" width="114" height="58"><span>UN-Habitat</span></div>
+<div><img class="drface" alt="" src="assets/drface.png" loading="lazy" width="114" height="58"><span>Dr.Face</span></div>
+<div><img class="medicare" alt="" src="assets/medicare.png" loading="lazy" width="114" height="58"><span>Medicare</span></div>
+<div><img class="mam" alt="" src="assets/mam.png" loading="lazy" width="114" height="58"><span>Medical Action Myanmar</span></div>
+<div><img class="malteser" alt="" src="assets/malteser.png" loading="lazy" width="114" height="58"><span>Malteser International</span></div></div>
+  </div>
+</section>
+<section id="technology" class="technology">
+  <div class="wrap block">
+    <div class="title" data-rise><div><p class="tag">Technology partners</p><h2>Equipment brands<em>.</em></h2></div>
+      <p>We match panels, inverters and batteries to each site. Our portfolio also includes mounting systems, charge controllers and our own SOLEVO product line.</p></div>
+    <div class="catalog" data-stagger>
+      <div><h3>Solar panels</h3><div class="marks"><div><img class="jinko" alt="" src="assets/jinko.png" loading="lazy" width="114" height="58"><span>JinkoSolar</span></div>
+<div><img class="prime" alt="" src="assets/prime.png" loading="lazy" width="114" height="58"><span>Prime</span></div></div></div>
+      <div><h3>Inverters</h3><div class="marks"><div><img class="growatt" alt="" src="assets/growatt.png" loading="lazy" width="114" height="58"><span>Growatt</span></div>
+<div><img class="deye" alt="" src="assets/deye.png" loading="lazy" width="114" height="58"><span>Deye</span></div>
+<div><img class="must" alt="" src="assets/must.png" loading="lazy" width="114" height="58"><span>MUST</span></div>
+<div><img class="huawei" alt="" src="assets/huawei.png" loading="lazy" width="114" height="58"><span>Huawei</span></div>
+<div><img class="auxsol" alt="" src="assets/auxsol.png" loading="lazy" width="114" height="58"><span>AUXSOL</span></div>
+<div><img class="roman" alt="" src="assets/roman.png" loading="lazy" width="114" height="58"><span>Roman</span></div></div></div>
+      <div><h3>Batteries</h3><div class="marks"><div><img class="okaya" alt="" src="assets/okaya.png" loading="lazy" width="114" height="58"><span>Okaya</span></div>
+<div><img class="solevo" alt="" src="assets/solevo.png" loading="lazy" width="114" height="58"><span>SOLEVO</span></div></div></div>
+    </div>
+  </div>
+</section>
+<section class="wrap block portfolio" id="portfolio">
+  <div class="title" data-rise>
+    <div><p class="tag">Product portfolio</p><h2>Inside the system<em>.</em></h2></div>
+    <p>We source equipment from global Tier-1 brands and develop our own SOLEVO range. Components undergo quality checks for durability in different environments.</p>
+  </div>
+  <div class="portfolio-grid">
+    <div class="product-list" data-stagger>
+      <h3>Tier-1 solar panels</h3><h3>Solar inverters</h3><h3>Mounting systems</h3><h3>Lithium batteries</h3><h3>Charge controllers</h3><h3>SOLEVO <small>Our own energy product line</small></h3>
+    </div>
+    <div class="expo" data-rise><img src="assets/showroom.webp" alt="Power Bolt equipment display with inverters and battery cabinets" loading="lazy" width="960" height="720"><img src="assets/exhibition.webp" alt="Visitors at Power Bolt’s energy exhibition stand" loading="lazy" width="868" height="651"></div>
+  </div>
+</section>
+
+<section id="process" class="process">
+  <div class="wrap block">
+    <p class="tag">Our process</p>
+    <h2 data-rise>From survey to support<em>.</em></h2>
+    <ol class="sequence" data-stagger>
+      <li><span>01</span><h3>Site survey</h3><p>We assess energy use on site and calculate the electrical load of your equipment.</p><img src="assets/survey.webp" alt="Engineers looking at site drawings" loading="lazy" width="620" height="465"></li>
+      <li><span>02</span><h3>System design</h3><p>We size the solar array, batteries and inverter, then plan the electrical layout for efficiency and long-term performance.</p><img src="assets/planning.webp" alt="Planning a system layout" loading="lazy" width="649" height="433"></li>
+      <li><span>03</span><h3>Installation</h3><p>We fit panels, integrate battery storage and set up grid connections following international safety and engineering standards.</p><img src="assets/lift.webp" alt="Installation team lifting a panel" loading="lazy" width="468" height="702"></li>
+      <li><span>04</span><h3>After-sales care</h3><p>We monitor performance, manage battery health, troubleshoot faults and upgrade your system as demand grows.</p><img src="assets/support.webp" alt="Team inspecting inverter connections" loading="lazy" width="476" height="317"></li>
+    </ol>
+  </div>
+</section>
+<section id="strengths" class="strengths">
+  <div class="wrap block">
+    <div><p class="tag">Why Power Bolt</p><h2>Beyond installation<em>.</em></h2>
+      <p>We work with equipment partners to provide quality components, reliable performance and warranty support.</p></div>
+    <ul data-stagger><li>1,200+ installations</li><li>Engineering-led design</li><li>Tier-1 global partners</li><li>Nationwide operations</li><li>Our SOLEVO range</li><li>After-sales support</li></ul>
+  </div>
+</section>
+
+<section id="about" class="wrap block">
+  <div class="company">
+    <div data-rise><p class="tag">About Power Bolt</p><h2>Built in Myanmar<em>.</em></h2>
+      <p>We started with residential solar in 2020, helping families cope with unreliable power. Power Bolt Engineering Company Limited was registered in 2024.</p>
+      <p>Today, our teams in Yangon, Mandalay and Taunggyi design, install and look after energy systems for homes, businesses and communities.</p>
+    </div>
+    <figure class="staff" data-rise><img src="assets/staff.webp" width="858" height="573" loading="lazy" alt="The Power Bolt team outside the company office"><figcaption>Power Bolt Engineering Company Limited</figcaption></figure>
+  </div>
+    <div id="purpose" aria-label="Vision and mission" role="group">
+    <article data-scene>
+      <figure><img src="assets/field.webp" alt="Power Bolt installers positioning a solar panel on a rooftop" width="563" height="739" loading="lazy"></figure>
+      <div><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M4 32H44M9 38H31M17 44H25M5 25H9M39 25H43M24 5V10M10 11L14 15M38 11L34 15"/><path pathLength="1" d="M12 31A13 13 0 1 1 36 31Z"/></svg><h3>Our vision</h3>
+        <p>To be Myanmar’s most trusted energy solutions company, known for excellence in solar energy, power systems and engineering services.</p>
+      </div>
+    </article>
+    <article data-scene>
+      <figure><img src="assets/exhibition.webp" alt="Visitors exploring energy systems with the Power Bolt team at an exhibition" width="868" height="651" loading="lazy"></figure>
+      <div><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M24 3V9M24 39V45M3 24H9M39 24H45M42 24A18 18 0 1 1 6 24A18 18 0 1 1 42 24Z"/><path pathLength="1" d="M34 14L27 27L14 34L21 21ZM21 21L27 27"/></svg><h3>Our mission</h3>
+        <p>To give homes, businesses and communities reliable, high-quality power through innovation, engineering expertise and trusted partnerships.</p>
+      </div>
+    </article>
+  </div>
+  <div class="principles" id="values">
+    <h3>Our core values<em>.</em></h3>
+    <div class="values">
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M16 19A7 7 0 1 0 16 5A7 7 0 1 0 16 19ZM4 39V34Q4 24 16 24Q20 24 22 25M4 39H21"/><path pathLength="1" d="M34 40L25 31C18 23 29 16 34 23C39 16 50 23 43 31Z"/></svg><div><h4>Customers first</h4><p>We listen to what each customer needs and stay involved after installation.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M24 4Q14 10 7 10V22C7 33 16 40 24 44C32 40 41 33 41 22V10Q34 10 24 4Z"/><path pathLength="1" d="M16 23L22 29L33 17"/></svg><div><h4>Quality &amp; reliability</h4><p>We choose equipment that can perform consistently in the conditions at each site.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M20 41H8V5H28L36 13V18M28 5V14H36M14 14H20M14 21H22M14 28H17"/><path pathLength="1" d="M39 30A8 8 0 1 1 23 30A8 8 0 1 1 39 30ZM37 36L44 43"/></svg><div><h4>Integrity &amp; transparency</h4><p>We explain our recommendations clearly and conduct business honestly and ethically.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M18 35C18 29 11 28 11 19A13 13 0 1 1 37 19C37 28 30 29 30 35ZM18 40H30M22 44H26M6 7L9 10M42 7L39 10M3 21H6M42 21H45"/><path pathLength="1" d="M26 12L19 21H28L22 29"/></svg><div><h4>Clean energy innovation</h4><p>We adopt new technologies that make solar power more efficient and practical.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M10 34C3 17 19 9 40 6C43 29 35 43 14 38M5 44Q17 29 32 17"/><path pathLength="1" d="M17 22V30H27M26 15V22H32"/></svg><div><h4>Sustainability</h4><p>We use renewable energy and responsible engineering practices to reduce environmental impact.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M4 23L14 15L24 23L34 15L44 23M7 21V38H41V21M14 38V30H20V38M28 38V30H34V38M3 42H45"/><path pathLength="1" d="M18 12A6 6 0 0 1 30 12M24 2V4M13 7L15 8M35 7L33 8"/></svg><div><h4>Community empowerment</h4><p>We help more communities gain access to dependable power.</p></div></article>
+    </div>
+  </div>
+
+  <div class="leadership" id="leadership">
+    <h3>Leadership</h3>
+    <div class="leaders" data-stagger>
+      <figure><div><img src="assets/zwe.webp" width="322" height="482" alt="Zwe Htet Zaw" loading="lazy"></div><figcaption><strong>Zwe Htet Zaw</strong>Managing Director &amp; Co-Founder</figcaption></figure>
+      <figure><div><img src="assets/sein.webp" width="263" height="229" alt="Sein Bo Win" loading="lazy"></div><figcaption><strong>Sein Bo Win</strong>Chief Executive Officer</figcaption></figure>
+      <figure><div><img src="assets/ye.webp" width="189" height="301" alt="Ye Htet Zaw" loading="lazy"></div><figcaption><strong>Ye Htet Zaw</strong>Director</figcaption></figure>
+    </div>
+  </div>
+    <div id="organization" aria-labelledby="team-heading" role="group">
+    <div class="people-intro">
+      <h3 id="team-heading">Team structure<em>.</em></h3>
+      <figure data-scene>
+        <img src="assets/workshop.webp" alt="Power Bolt staff at a technical workshop" width="469" height="313" loading="lazy">
+        <figcaption><strong>21</strong> <span>people across<br>six functions</span></figcaption>
+      </figure>
+    </div>
+    <div class="organisation-chart" data-scene role="group" aria-label="Organisational chart">
+      <div class="officer principal">
+        <strong>Managing Director</strong>
+      </div>
+      <div class="officers" role="group" aria-label="Director and CEO under the Managing Director">
+        <div class="officer"><strong>Director</strong></div>
+        <div class="officer"><strong>Chief Executive Officer (CEO)</strong></div>
+      </div>
+      <h4 id="functions-heading">Our teams</h4>
+      <ul class="departments" aria-labelledby="functions-heading">
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M6 5V41H43M13 31L23 20L29 24L41 10"/><path pathLength="1" d="M29 10H41V22"/></svg><span>Management &amp; business development</span></li>
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M7 5H26M7 5V41H41V23M14 34V22M14 34H26M14 11H18M14 16H18"/><path pathLength="1" d="M21 26L23 18L37 4L44 11L30 25L21 26ZM33 8L40 15"/></svg><span>Engineering &amp; system design</span></li>
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M28 8Q34 3 41 7L33 15L34 20L39 21L44 16Q46 29 31 30L17 44L7 34L22 20Q21 13 28 8Z"/><path pathLength="1" d="M11 34L17 40M15 32L19 36"/></svg><span>Installation &amp; field operations</span></li>
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M6 27V23A18 18 0 0 1 42 23V32Q42 42 29 42H23M12 32H8Q5 32 5 29V23H12ZM36 23H43V29Q43 32 40 32H36Z"/><path pathLength="1" d="M18 25L23 30L31 19"/></svg><span>Technical support &amp; after-sales</span></li>
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M17 8H8V42H40V8H31M17 5H31V13H17Z"/><path pathLength="1" d="M15 26L21 32L33 20"/></svg><span>Project management</span></li>
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M6 8H42V34H25L15 42V34H6Z"/><path pathLength="1" d="M14 17H34M14 25H27"/></svg><span>Sales &amp; customer relations</span></li>
+      </ul>
+    </div>
+  </div>
+
+</section>
+<section id="awards" class="awards">
+  <div class="wrap block">
+    <div class="title" data-rise>
+      <div><p class="tag"><svg class="ico" aria-hidden="true"><use href="#medal"/></svg> Recognition · 2026</p><h2>Awards &amp; honours<em>.</em></h2></div>
+      <p>Power Bolt Engineering and director Ye Htet Zaw were recognised at the Asia SME 100 Awards 2026 with the Business Excellence Award and Asia Rising Star Business of the Year.</p>
+    </div>
+    <div class="accolades" data-stagger><article><a class="award-photo" href="assets/sme.webp" aria-label="View Asia Best Choice SME of the Year"><img loading="lazy" width="280" height="180" alt="Asia Best Choice SME of the Year 2026" src="assets/sme.webp"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Asia SME 100 · 2026</small><h3>Asia Best Choice SME of the Year</h3><p>The plaque recognises business excellence and growth in the region.</p></article>
+<article><a class="award-photo" href="assets/enterprise.webp" aria-label="View Asia Enterprise Excellence Brand of the Year"><img loading="lazy" width="280" height="180" alt="Asia Enterprise Excellence Brand of the Year 2026" src="assets/enterprise.webp"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Asia SME 100 · 2026</small><h3>Asia Enterprise Excellence Brand of the Year</h3><p>Brand recognition at the Business Excellence Summit.</p></article>
+<article><a class="award-photo" href="assets/rising.webp" aria-label="View Asia Rising Star Business of the Year"><img loading="lazy" width="280" height="180" alt="Asia Rising Star Business of the Year 2026" src="assets/rising.webp"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Regional recognition · 2026</small><h3>Asia Rising Star Business of the Year</h3><p>A trophy recognising the growth of Power Bolt and the work of its team.</p></article>
+<article><a class="award-photo" href="assets/visionary.webp" aria-label="View ASEAN Outstanding Visionary Leader of the Year"><img loading="lazy" width="280" height="180" alt="ASEAN Outstanding Visionary Leader of the Year 2026" src="assets/visionary.webp"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Phnom Penh · 2026</small><h3>ASEAN Outstanding Visionary Leader of the Year</h3><p>Recognition for director Ye Htet Zaw’s leadership and innovation in engineering.</p></article></div>
+  </div>
+</section>
+<section id="contact" class="contact">
+  <div class="wrap block contact-grid">
+    <div data-rise>
+      <p class="tag">Contact us</p><h2>Tell us about<br>your site<em>.</em></h2>
+      <p>Where is your site, what needs to stay on and how long do you need backup power?</p>
+      <div class="contact-actions" role="group" aria-label="Contact Power Bolt Engineering">
+        <a class="contact-action contact-phone" href="tel:+959782405066">
+          <svg class="ico" aria-hidden="true"><use href="#phone"/></svg> <span><small>Call us</small><b>09 782 405 066</b></span>
+        </a>
+        <button type="button" class="contact-action contact-email" data-copy="email">
+          <svg class="ico" aria-hidden="true"><use href="#envelope"/></svg> <span><small>Copy email</small><b>powerboltengineering@gmail.com</b></span> <svg class="ico" aria-hidden="true"><use href="#duplicate"/></svg>
+        </button>
+        <a class="contact-action facebook-link" href="https://www.facebook.com/powerboltengineer/" target="_blank" rel="noopener noreferrer" aria-label="Visit Power Bolt Engineering on Facebook, @powerboltengineer (opens in a new tab)">
+          <svg class="ico" aria-hidden="true"><use href="#facebook"/></svg> <span><small>Visit Facebook</small><b>@powerboltengineer</b></span>
+        </a>
+        <div class="copy-feedback">
+          <span role="status" aria-live="polite" aria-atomic="true"></span>
+          <input type="text" readonly aria-label="Select and copy" hidden>
+        </div>
+      </div>
+    </div>
+    <div class="offices" data-stagger>
+      <article><h3><svg class="ico" aria-hidden="true"><use href="#pin"/></svg> Yangon <small>Head office</small></h3><address>No. 1182, U Wi Sa Ra Road, Ward 42, Yangon, Myanmar</address></article>
+      <article><h3><svg class="ico" aria-hidden="true"><use href="#pin"/></svg> Mandalay</h3><address>33-33B, 65th Street, Mandalay</address></article>
+      <article><h3><svg class="ico" aria-hidden="true"><use href="#pin"/></svg> Taunggyi</h3><address>San Pan Road, Pyidawtha Ward, Ko Ju Building No. 16, Taunggyi</address></article>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">
+  <a class="brand" href="#home"><img src="assets/power-bolt.png" alt="Power Bolt Engineering home" width="740" height="120" loading="lazy"></a>
+  <small>© 2026 Power Bolt Engineering Company Limited</small>
+  <a class="plain" href="#home">Back to top</a>
+</div></footer>
+<dialog aria-labelledby="caption"><button aria-label="Close photograph" class="round"><svg class="ico" aria-hidden="true"><use href="#close"/></svg></button><img alt=""><p id="caption"></p></dialog>
+</body></html>

@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en" data-design="district">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Power Bolt Engineering | Solar, storage &amp; electrical systems in Myanmar</title>
+  <meta name="description" content="Explore solar power, battery backup and electrical engineering for homes, businesses and industrial sites in Myanmar. Meet the Power Bolt team in Yangon, Mandalay and Taunggyi.">
+  <meta name="theme-color" content="#f4f4f4">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+  <style>.brand img{filter:url(#white-mark)}</style>
+  <script src="showcase.js" defer></script>
+<style>
+header{--header:#f4f4f4;background:var(--header);color:var(--ink)}
+header .bar{border-color:var(--rule)}
+header .brand img{filter:url(#ink-mark)}
+:root{--radius:16px}
+header .contact-us{color:white;background:#282828}
+.district{padding-top:var(--head);background:#f4f4f4;overflow:hidden}
+.street-copy{position:relative;text-align:center;padding-top:clamp(46px,4.7vw,86px)}
+.district .kicker{font-size:clamp(.7rem,.92vw,.94rem);justify-content:center;color:#575757;letter-spacing:.1em;gap:13px;margin-bottom:20px}
+.district .kicker span{width:5px;height:5px;border-radius:50%;background:#e36010}
+.district h1{font-size:clamp(3.5rem,7.3vw,8.1rem);letter-spacing:-.037em;line-height:.99}
+.district h1+p{max-width:33em;margin:21px auto 25px;font-size:clamp(1.05rem,1.3vw,1.4rem)}
+.street{margin-top:clamp(0px,.6vw,14px);display:flex;justify-content:center;align-items:flex-end}
+.city{width:max(880px,100%);flex:none;display:block}
+.outer-blocks{display:none}
+.district.in-frame .service-van{animation:delivery 3.85s cubic-bezier(.15,.22,.28,1) backwards}
+.district.in-frame .morning{animation:morning-sun 1.7s var(--ease) backwards}
+.district.in-frame .street-copy{animation:lift .73s var(--ease) backwards}
+.district.in-frame .window-glow{animation:windows 1.1s ease-out .75s backwards}
+@keyframes delivery{from{transform:translateX(-925px)}to{transform:translateX(0)}}
+@keyframes morning-sun{from{transform:translateY(170px)}}
+@keyframes windows{from{opacity:0}}
+@media(max-width:740px){
+ .street-copy{padding-top:42px}.district .kicker{gap:9px;letter-spacing:.06em;font-size:clamp(.57rem,2.67vw,.72rem)}
+ .district h1{font-size:clamp(2.55rem,12.5vw,5.5rem);max-width:10.2em;margin-inline:auto}
+ .district h1+p{font-size:1rem;max-width:25em;margin:16px auto 22px}
+ .street{margin-top:24px}.city{width:1020px}
+}
+@media(min-width:1040px) and (max-height:780px){
+ .street-copy{padding-top:27px}.district h1{font-size:min(6.4vw,86px)}
+ .district .kicker{margin-bottom:11px}.district h1+p{margin-block:14px 17px;font-size:1.06rem}
+ .street{height:clamp(218px,38vh,285px);margin-top:0;background:linear-gradient(transparent 95%,#383838 95%)}
+ .city{width:auto;height:100%;overflow:visible}.outer-blocks{display:block}
+ @keyframes delivery{from{transform:translateX(-1700px)}to{transform:translateX(0)}}
+}
+
+.district-projects #featured{margin-top:var(--pad)}
+.solar-route{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2%}
+.solar-route::before{content:"";position:absolute;top:10px;left:11.8%;right:11.8%;height:2px;background:var(--bolt);transform-origin:left}
+.solar-route figure{position:relative;padding-top:45px;overflow:hidden}
+.solar-route figure::before{content:"";position:absolute;top:0;left:calc(50% - 11px);width:12px;aspect-ratio:1;border-radius:50%;background:var(--bolt);border:5px solid var(--base);outline:1px solid var(--bolt);outline-offset:-1px}
+.solar-route figure img{height:auto;aspect-ratio:1.2;border-radius:48% 48% 7% 7% / 55% 55% 8% 8%}
+.solar-route figure figcaption{font-size:clamp(.93rem,1.23vw,1.45rem);text-align:center;font-weight:580;margin-top:15px}
+.solar-route.in-frame::before{animation:route-travel 1.25s var(--ease)}
+.solar-route.in-frame figure{animation:stop-arrival .73s var(--ease) calc(var(--i)*.21s) backwards}
+@keyframes route-travel{from{transform:scaleX(0)}}
+@keyframes stop-arrival{from{transform:translateY(12px);opacity:0}}
+@media(max-width:740px){
+ .solar-route{grid-template-columns:1fr;gap:15px}.solar-route::before{top:12%;bottom:12%;left:10px;height:auto;width:2px;transform-origin:top}
+ .solar-route.in-frame::before{animation-name:route-down}
+ .solar-route figure{display:flex;align-items:center;padding:0 0 0 38px;gap:17px}
+ .solar-route figure::before{left:0;top:calc(50% - 11px)}
+ .solar-route figure img{width:44%;border-radius:var(--radius)}
+ .solar-route figure figcaption{text-align:left;margin:0}
+}
+@keyframes route-down{from{transform:scaleY(0)}}
+
+/* Shared reading scale and drawings */
+:root{--detail-gap:clamp(52px,6.4vw,114px);--pict:var(--orange);--paper:var(--wash);--soft:color-mix(in srgb,var(--orange) 13%,var(--base))}
+#purpose,#services,#values,#programmes,#featured,#organization{scroll-margin-top:clamp(16px,2.3vw,38px)}
+#services,#purpose,#organization{margin-top:var(--detail-gap)}
+:is(#purpose,#services,#values,#featured,#organization) :is(article,div,figure,h4,p,span){min-width:0}
+:is(#services,#values,#featured,#organization) h3{font-size:clamp(1.92rem,3.1vw,3.42rem);line-height:1.07;letter-spacing:-.024em}
+:is(.capabilities,.values,.project-pair) h4{font-size:clamp(1.23rem,1.62vw,1.86rem);line-height:1.2;letter-spacing:-.02em}
+:is(.capabilities,.values,.project-pair) h4+p{margin-top:9px;font-size:clamp(1rem,1.06vw,1.14rem);line-height:1.57}
+.emblem{width:54px;display:block;aspect-ratio:1;flex:none;color:var(--ink)}
+.emblem path+path,.ink-line{stroke:var(--pict);stroke-width:3;stroke-dasharray:1 1}
+.in-frame .emblem path+path,.in-frame .ink-line{animation:detail-trace .95s ease-out var(--lag,0s) backwards}
+@keyframes detail-trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes detail-show{from{transform:translateY(9px);opacity:.58}to{transform:none;opacity:1}}
+@keyframes detail-bloom{from{transform:scale(.78);opacity:.3}to{transform:scale(1);opacity:1}}
+@keyframes detail-panel{from{transform:scale(1.055)}to{transform:scale(1)}}
+@keyframes detail-span{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* Purpose and principles */
+#purpose,.project-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,3.3vw,64px)}
+#purpose figure,.equipment figure,.people-intro figure{overflow:hidden;border-radius:var(--radius)}
+#purpose img,.equipment img,.people-intro img{width:100%;object-fit:cover}
+#purpose img{aspect-ratio:2;object-position:50% 62%}
+#purpose article:first-child img{object-position:50% 81%}
+#purpose .in-frame img,.equipment.in-frame img{animation:detail-panel 1.3s var(--ease) backwards}
+#purpose article>div{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:14px 17px;margin-top:25px}
+#purpose h3{font-size:clamp(1.65rem,2.5vw,3rem)}
+#purpose p{grid-column:1/-1;font-size:clamp(1.11rem,1.45vw,1.64rem);line-height:1.48;letter-spacing:-.015em;max-width:44em}
+#purpose .emblem{width:43px}
+#values .values{gap:clamp(18px,2vw,36px) 4%}
+.values article{border-top:1px solid var(--rule);padding:clamp(22px,2.5vw,41px) 0 6px}
+.values .emblem{margin-bottom:23px}
+.values article:nth-child(3n+2){--lag:.1s}
+.values article:nth-child(3n){--lag:.2s}
+.values .in-frame .emblem{animation:detail-bloom .63s var(--ease) var(--lag,0s) backwards}
+
+/* Shared leadership, then the functions as a single group */
+#organization,#services{display:grid;align-items:center;grid-template-columns:36% minmax(0,1fr);gap:6%}
+.people-intro figure{margin-top:28px}
+.people-intro img{aspect-ratio:1.5}
+.people-intro figcaption{display:flex;gap:20px;align-items:center;background:var(--night);color:#fff;line-height:1.25;padding:20px 7%;font-weight:520}
+.people-intro figcaption strong{font-size:clamp(3.5rem,6.4vw,6.7rem);line-height:1;color:var(--orange);letter-spacing:-.028em}
+.people-intro .in-frame strong{animation:detail-show .75s var(--ease)}
+.organisation-chart{--joint:clamp(32px,3vw,50px);--branch:var(--pict)}
+.officer{position:relative;text-align:center;line-height:1.35;display:grid;align-content:center;background:var(--wash);padding:16px 10px;border-radius:calc(var(--radius) * .68);gap:4px}
+.officer strong{font-size:clamp(1.04rem,1.32vw,1.5rem);letter-spacing:-.02em;font-weight:640;text-wrap:balance;overflow-wrap:anywhere}
+.principal{margin:auto;width:min(86%,345px);background:var(--panel);color:#fff}
+.principal strong{font-size:clamp(1.18rem,1.53vw,1.65rem)}
+.officers{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding-block:var(--joint);background:linear-gradient(var(--branch),var(--branch)) center bottom / 2px calc(var(--joint)*.5 + 1px) no-repeat}
+.officers .officer{margin-inline:3%}
+.principal:after,.officers:before,.officers .officer:before{content:"";position:absolute;background:var(--branch);height:calc(var(--joint) * .5 + 1px);width:2px;left:calc(50% - 1px);top:100%}
+.officers:before{top:calc(var(--joint) * .5);height:2px;left:25%;width:50%}
+.officers .officer:before{top:auto;bottom:100%}
+.officers:after{content:"";position:absolute;left:calc(25% - 1px);right:calc(25% - 1px);bottom:calc(var(--joint) * .5);height:calc(var(--joint) * .5);border:2px solid var(--branch);border-top:0;box-sizing:border-box}
+.organisation-chart.in-frame .officers:before{animation:detail-span .47s var(--ease) backwards}
+.organisation-chart h4{display:flex;align-items:center;gap:16px;margin:8px 0 12px;color:var(--accent);font:690 .79rem/1.5 DM,Arial,sans-serif;text-transform:uppercase;letter-spacing:.13em}
+.organisation-chart h4:before,.organisation-chart h4:after{content:"";height:1px;background:var(--rule);flex:1}
+.departments{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%}
+.departments li{display:flex;align-items:center;gap:15px;padding:14px 0;font-size:clamp(.97rem,1.12vw,1.21rem);line-height:1.33;font-weight:530;text-wrap:pretty}
+.departments li:nth-child(n+3){border-top:1px solid var(--rule)}
+.departments .emblem{width:32px}
+.departments li:nth-child(n+3){--lag:.15s}
+.departments li:nth-child(n+5){--lag:.3s}
+
+/* Services are readable without opening anything */
+#services{align-items:start;grid-template-columns:39% minmax(0,1fr);gap:7%}
+.service-intro h3{margin-bottom:32px}
+.equipment{display:grid;grid-template-columns:1.1fr .9fr;align-items:start;gap:12px}
+.equipment figure{background:var(--wash)}
+.equipment img{aspect-ratio:.8}
+.equipment figure+figure{margin-top:22%}
+.equipment figure+figure img{aspect-ratio:.94}
+.equipment figcaption{font-size:.88rem;color:var(--muted);padding:11px 12px;font-weight:560;text-align:center}
+.capabilities article{display:grid;grid-template-columns:auto 1fr;gap:clamp(16px,2vw,34px);padding-block:24px;border-top:1px solid var(--rule)}
+.capabilities article:first-child{padding-top:0;border-top:0}
+.capabilities .emblem{width:clamp(43px,4.4vw,78px)}
+.capabilities .accent{margin-top:0}
+.capabilities .in-frame .emblem{animation:detail-show .55s var(--ease) backwards}
+@media(min-width:961px) and (min-height:760px){.service-intro{position:sticky;top:calc(var(--head) + 34px)}}
+
+/* Named projects and programmes */
+.reference-title{display:flex;justify-content:space-between;align-items:center;gap:12px 22px;flex-wrap:wrap;margin-bottom:26px}
+.reference-title .plain{margin:0}
+.project-pair{gap:clamp(16px,2vw,34px)}
+.project-pair>article{display:flex;align-items:center;padding:clamp(21px,2.5vw,44px);gap:clamp(18px,2.1vw,42px);border-radius:var(--radius);background:var(--paper)}
+.project-mark{display:grid;place-items:center;flex:none;width:32%;min-height:98px;aspect-ratio:1.24;background:#fff;border-radius:calc(var(--radius) * .56);padding:8px}
+.project-mark img{width:min(100%,148px);height:auto;object-fit:contain}
+.project-mark img[src*="mam."]{max-width:116px}
+.sector{color:var(--accent);font:680 .78rem/1.3 DM,Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;margin-bottom:10px}
+.project-pair .in-frame .project-mark{animation:detail-bloom .66s var(--ease)}
+.programmes{margin-top:clamp(34px,3.6vw,62px)}
+.programmes h3{margin-bottom:22px}
+.programmes article{border:1px solid var(--rule);background:var(--base);--paper:var(--base)}
+.programme-art{flex:none;width:32%;height:auto}
+.programmes .in-frame .sun-disc{transform-origin:center;transform-box:fill-box;animation:detail-bloom .84s var(--ease)}
+.programmes h4 span{color:var(--accent)}
+#featured h4{overflow-wrap:anywhere}
+@media(max-width:1100px){
+ #organization{grid-template-columns:33% minmax(0,1fr);gap:4%}
+ .departments li{gap:10px}
+ .people-intro figcaption{gap:14px}
+ .project-pair>article{padding:19px;gap:17px}
+ .project-mark{min-height:80px}
+}
+@media(max-width:960px){
+ #organization,#services{grid-template-columns:minmax(0,1fr);gap:32px}
+ .people-intro,.service-intro{display:grid;grid-template-columns:34% minmax(0,1fr);gap:6%;align-items:center}
+ .people-intro figure{margin:0;display:flex;align-items:stretch}
+ .people-intro img{width:55%;aspect-ratio:1.2}
+ .people-intro figcaption{flex-direction:column;justify-content:center;gap:4px;flex:1;text-align:center;padding:14px 8px;font-size:.95rem}
+ .equipment img,.equipment figure+figure img{aspect-ratio:1.2}
+ .equipment figure+figure{margin:0}
+ .service-intro h3{margin:0}
+ #values .values{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .project-pair{grid-template-columns:1fr}
+ .project-mark,.programme-art{width:24%;max-width:155px}
+}
+@media(max-width:680px){
+ #purpose,.people-intro,.service-intro,#values .values{grid-template-columns:1fr;gap:22px}
+ #purpose{gap:38px}
+ #purpose article>div{margin-top:18px;gap:10px 12px}
+ #purpose p{font-size:1.07rem}
+ #purpose .emblem{width:36px}
+ .values article{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start;padding:20px 0 0}
+ .values .emblem,.capabilities .emblem{width:41px;margin:0}
+ #organization{gap:23px}
+ .people-intro img{width:55%;aspect-ratio:1.24}
+ .officer{padding:14px 6px}
+ .officers .officer strong{font-size:clamp(.94rem,3.7vw,1.08rem)}
+ .officers .officer{margin:0 4px}
+ .departments{column-gap:18px}
+ .departments li{flex-direction:column;align-items:start}
+ .equipment img,.equipment figure+figure img{aspect-ratio:1}
+ .equipment figcaption{padding:10px 4px;font-size:.83rem}
+ .reference-title{margin-bottom:20px;gap:6px}
+ .project-pair>article{align-items:start;gap:16px}
+ .project-mark,.programme-art{width:28%;min-height:0}
+ .project-mark{padding:4px}
+ .sector{font-size:.72rem}
+}
+@media(max-width:445px){
+ .departments{grid-template-columns:1fr}
+ .departments li{flex-direction:row;align-items:center;gap:16px}
+ .departments li+li{border-top:1px solid var(--rule)}
+ .project-pair>article{flex-direction:column}
+ .project-mark,.programme-art{width:117px}
+ .project-mark{aspect-ratio:1.7}
+ .equipment{gap:7px}
+}
+
+.facts{background:var(--bolt);--rule:#1115;--ink:#1f1f1f;--muted:#252525;--accent:#111}
+.facts em{color:inherit}
+.measures a:hover{text-decoration:underline;text-underline-offset:4px}
+#solutions .title{text-align:center;display:block}
+#solutions .title h2,#solutions .title p{margin-inline:auto}
+#solutions .title>p{margin-top:20px}
+#solutions .tag{justify-content:center}
+#solutions .tag::before{display:none}
+.ranges{gap:16px}.ranges article{text-align:center;padding:32px 8%;border:0;border-radius:var(--radius);background:var(--wash)}
+.ranges .ico,.values .emblem{margin:0 auto 19px}
+.ranges .ico{width:80px;height:80px;background:white;padding:17px;border-radius:50%}
+.ranges p,.values p{margin-inline:auto}
+#values h3,.values article{text-align:center}
+.values article{border-top:0}
+#purpose article{border-radius:var(--radius);background:var(--wash);overflow:hidden}
+#purpose article>div{margin:0;padding:6%}
+#purpose figure{border-radius:0}
+.capabilities .emblem{border:1px solid #ddd;border-radius:50%;padding:9px}
+#organization{padding:4%;border-radius:var(--radius);border:1px solid var(--rule)}
+#featured>.project-pair article{background:var(--wash);border:0}
+@media(min-width:961px){.ranges article{padding:14% 9% 10%;border-radius:50% 50% 16px 16px / 40% 40% 16px 16px}.ranges article:nth-child(2){background:#ffefe5}}
+
+</style>
+</head>
+<body id="home">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- The ink and orange bolt have little blue. Subtract the white paper
+         from both colour and opacity so soft edges inherit the header colour. -->
+    <filter id="ink-mark" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feColorMatrix in="SourceGraphic" type="matrix" result="paper" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 1.4 0 -.36"/>
+      <feComposite in="SourceGraphic" in2="paper" operator="arithmetic" k2="1" k3="-1"/>
+    </filter>
+    <!-- Only the mark contributes opacity. The white matte and empty filter margin stay clear. -->
+    <filter id="white-mark" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="0 0 0 0 1  -1.32 1.32 0 0 1  -1.45 0 1.45 0 1  .34 0 -1.54 1.08 0"/>
+    </filter>
+  </defs>
+  <symbol id="envelope" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="duplicate" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15.5 5V4.5A1.5 1.5 0 0 0 14 3H5a2 2 0 0 0-2 2v9a1.5 1.5 0 0 0 1.5 1.5H5"/></symbol>
+  <symbol id="facebook" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M23 12a11 11 0 1 0-12.72 10.87v-7.69H7.5V12h2.78V9.58c0-2.76 1.65-4.3 4.15-4.3 1.21 0 2.47.23 2.47.23v2.72h-1.4c-1.37 0-1.8.86-1.8 1.72V12h3.06l-.49 3.18H13.7v7.69A11 11 0 0 0 23 12Z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3" d="M8 5v14m8-14v14"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="m7 5 12 7-12 7Z"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M2 9V3h6m8 0h6v6M2 15v6h6m8 0h6v-6"/></symbol>
+  <symbol id="sun" viewBox="0 0 32 32"><circle cx="16" cy="16" r="7"/><path d="M16 1v5m0 20v5M1 16h5m20 0h5M5 5l4 4m14 14 4 4M5 27l4-4M23 9l4-4"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6 3H4a2 2 0 0 0-2 2c.6 9.3 7.7 16.4 17 17a2 2 0 0 0 2-2v-3a2 2 0 0 0-1.6-2l-3.7-.8-2.4 2.4a16 16 0 0 1-6-6L9.6 8l-1-3.6A2 2 0 0 0 6 3Z"/></symbol>
+  <symbol id="layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7Zm-10 10 10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="house" viewBox="0 0 40 40"><path d="m3 19 17-15 17 15M7 16v19h10V23h6v12h10V16"/></symbol>
+  <symbol id="shop" viewBox="0 0 40 40"><path d="M3 36h34M7 36V5h17v31m0-19h9v19M13 12h5m-5 6h5m-5 6h5"/></symbol>
+  <symbol id="plant" viewBox="0 0 40 40"><path d="M4 35V16l10-6v10l10-6v6h3L29 5h5l2 30ZM10 28h3m5 0h3m5 0h3"/></symbol>
+  <symbol id="medal" viewBox="0 0 32 32"><path d="M9 16 6 29l10-5 10 5-3-13"/><circle cx="16" cy="11" r="9"/><path d="m16 6 1.5 3.5L21 10l-2.6 2.5.7 3.5-3.1-1.8-3.1 1.8.7-3.5L11 10l3.5-.5Z"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#home"><img src="assets/power-bolt.png" width="740" height="120" alt="Power Bolt Engineering Company Limited"></a>
+    <nav id="menu" aria-label="Main navigation"><a href="#solutions">Solutions</a>
+<a href="#projects">Projects</a>
+<a href="#profile">Overview</a>
+<a href="#about">Company</a>
+<a href="#technology">Brands</a>
+<a href="#awards">Awards</a></nav>
+    <a class="cta contact-us" href="#contact">Contact us</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu" hidden><b></b><b></b></button>
+  </div>
+  <i class="read-progress"></i>
+</header>
+<main id="main">
+<section class="hero district" data-scene>
+  <div class="wrap street-copy">
+    <p class="kicker">Yangon <span></span> Mandalay <span></span> Taunggyi</p>
+    <h1>Solar for every rooftop<em>.</em></h1>
+    <p>From family homes to factory floors, Power Bolt designs, installs and maintains solar systems across Myanmar.</p>
+    <a class="cta" href="#solutions">Explore solar solutions</a>
+  </div>
+  <div class="street"><svg class="city" viewBox="0 0 1600 382" aria-hidden="true"><defs><clipPath id="street-block"><rect width="1600" height="382"/></clipPath><g id="pv-grid"><rect x="0" y="0" width="35" height="36" rx="0" fill="#353535"/><path d="M0 12h35M0 24h35M12 0v36M23 0v36" stroke="#cfcfcf" stroke-width=".75"/><path d="M0 0h35L0 30Z" fill="#fff" opacity=".12"/></g><g id="shop-window"><rect x="0" y="0" width="28" height="22" rx="0" fill="#474747"/><path class="window-glow" d="M2 2h24v18H2Z" fill="#ff9855"/><path d="M14 0v22M0 7h28" stroke="#474747"/></g><g id="van-wheel"><circle r="11" fill="#202020"/><circle r="6" fill="#d3d3d3"/><circle r="3" fill="#535353"/></g><g id="district-tree"><ellipse cy="-46" rx="17" ry="31" fill="#777"/><ellipse cy="-59" cx="-3" rx="14" ry="22" fill="#949494"/><path d="M0 0v-65m0 29l-9-12m9 2l9-9" stroke="#353535" stroke-width="2.5" fill="none"/></g><g id="streetlight"><path d="M0 0v-87q0-12 13-12h15" stroke="#414141" stroke-width="3" fill="none"/><rect x="18" y="-102" width="18" height="5" rx="2" fill="#272727"/></g></defs><g class="morning"><circle cx="817" cy="178" r="132" fill="#ff7624"/><circle cx="817" cy="178" r="151" stroke="#ff7624" opacity=".33" fill="none"/></g><g stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M566 117h195m-111 10h33m210-44h180m-124-10h34"/></g><g id="neighbourhood" clip-path="url(#street-block)"><g color="#e6e6e6"><g transform="translate(-5 130)"><rect x="0" y="0" width="51" height="170" rx="0" fill="currentColor"/><rect x="7" y="-8" width="25.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h38M6 16h38M6 26h38M6 36h38M6 46h38M6 56h38M6 66h38M6 76h38M6 86h38M6 96h38M6 106h38M6 116h38M6 126h38M6 136h38M6 146h38M6 156h38M6 166h38" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(46 114)"><rect x="0" y="0" width="49" height="186" rx="0" fill="currentColor"/><rect x="7" y="-8" width="24.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h36M6 16h36M6 26h36M6 36h36M6 46h36M6 56h36M6 66h36M6 76h36M6 86h36M6 96h36M6 106h36M6 116h36M6 126h36M6 136h36M6 146h36M6 156h36M6 166h36M6 176h36" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(97 101)"><rect x="0" y="0" width="47" height="199" rx="0" fill="currentColor"/><rect x="7" y="-8" width="23.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h34M6 16h34M6 26h34M6 36h34M6 46h34M6 56h34M6 66h34M6 76h34M6 86h34M6 96h34M6 106h34M6 116h34M6 126h34M6 136h34M6 146h34M6 156h34M6 166h34M6 176h34M6 186h34" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(148 61)"><rect x="0" y="0" width="45" height="239" rx="0" fill="currentColor"/><rect x="7" y="-8" width="22.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h32M6 16h32M6 26h32M6 36h32M6 46h32M6 56h32M6 66h32M6 76h32M6 86h32M6 96h32M6 106h32M6 116h32M6 126h32M6 136h32M6 146h32M6 156h32M6 166h32M6 176h32M6 186h32M6 196h32M6 206h32M6 216h32M6 226h32" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(199 87)"><rect x="0" y="0" width="43" height="213" rx="0" fill="currentColor"/><rect x="7" y="-8" width="21.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h30M6 16h30M6 26h30M6 36h30M6 46h30M6 56h30M6 66h30M6 76h30M6 86h30M6 96h30M6 106h30M6 116h30M6 126h30M6 136h30M6 146h30M6 156h30M6 166h30M6 176h30M6 186h30M6 196h30M6 206h30" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(250 167)"><rect x="0" y="0" width="41" height="133" rx="0" fill="currentColor"/><rect x="7" y="-8" width="20.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h28M6 16h28M6 26h28M6 36h28M6 46h28M6 56h28M6 66h28M6 76h28M6 86h28M6 96h28M6 106h28M6 116h28M6 126h28" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(301 197)"><rect x="0" y="0" width="51" height="103" rx="0" fill="currentColor"/><rect x="7" y="-8" width="25.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h38M6 16h38M6 26h38M6 36h38M6 46h38M6 56h38M6 66h38M6 76h38M6 86h38M6 96h38" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(352 202)"><rect x="0" y="0" width="49" height="98" rx="0" fill="currentColor"/><rect x="7" y="-8" width="24.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h36M6 16h36M6 26h36M6 36h36M6 46h36M6 56h36M6 66h36M6 76h36M6 86h36" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(403 239)"><rect x="0" y="0" width="47" height="61" rx="0" fill="currentColor"/><rect x="7" y="-8" width="23.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h34M6 16h34M6 26h34M6 36h34M6 46h34M6 56h34" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(454 234)"><rect x="0" y="0" width="45" height="66" rx="0" fill="currentColor"/><rect x="7" y="-8" width="22.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h32M6 16h32M6 26h32M6 36h32M6 46h32M6 56h32" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(505 155)"><rect x="0" y="0" width="43" height="145" rx="0" fill="currentColor"/><rect x="7" y="-8" width="21.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h30M6 16h30M6 26h30M6 36h30M6 46h30M6 56h30M6 66h30M6 76h30M6 86h30M6 96h30M6 106h30M6 116h30M6 126h30M6 136h30" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(556 110)"><rect x="0" y="0" width="41" height="190" rx="0" fill="currentColor"/><rect x="7" y="-8" width="20.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h28M6 16h28M6 26h28M6 36h28M6 46h28M6 56h28M6 66h28M6 76h28M6 86h28M6 96h28M6 106h28M6 116h28M6 126h28M6 136h28M6 146h28M6 156h28M6 166h28M6 176h28M6 186h28" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(607 109)"><rect x="0" y="0" width="51" height="191" rx="0" fill="currentColor"/><rect x="7" y="-8" width="25.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h38M6 16h38M6 26h38M6 36h38M6 46h38M6 56h38M6 66h38M6 76h38M6 86h38M6 96h38M6 106h38M6 116h38M6 126h38M6 136h38M6 146h38M6 156h38M6 166h38M6 176h38M6 186h38" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(658 78)"><rect x="0" y="0" width="49" height="222" rx="0" fill="currentColor"/><rect x="7" y="-8" width="24.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h36M6 16h36M6 26h36M6 36h36M6 46h36M6 56h36M6 66h36M6 76h36M6 86h36M6 96h36M6 106h36M6 116h36M6 126h36M6 136h36M6 146h36M6 156h36M6 166h36M6 176h36M6 186h36M6 196h36M6 206h36M6 216h36" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(709 66)"><rect x="0" y="0" width="47" height="234" rx="0" fill="currentColor"/><rect x="7" y="-8" width="23.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h34M6 16h34M6 26h34M6 36h34M6 46h34M6 56h34M6 66h34M6 76h34M6 86h34M6 96h34M6 106h34M6 116h34M6 126h34M6 136h34M6 146h34M6 156h34M6 166h34M6 176h34M6 186h34M6 196h34M6 206h34M6 216h34M6 226h34" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(760 136)"><rect x="0" y="0" width="45" height="164" rx="0" fill="currentColor"/><rect x="7" y="-8" width="22.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h32M6 16h32M6 26h32M6 36h32M6 46h32M6 56h32M6 66h32M6 76h32M6 86h32M6 96h32M6 106h32M6 116h32M6 126h32M6 136h32M6 146h32M6 156h32" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(811 197)"><rect x="0" y="0" width="43" height="103" rx="0" fill="currentColor"/><rect x="7" y="-8" width="21.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h30M6 16h30M6 26h30M6 36h30M6 46h30M6 56h30M6 66h30M6 76h30M6 86h30M6 96h30" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(862 200)"><rect x="0" y="0" width="41" height="100" rx="0" fill="currentColor"/><rect x="7" y="-8" width="20.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h28M6 16h28M6 26h28M6 36h28M6 46h28M6 56h28M6 66h28M6 76h28M6 86h28M6 96h28" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(913 221)"><rect x="0" y="0" width="51" height="79" rx="0" fill="currentColor"/><rect x="7" y="-8" width="25.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h38M6 16h38M6 26h38M6 36h38M6 46h38M6 56h38M6 66h38" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(964 245)"><rect x="0" y="0" width="49" height="55" rx="0" fill="currentColor"/><rect x="7" y="-8" width="24.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h36M6 16h36M6 26h36M6 36h36M6 46h36" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1015 190)"><rect x="0" y="0" width="47" height="110" rx="0" fill="currentColor"/><rect x="7" y="-8" width="23.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h34M6 16h34M6 26h34M6 36h34M6 46h34M6 56h34M6 66h34M6 76h34M6 86h34M6 96h34M6 106h34" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1066 116)"><rect x="0" y="0" width="45" height="184" rx="0" fill="currentColor"/><rect x="7" y="-8" width="22.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h32M6 16h32M6 26h32M6 36h32M6 46h32M6 56h32M6 66h32M6 76h32M6 86h32M6 96h32M6 106h32M6 116h32M6 126h32M6 136h32M6 146h32M6 156h32M6 166h32M6 176h32" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1117 105)"><rect x="0" y="0" width="43" height="195" rx="0" fill="currentColor"/><rect x="7" y="-8" width="21.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h30M6 16h30M6 26h30M6 36h30M6 46h30M6 56h30M6 66h30M6 76h30M6 86h30M6 96h30M6 106h30M6 116h30M6 126h30M6 136h30M6 146h30M6 156h30M6 166h30M6 176h30M6 186h30" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1168 96)"><rect x="0" y="0" width="41" height="204" rx="0" fill="currentColor"/><rect x="7" y="-8" width="20.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h28M6 16h28M6 26h28M6 36h28M6 46h28M6 56h28M6 66h28M6 76h28M6 86h28M6 96h28M6 106h28M6 116h28M6 126h28M6 136h28M6 146h28M6 156h28M6 166h28M6 176h28M6 186h28M6 196h28" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1219 64)"><rect x="0" y="0" width="51" height="236" rx="0" fill="currentColor"/><rect x="7" y="-8" width="25.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h38M6 16h38M6 26h38M6 36h38M6 46h38M6 56h38M6 66h38M6 76h38M6 86h38M6 96h38M6 106h38M6 116h38M6 126h38M6 136h38M6 146h38M6 156h38M6 166h38M6 176h38M6 186h38M6 196h38M6 206h38M6 216h38M6 226h38" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1270 100)"><rect x="0" y="0" width="49" height="200" rx="0" fill="currentColor"/><rect x="7" y="-8" width="24.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h36M6 16h36M6 26h36M6 36h36M6 46h36M6 56h36M6 66h36M6 76h36M6 86h36M6 96h36M6 106h36M6 116h36M6 126h36M6 136h36M6 146h36M6 156h36M6 166h36M6 176h36M6 186h36M6 196h36" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1321 182)"><rect x="0" y="0" width="47" height="118" rx="0" fill="currentColor"/><rect x="7" y="-8" width="23.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h34M6 16h34M6 26h34M6 36h34M6 46h34M6 56h34M6 66h34M6 76h34M6 86h34M6 96h34M6 106h34" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1372 206)"><rect x="0" y="0" width="45" height="94" rx="0" fill="currentColor"/><rect x="7" y="-8" width="22.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h32M6 16h32M6 26h32M6 36h32M6 46h32M6 56h32M6 66h32M6 76h32M6 86h32" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1423 207)"><rect x="0" y="0" width="43" height="93" rx="0" fill="currentColor"/><rect x="7" y="-8" width="21.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h30M6 16h30M6 26h30M6 36h30M6 46h30M6 56h30M6 66h30M6 76h30M6 86h30" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1474 239)"><rect x="0" y="0" width="41" height="61" rx="0" fill="currentColor"/><rect x="7" y="-8" width="20.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h28M6 16h28M6 26h28M6 36h28M6 46h28M6 56h28" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1525 222)"><rect x="0" y="0" width="51" height="78" rx="0" fill="currentColor"/><rect x="7" y="-8" width="25.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h38M6 16h38M6 26h38M6 36h38M6 46h38M6 56h38M6 66h38" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1576 139)"><rect x="0" y="0" width="49" height="161" rx="0" fill="currentColor"/><rect x="7" y="-8" width="24.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h36M6 16h36M6 26h36M6 36h36M6 46h36M6 56h36M6 66h36M6 76h36M6 86h36M6 96h36M6 106h36M6 116h36M6 126h36M6 136h36M6 146h36M6 156h36" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1627 99)"><rect x="0" y="0" width="47" height="201" rx="0" fill="currentColor"/><rect x="7" y="-8" width="23.5" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h34M6 16h34M6 26h34M6 36h34M6 46h34M6 56h34M6 66h34M6 76h34M6 86h34M6 96h34M6 106h34M6 116h34M6 126h34M6 136h34M6 146h34M6 156h34M6 166h34M6 176h34M6 186h34M6 196h34" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g></g><g color="#d1d1d1"><g transform="translate(-5 171)"><rect x="0" y="0" width="68" height="139" rx="0" fill="currentColor"/><rect x="7" y="-8" width="34" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h55M6 16h55M6 26h55M6 36h55M6 46h55M6 56h55M6 66h55M6 76h55M6 86h55M6 96h55M6 106h55M6 116h55M6 126h55" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(63 167)"><rect x="0" y="0" width="66" height="143" rx="0" fill="currentColor"/><rect x="7" y="-8" width="33" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h53M6 16h53M6 26h53M6 36h53M6 46h53M6 56h53M6 66h53M6 76h53M6 86h53M6 96h53M6 106h53M6 116h53M6 126h53M6 136h53" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(131 162)"><rect x="0" y="0" width="64" height="148" rx="0" fill="currentColor"/><rect x="7" y="-8" width="32" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h51M6 16h51M6 26h51M6 36h51M6 46h51M6 56h51M6 66h51M6 76h51M6 86h51M6 96h51M6 106h51M6 116h51M6 126h51M6 136h51" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(199 123)"><rect x="0" y="0" width="62" height="187" rx="0" fill="currentColor"/><rect x="7" y="-8" width="31" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h49M6 16h49M6 26h49M6 36h49M6 46h49M6 56h49M6 66h49M6 76h49M6 86h49M6 96h49M6 106h49M6 116h49M6 126h49M6 136h49M6 146h49M6 156h49M6 166h49M6 176h49" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(267 142)"><rect x="0" y="0" width="60" height="168" rx="0" fill="currentColor"/><rect x="7" y="-8" width="30" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h47M6 16h47M6 26h47M6 36h47M6 46h47M6 56h47M6 66h47M6 76h47M6 86h47M6 96h47M6 106h47M6 116h47M6 126h47M6 136h47M6 146h47M6 156h47" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(335 211)"><rect x="0" y="0" width="58" height="99" rx="0" fill="currentColor"/><rect x="7" y="-8" width="29" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h45M6 16h45M6 26h45M6 36h45M6 46h45M6 56h45M6 66h45M6 76h45M6 86h45" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(403 228)"><rect x="0" y="0" width="68" height="82" rx="0" fill="currentColor"/><rect x="7" y="-8" width="34" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h55M6 16h55M6 26h55M6 36h55M6 46h55M6 56h55M6 66h55M6 76h55" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(471 224)"><rect x="0" y="0" width="66" height="86" rx="0" fill="currentColor"/><rect x="7" y="-8" width="33" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h53M6 16h53M6 26h53M6 36h53M6 46h53M6 56h53M6 66h53M6 76h53" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(539 260)"><rect x="0" y="0" width="64" height="50" rx="0" fill="currentColor"/><rect x="7" y="-8" width="32" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h51M6 16h51M6 26h51M6 36h51M6 46h51" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(607 260)"><rect x="0" y="0" width="62" height="50" rx="0" fill="currentColor"/><rect x="7" y="-8" width="31" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h49M6 16h49M6 26h49M6 36h49M6 46h49" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(675 192)"><rect x="0" y="0" width="60" height="118" rx="0" fill="currentColor"/><rect x="7" y="-8" width="30" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h47M6 16h47M6 26h47M6 36h47M6 46h47M6 56h47M6 66h47M6 76h47M6 86h47M6 96h47M6 106h47" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(743 159)"><rect x="0" y="0" width="58" height="151" rx="0" fill="currentColor"/><rect x="7" y="-8" width="29" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h45M6 16h45M6 26h45M6 36h45M6 46h45M6 56h45M6 66h45M6 76h45M6 86h45M6 96h45M6 106h45M6 116h45M6 126h45M6 136h45M6 146h45" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(811 168)"><rect x="0" y="0" width="68" height="142" rx="0" fill="currentColor"/><rect x="7" y="-8" width="34" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h55M6 16h55M6 26h55M6 36h55M6 46h55M6 56h55M6 66h55M6 76h55M6 86h55M6 96h55M6 106h55M6 116h55M6 126h55M6 136h55" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(879 140)"><rect x="0" y="0" width="66" height="170" rx="0" fill="currentColor"/><rect x="7" y="-8" width="33" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h53M6 16h53M6 26h53M6 36h53M6 46h53M6 56h53M6 66h53M6 76h53M6 86h53M6 96h53M6 106h53M6 116h53M6 126h53M6 136h53M6 146h53M6 156h53M6 166h53" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(947 124)"><rect x="0" y="0" width="64" height="186" rx="0" fill="currentColor"/><rect x="7" y="-8" width="32" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h51M6 16h51M6 26h51M6 36h51M6 46h51M6 56h51M6 66h51M6 76h51M6 86h51M6 96h51M6 106h51M6 116h51M6 126h51M6 136h51M6 146h51M6 156h51M6 166h51M6 176h51" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1015 184)"><rect x="0" y="0" width="62" height="126" rx="0" fill="currentColor"/><rect x="7" y="-8" width="31" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h49M6 16h49M6 26h49M6 36h49M6 46h49M6 56h49M6 66h49M6 76h49M6 86h49M6 96h49M6 106h49M6 116h49" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1083 233)"><rect x="0" y="0" width="60" height="77" rx="0" fill="currentColor"/><rect x="7" y="-8" width="30" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h47M6 16h47M6 26h47M6 36h47M6 46h47M6 56h47M6 66h47" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1151 225)"><rect x="0" y="0" width="58" height="85" rx="0" fill="currentColor"/><rect x="7" y="-8" width="29" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h45M6 16h45M6 26h45M6 36h45M6 46h45M6 56h45M6 66h45M6 76h45" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1219 241)"><rect x="0" y="0" width="68" height="69" rx="0" fill="currentColor"/><rect x="7" y="-8" width="34" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h55M6 16h55M6 26h55M6 36h55M6 46h55M6 56h55" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1287 269)"><rect x="0" y="0" width="66" height="41" rx="0" fill="currentColor"/><rect x="7" y="-8" width="33" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h53M6 16h53M6 26h53M6 36h53" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1355 223)"><rect x="0" y="0" width="64" height="87" rx="0" fill="currentColor"/><rect x="7" y="-8" width="32" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h51M6 16h51M6 26h51M6 36h51M6 46h51M6 56h51M6 66h51M6 76h51" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1423 161)"><rect x="0" y="0" width="62" height="149" rx="0" fill="currentColor"/><rect x="7" y="-8" width="31" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h49M6 16h49M6 26h49M6 36h49M6 46h49M6 56h49M6 66h49M6 76h49M6 86h49M6 96h49M6 106h49M6 116h49M6 126h49M6 136h49" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1491 162)"><rect x="0" y="0" width="60" height="148" rx="0" fill="currentColor"/><rect x="7" y="-8" width="30" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h47M6 16h47M6 26h47M6 36h47M6 46h47M6 56h47M6 66h47M6 76h47M6 86h47M6 96h47M6 106h47M6 116h47M6 126h47M6 136h47" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1559 158)"><rect x="0" y="0" width="58" height="152" rx="0" fill="currentColor"/><rect x="7" y="-8" width="29" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h45M6 16h45M6 26h45M6 36h45M6 46h45M6 56h45M6 66h45M6 76h45M6 86h45M6 96h45M6 106h45M6 116h45M6 126h45M6 136h45M6 146h45" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g><g transform="translate(1627 125)"><rect x="0" y="0" width="68" height="185" rx="0" fill="currentColor"/><rect x="7" y="-8" width="34" height="9" rx="0" fill="currentColor"/><rect x="10" y="-22" width="2" height="20" rx="0" fill="currentColor"/><path d="M6 6h55M6 16h55M6 26h55M6 36h55M6 46h55M6 56h55M6 66h55M6 76h55M6 86h55M6 96h55M6 106h55M6 116h55M6 126h55M6 136h55M6 146h55M6 156h55M6 166h55M6 176h55" stroke="#fff" opacity=".48" stroke-width="3" stroke-dasharray="5 4"/></g></g><path d="M695 90l7 7 8-6m-53-19l7 5 5-7m353 36l6 7 9-7" stroke="#595959" fill="none" stroke-width="2"/><g transform="translate(-37 137)"><rect x="0" y="0" width="183" height="173" rx="0" fill="#ececec"/><rect x="149" y="0" width="34" height="173" rx="0" fill="#aeaeae"/><rect x="8" y="-24" width="42" height="24" rx="0" fill="#d0d0d0"/><g transform="translate(66 -39) skewX(-25)"><use href="#pv-grid" x="0" y="0"/><use href="#pv-grid" x="36" y="0"/><use href="#pv-grid" x="72" y="0"/></g><rect x="-5" y="0" width="193" height="6" rx="0" fill="#292929"/><rect x="0" y="8" width="6" height="165" rx="0" fill="#ff7624"/><use href="#shop-window" x="13" y="17"/><use href="#shop-window" x="47" y="17"/><use href="#shop-window" x="81" y="17"/><use href="#shop-window" x="115" y="17"/><rect x="151" y="17" width="25" height="22" rx="0" fill="#656565"/><use href="#shop-window" x="13" y="54"/><use href="#shop-window" x="47" y="54"/><use href="#shop-window" x="81" y="54"/><use href="#shop-window" x="115" y="54"/><rect x="151" y="54" width="25" height="22" rx="0" fill="#656565"/><use href="#shop-window" x="13" y="91"/><use href="#shop-window" x="47" y="91"/><use href="#shop-window" x="81" y="91"/><use href="#shop-window" x="115" y="91"/><rect x="151" y="91" width="25" height="22" rx="0" fill="#656565"/><rect x="35" y="134" width="80" height="39" rx="0" fill="#383838"/><rect x="74" y="134" width="3" height="39" rx="0" fill="#fff"/><rect x="22" y="129" width="106" height="6" rx="0" fill="#ff7624"/></g><g transform="translate(166 210)"><rect x="0" y="0" width="168" height="100" rx="0" fill="#fcfcfc"/><rect x="127" y="0" width="41" height="100" rx="0" fill="#c6c6c6"/><path d="M-10 2l32-45h125l31 45Z" fill="#ff7624"/><path d="M119 2l28-45 31 45Z" fill="#c45110"/><g transform="translate(23 -39) skewX(-25)"><use href="#pv-grid" x="0" y="0"/><use href="#pv-grid" x="36" y="0"/><use href="#pv-grid" x="72" y="0"/></g><rect x="-8" y="2" width="184" height="5" rx="0" fill="#3a3a3a"/><use href="#shop-window" x="10" y="20"/><use href="#shop-window" x="49" y="20"/><use href="#shop-window" x="88" y="20"/><rect x="8" y="60" width="47" height="40" rx="0" fill="#333333"/><rect x="15" y="62" width="32" height="38" rx="0" fill="#666666"/><use href="#shop-window" x="68" y="61"/><rect x="135" y="38" width="22" height="62" rx="0" fill="#727272"/><rect x="0" y="46" width="126" height="6" rx="0" fill="#d9d9d9"/><rect x="0" y="46" width="126" height="2" rx="0" fill="#777777"/></g><g transform="translate(365 64)"><rect x="0" y="0" width="183" height="246" rx="0" fill="#ececec"/><rect x="149" y="0" width="34" height="246" rx="0" fill="#aeaeae"/><rect x="8" y="-24" width="42" height="24" rx="0" fill="#d0d0d0"/><g transform="translate(66 -39) skewX(-25)"><use href="#pv-grid" x="0" y="0"/><use href="#pv-grid" x="36" y="0"/><use href="#pv-grid" x="72" y="0"/></g><rect x="-5" y="0" width="193" height="6" rx="0" fill="#292929"/><rect x="0" y="8" width="6" height="238" rx="0" fill="#ff7624"/><use href="#shop-window" x="13" y="17"/><use href="#shop-window" x="47" y="17"/><use href="#shop-window" x="81" y="17"/><use href="#shop-window" x="115" y="17"/><rect x="151" y="17" width="25" height="22" rx="0" fill="#656565"/><use href="#shop-window" x="13" y="54"/><use href="#shop-window" x="47" y="54"/><use href="#shop-window" x="81" y="54"/><use href="#shop-window" x="115" y="54"/><rect x="151" y="54" width="25" height="22" rx="0" fill="#656565"/><use href="#shop-window" x="13" y="91"/><use href="#shop-window" x="47" y="91"/><use href="#shop-window" x="81" y="91"/><use href="#shop-window" x="115" y="91"/><rect x="151" y="91" width="25" height="22" rx="0" fill="#656565"/><use href="#shop-window" x="13" y="128"/><use href="#shop-window" x="47" y="128"/><use href="#shop-window" x="81" y="128"/><use href="#shop-window" x="115" y="128"/><rect x="151" y="128" width="25" height="22" rx="0" fill="#656565"/><use href="#shop-window" x="13" y="165"/><use href="#shop-window" x="47" y="165"/><use href="#shop-window" x="81" y="165"/><use href="#shop-window" x="115" y="165"/><rect x="151" y="165" width="25" height="22" rx="0" fill="#656565"/><rect x="35" y="207" width="80" height="39" rx="0" fill="#383838"/><rect x="74" y="207" width="3" height="39" rx="0" fill="#fff"/><rect x="22" y="202" width="106" height="6" rx="0" fill="#ff7624"/></g><g transform="translate(566 210)"><rect x="0" y="0" width="168" height="100" rx="0" fill="#fcfcfc"/><rect x="127" y="0" width="41" height="100" rx="0" fill="#c6c6c6"/><path d="M-10 2l32-45h125l31 45Z" fill="#ff7624"/><path d="M119 2l28-45 31 45Z" fill="#c45110"/><g transform="translate(23 -39) skewX(-25)"><use href="#pv-grid" x="0" y="0"/><use href="#pv-grid" x="36" y="0"/><use href="#pv-grid" x="72" y="0"/></g><rect x="-8" y="2" width="184" height="5" rx="0" fill="#3a3a3a"/><use href="#shop-window" x="10" y="20"/><use href="#shop-window" x="49" y="20"/><use href="#shop-window" x="88" y="20"/><rect x="8" y="60" width="47" height="40" rx="0" fill="#333333"/><rect x="15" y="62" width="32" height="38" rx="0" fill="#666666"/><use href="#shop-window" x="68" y="61"/><rect x="135" y="38" width="22" height="62" rx="0" fill="#727272"/><rect x="0" y="46" width="126" height="6" rx="0" fill="#d9d9d9"/><rect x="0" y="46" width="126" height="2" rx="0" fill="#777777"/></g><g transform="translate(736 210)"><rect x="0" y="0" width="168" height="100" rx="0" fill="#fcfcfc"/><rect x="127" y="0" width="41" height="100" rx="0" fill="#c6c6c6"/><path d="M-10 2l32-45h125l31 45Z" fill="#ff7624"/><path d="M119 2l28-45 31 45Z" fill="#c45110"/><g transform="translate(23 -39) skewX(-25)"><use href="#pv-grid" x="0" y="0"/><use href="#pv-grid" x="36" y="0"/><use href="#pv-grid" x="72" y="0"/></g><rect x="-8" y="2" width="184" height="5" rx="0" fill="#3a3a3a"/><use href="#shop-window" x="10" y="20"/><use href="#shop-window" x="49" y="20"/><use href="#shop-window" x="88" y="20"/><rect x="8" y="60" width="47" height="40" rx="0" fill="#333333"/><rect x="15" y="62" width="32" height="38" rx="0" fill="#666666"/><use href="#shop-window" x="68" y="61"/><rect x="135" y="38" width="22" height="62" rx="0" fill="#727272"/><rect x="0" y="46" width="126" height="6" rx="0" fill="#d9d9d9"/><rect x="0" y="46" width="126" height="2" rx="0" fill="#777777"/></g><g transform="translate(913 222)"><rect x="0" y="0" width="405" height="88" rx="0" fill="#e7e7e7"/><g transform="translate(0 0)"><path d="M0 0l135-52V0Z" fill="#777777"/><path d="M28-5l100-37v37Z" fill="#f4f4f4"/><g transform="translate(25 -37) skewX(-25)"><use href="#pv-grid" x="0" y="0"/><use href="#pv-grid" x="36" y="0"/><use href="#pv-grid" x="72" y="0"/></g><rect x="0" y="0" width="135" height="7" rx="0" fill="#ff7624"/><use href="#shop-window" x="18" y="17"/><use href="#shop-window" x="52" y="17"/><use href="#shop-window" x="86" y="17"/><rect x="22" y="46" width="82" height="42" rx="0" fill="#595959"/><path d="M25 52h76m-76 7h76m-76 7h76m-76 7h76m-76 7h76" stroke="#ababab"/></g><g transform="translate(135 0)"><path d="M0 0l135-52V0Z" fill="#777777"/><path d="M28-5l100-37v37Z" fill="#f4f4f4"/><g transform="translate(25 -37) skewX(-25)"><use href="#pv-grid" x="0" y="0"/><use href="#pv-grid" x="36" y="0"/><use href="#pv-grid" x="72" y="0"/></g><rect x="0" y="0" width="135" height="7" rx="0" fill="#ff7624"/><use href="#shop-window" x="18" y="17"/><use href="#shop-window" x="52" y="17"/><use href="#shop-window" x="86" y="17"/><rect x="22" y="46" width="82" height="42" rx="0" fill="#595959"/><path d="M25 52h76m-76 7h76m-76 7h76m-76 7h76m-76 7h76" stroke="#ababab"/></g><g transform="translate(270 0)"><path d="M0 0l135-52V0Z" fill="#777777"/><path d="M28-5l100-37v37Z" fill="#f4f4f4"/><g transform="translate(25 -37) skewX(-25)"><use href="#pv-grid" x="0" y="0"/><use href="#pv-grid" x="36" y="0"/><use href="#pv-grid" x="72" y="0"/></g><rect x="0" y="0" width="135" height="7" rx="0" fill="#ff7624"/><use href="#shop-window" x="18" y="17"/><use href="#shop-window" x="52" y="17"/><use href="#shop-window" x="86" y="17"/><rect x="22" y="46" width="82" height="42" rx="0" fill="#595959"/><path d="M25 52h76m-76 7h76m-76 7h76m-76 7h76m-76 7h76" stroke="#ababab"/></g></g><g transform="translate(1324 102)"><rect x="0" y="0" width="183" height="208" rx="0" fill="#ececec"/><rect x="149" y="0" width="34" height="208" rx="0" fill="#aeaeae"/><rect x="8" y="-24" width="42" height="24" rx="0" fill="#d0d0d0"/><g transform="translate(66 -39) skewX(-25)"><use href="#pv-grid" x="0" y="0"/><use href="#pv-grid" x="36" y="0"/><use href="#pv-grid" x="72" y="0"/></g><rect x="-5" y="0" width="193" height="6" rx="0" fill="#292929"/><rect x="0" y="8" width="6" height="200" rx="0" fill="#ff7624"/><use href="#shop-window" x="13" y="17"/><use href="#shop-window" x="47" y="17"/><use href="#shop-window" x="81" y="17"/><use href="#shop-window" x="115" y="17"/><rect x="151" y="17" width="25" height="22" rx="0" fill="#656565"/><use href="#shop-window" x="13" y="54"/><use href="#shop-window" x="47" y="54"/><use href="#shop-window" x="81" y="54"/><use href="#shop-window" x="115" y="54"/><rect x="151" y="54" width="25" height="22" rx="0" fill="#656565"/><use href="#shop-window" x="13" y="91"/><use href="#shop-window" x="47" y="91"/><use href="#shop-window" x="81" y="91"/><use href="#shop-window" x="115" y="91"/><rect x="151" y="91" width="25" height="22" rx="0" fill="#656565"/><use href="#shop-window" x="13" y="128"/><use href="#shop-window" x="47" y="128"/><use href="#shop-window" x="81" y="128"/><use href="#shop-window" x="115" y="128"/><rect x="151" y="128" width="25" height="22" rx="0" fill="#656565"/><rect x="35" y="169" width="80" height="39" rx="0" fill="#383838"/><rect x="74" y="169" width="3" height="39" rx="0" fill="#fff"/><rect x="22" y="164" width="106" height="6" rx="0" fill="#ff7624"/></g><g transform="translate(1515 210)"><rect x="0" y="0" width="168" height="100" rx="0" fill="#fcfcfc"/><rect x="127" y="0" width="41" height="100" rx="0" fill="#c6c6c6"/><path d="M-10 2l32-45h125l31 45Z" fill="#ff7624"/><path d="M119 2l28-45 31 45Z" fill="#c45110"/><g transform="translate(23 -39) skewX(-25)"><use href="#pv-grid" x="0" y="0"/><use href="#pv-grid" x="36" y="0"/><use href="#pv-grid" x="72" y="0"/></g><rect x="-8" y="2" width="184" height="5" rx="0" fill="#3a3a3a"/><use href="#shop-window" x="10" y="20"/><use href="#shop-window" x="49" y="20"/><use href="#shop-window" x="88" y="20"/><rect x="8" y="60" width="47" height="40" rx="0" fill="#333333"/><rect x="15" y="62" width="32" height="38" rx="0" fill="#666666"/><use href="#shop-window" x="68" y="61"/><rect x="135" y="38" width="22" height="62" rx="0" fill="#727272"/><rect x="0" y="46" width="126" height="6" rx="0" fill="#d9d9d9"/><rect x="0" y="46" width="126" height="2" rx="0" fill="#777777"/></g><use href="#district-tree" x="10" y="314"/><use href="#district-tree" x="137" y="314"/><use href="#district-tree" x="165" y="314"/><use href="#district-tree" x="320" y="314"/><use href="#district-tree" x="357" y="314"/><use href="#district-tree" x="554" y="314"/><use href="#district-tree" x="583" y="314"/><use href="#district-tree" x="712" y="314"/><use href="#district-tree" x="742" y="314"/><use href="#district-tree" x="871" y="314"/><use href="#district-tree" x="904" y="314"/><use href="#district-tree" x="1180" y="314"/><use href="#district-tree" x="1315" y="314"/><use href="#district-tree" x="1348" y="314"/><use href="#district-tree" x="1490" y="314"/><use href="#district-tree" x="1514" y="314"/><use href="#district-tree" x="1582" y="314"/><use href="#streetlight" x="112" y="314"/><use href="#streetlight" x="479" y="314"/><use href="#streetlight" x="764" y="314"/><use href="#streetlight" x="1108" y="314"/><use href="#streetlight" x="1470" y="314"/><rect x="0" y="310" width="1600" height="10" rx="0" fill="#aaaaaa"/><rect x="0" y="320" width="1600" height="62" rx="0" fill="#383838"/><path d="M0 352H1600" stroke="#fff" stroke-dasharray="45 23" stroke-width="2" opacity=".6"/></g><g class="outer-blocks"><use href="#neighbourhood" x="-1600"/><use href="#neighbourhood" x="1600"/></g><g transform="translate(780,290)"><g class="service-van"><ellipse cx="62" cy="53" rx="73" ry="5" fill="#131313" opacity=".4"/><path d="M0 40V5Q0 0 5 0H86Q94 0 99 7L114 25L126 31V46H0Z" fill="#fff" stroke="#343434" stroke-width="2"/><path d="M0 2h38L20 44H0Z" fill="#ff7624"/><path d="M87 5h7l16 20H87Z" fill="#333"/><path d="M0 42h127" stroke="#222" stroke-width="5"/><path fill="#fff" d="M18 6h10l-9 12h8L8 37l7-14H8Z"/><text x="37" y="24" fill="#222" style="font:900 8px Arial;letter-spacing:0">POWER BOLT</text><rect x="89" y="29" width="6" height="2" rx="0" fill="#242424"/><rect x="119" y="32" width="6" height="5" rx="0" fill="#ff7624"/><use href="#van-wheel" x="23" y="44"/><use href="#van-wheel" x="103" y="44"/></g></g></svg></div>
+</section>
+
+<section class="block wrap" id="solutions">
+  <div class="title" data-rise>
+    <div><p class="tag">Solar solutions</p><h2>What do you need<br>to power<em>?</em></h2></div>
+    <p>Every design starts with your daily power use, the space available and the equipment you need during an outage.</p>
+  </div>
+  <div class="ranges" data-stagger>
+    <article id="residential"><svg class="ico" aria-hidden="true"><use href="#house"/></svg> <h3>Residential</h3><strong>1–20 kW</strong><p>Keep home essentials running, from lights and fans to a water pump.</p></article>
+    <article id="commercial"><svg class="ico" aria-hidden="true"><use href="#shop"/></svg> <h3>Commercial</h3><strong>20–200 kW</strong><p>Match solar production to the opening hours of your shop, office or clinic.</p></article>
+    <article id="industrial"><svg class="ico" aria-hidden="true"><use href="#plant"/></svg> <h3>Industrial</h3><strong>200 kW–2.5 MW+</strong><p>Plan around production shifts, motors, critical loads and existing generators.</p></article>
+  </div>
+    <div id="services">
+    <div class="service-intro">
+      <h3>Industry focus<br>&amp; services<em>.</em></h3>
+      <div class="equipment" data-scene>
+        <figure><img src="assets/battery.webp" alt="A modular battery stack beside wall-mounted power equipment" width="308" height="352" loading="lazy"><figcaption>Battery storage</figcaption></figure>
+        <figure><img src="assets/inverter.webp" alt="A solar inverter installed on a metal frame" width="535" height="401" loading="lazy"><figcaption>Solar inverter</figcaption></figure>
+      </div>
+    </div>
+    <div class="capabilities">
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M8 21H40L45 38H3ZM19 21L17 38M29 21L31 38M6 29H42M24 38V44M16 44H32"/><path pathLength="1" d="M17 15A7 7 0 0 1 31 15M24 2V4M12 6L14 8M36 6L34 8"/></svg><div><h4>Solar energy systems</h4><p>We design on-grid and off-grid systems for homes, businesses and industrial sites. We plan panel placement, mounting, inverter selection and connections.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M10 10H38V43H10ZM19 10V4H29V10M14 37H16M32 37H34"/><path pathLength="1" d="M26 16L18 27H29L22 36"/></svg><div><h4>Battery storage &amp; backup</h4><p>Our battery energy storage systems (BESS) store surplus solar power in lithium-ion batteries. We size them for your essential circuits and the hours of backup you need.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M19 13L10 30M29 13L38 30M15 37H33M4 32H14V42H4ZM34 32H44V42H34ZM19 5H29V15H19Z"/><path pathLength="1" d="M25 19L19 26H28L23 33"/></svg><div><h4>Hybrid power systems</h4><p>We integrate solar panels, batteries, the grid and your generator so they can work together as demand changes.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M6 8H42V41H6ZM6 16H42M12 12H14M19 12H21M26 12H28M13 24V32M35 24V32"/><path pathLength="1" d="M26 21L20 29H28L23 36"/></svg><div><h4>Mechanical &amp; electrical engineering</h4><p>Our M&amp;E services cover electrical design, power distribution, lighting installation, generator integration and energy efficiency in buildings.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M4 7H44V35H4ZM24 35V42M15 42H33"/><path pathLength="1" d="M9 25H16L21 15L27 29L32 20H39"/></svg><div><h4>Energy management &amp; maintenance</h4><p>Smart monitoring helps you see where you can reduce energy costs. We check battery health, troubleshoot faults and plan upgrades.</p></div></article>
+      <a class="plain accent" href="#contact">Talk through your site</a>
+    </div>
+  </div>
+
+</section>
+<section id="figures" class="facts" aria-label="Power Bolt in numbers">
+  <div class="wrap measures" data-stagger>
+    <a href="#projects"><strong><span data-count="1200">1,200</span><em>+</em></strong>Solar installations</a>
+    <a href="#solutions"><strong>2.5 MW<em>+</em></strong>Industrial system scale</a>
+    <a href="#contact"><strong>03</strong>Offices in Myanmar</a>
+    <a href="#about"><strong>2020</strong>Year established</a>
+  </div>
+</section>
+<section id="projects" class="projects">
+  <div class="wrap block district-projects">
+  <div class="title"><div><p class="tag">Projects</p><h2>Across the rooftops<em>.</em></h2></div><p class="project-intro">Our teams work across Myanmar on residential, commercial, industrial, NGO and institutional projects.</p></div>
+  <div class="solar-route" data-scene>
+    <figure style="--i:0"><img src="assets/greenroof.webp" alt="Panels on both sides of a pitched green roof" loading="lazy" width="492" height="492"><figcaption>Pitched roof</figcaption></figure>
+    <figure style="--i:1"><img src="assets/business.webp" alt="Solar panels above a single-storey building" loading="lazy" width="336" height="189"><figcaption>Single-storey site</figcaption></figure>
+    <figure style="--i:2"><img src="assets/roof.webp" alt="Solar array raised on a steel frame" loading="lazy" width="396" height="198"><figcaption>Elevated array</figcaption></figure>
+    <figure style="--i:3"><img src="assets/installation.webp" alt="Power Bolt installers positioning panels on a blue roof" loading="lazy" width="623" height="467"><figcaption>On-site installation</figcaption></figure>
+  </div>
+  <div id="featured">
+  <div class="reference-title">
+    <h3>Featured projects<em>.</em></h3>
+    <a class="plain accent" href="#contact">Discuss a similar project</a>
+  </div>
+  <div class="project-pair">
+    <article data-scene>
+      <div class="project-mark"><img src="assets/unhabitat.png" alt="" width="144" height="96" loading="lazy"></div>
+      <div><p class="sector">Institutional</p><h4>UN-Habitat</h4><p>Solar installations meeting international standards.</p></div>
+    </article>
+    <article data-scene>
+      <div class="project-mark"><img src="assets/mam.png" alt="" width="116" height="78" loading="lazy"></div>
+      <div><p class="sector">Healthcare</p><h4>Medical Action Myanmar</h4><p>Reliable solar power systems for healthcare facilities.</p></div>
+    </article>
+  </div>
+  <div class="programmes" id="programmes">
+    <h3>Programmes<em>.</em></h3>
+    <div class="project-pair">
+      <article data-scene>
+        <svg viewBox="0 0 164 108" class="programme-art" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <g class="sun-disc"><circle cx="108" cy="39" r="23" fill="var(--orange)" stroke="none"/><path d="M108 6V1M131 16L136 11M141 38H149M84 16L79 11M132 62L138 68"/></g>
+          <path d="M7 96H157M22 96V78M80 96V78M55 96V88M119 96V78M32 96V85H42V96M7 78L34 36H140L113 78Z" fill="var(--paper)"/>
+          <path d="M34 36L8 78H114L140 36Z" fill="var(--orange)" fill-opacity=".2"/>
+          <path d="M60 36L34 78M87 36L61 78M113 36L87 78M21 57H127M140 36L155 78H114M147 78V96"/>
+          <path class="ink-line" pathLength="1" d="M9 77L35 36H140L155 77"/>
+        </svg>
+        <h4>Solar Installation Business Development</h4>
+      </article>
+      <article data-scene>
+        <svg viewBox="0 0 164 108" class="programme-art" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <g class="sun-disc"><circle cx="40" cy="48" r="28" fill="var(--orange)" fill-opacity=".45" stroke="none"/></g>
+          <path d="M6 96H158M13 96V72L34 54L55 72V96M27 96V79H39V96M68 96V51H95V96M76 61H87M76 71H87M76 81H87M106 96V67L129 56V67L151 56V96M114 79H122M132 79H140"/>
+          <path class="ink-line" pathLength="1" d="M18 44Q42 9 79 25T146 11"/>
+          <g fill="var(--orange)"><circle cx="18" cy="44" r="5"/><circle cx="79" cy="25" r="5"/><circle cx="146" cy="11" r="5"/></g>
+        </svg>
+        <h4>Market Expansion Program <span>— VSDP Phase III</span></h4>
+      </article>
+    </div>
+  </div>
+</div>
+
+</div>
+
+  <div class="wrap partner-group">
+    <h3 class="clients-head" id="partners">Clients &amp; partners</h3>
+    <div class="client-marks marks" data-stagger><div><img class="swisscontact" alt="" src="assets/swisscontact.png" loading="lazy" width="114" height="58"><span>Swisscontact</span></div>
+<div><img class="unhabitat" alt="" src="assets/unhabitat.png" loading="lazy" width="114" height="58"><span>UN-Habitat</span></div>
+<div><img class="drface" alt="" src="assets/drface.png" loading="lazy" width="114" height="58"><span>Dr.Face</span></div>
+<div><img class="medicare" alt="" src="assets/medicare.png" loading="lazy" width="114" height="58"><span>Medicare</span></div>
+<div><img class="mam" alt="" src="assets/mam.png" loading="lazy" width="114" height="58"><span>Medical Action Myanmar</span></div>
+<div><img class="malteser" alt="" src="assets/malteser.png" loading="lazy" width="114" height="58"><span>Malteser International</span></div></div>
+  </div>
+</section>
+<section id="process" class="process">
+  <div class="wrap block">
+    <p class="tag">Our process</p>
+    <h2 data-rise>From survey to support<em>.</em></h2>
+    <ol class="sequence" data-stagger>
+      <li><span>01</span><h3>Site survey</h3><p>We assess energy use on site and calculate the electrical load of your equipment.</p><img src="assets/survey.webp" alt="Engineers looking at site drawings" loading="lazy" width="620" height="465"></li>
+      <li><span>02</span><h3>System design</h3><p>We size the solar array, batteries and inverter, then plan the electrical layout for efficiency and long-term performance.</p><img src="assets/planning.webp" alt="Planning a system layout" loading="lazy" width="649" height="433"></li>
+      <li><span>03</span><h3>Installation</h3><p>We fit panels, integrate battery storage and set up grid connections following international safety and engineering standards.</p><img src="assets/lift.webp" alt="Installation team lifting a panel" loading="lazy" width="468" height="702"></li>
+      <li><span>04</span><h3>After-sales care</h3><p>We monitor performance, manage battery health, troubleshoot faults and upgrade your system as demand grows.</p><img src="assets/support.webp" alt="Team inspecting inverter connections" loading="lazy" width="476" height="317"></li>
+    </ol>
+  </div>
+</section>
+<section id="profile" class="profile wrap block">
+  <div class="overview">
+    <div class="profile-copy" data-rise>
+      <p class="tag">Company profile</p>
+      <h2>Power Bolt<br>Engineering<em>.</em></h2>
+      <p class="profile-lead">We design and install solar power and battery storage systems across Myanmar, from family homes to <span>multi-megawatt</span> industrial sites.</p>
+      <p>Our team also provides mechanical and electrical engineering, system monitoring and maintenance.</p>
+    </div>
+    <figure class="products" data-rise>
+      <img src="assets/products.webp" alt="SOLEVO lithium battery, solar panel and Growatt inverter" width="1005" height="670" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section id="about" class="wrap block">
+  <div class="company">
+    <div data-rise><p class="tag">About Power Bolt</p><h2>Built in Myanmar<em>.</em></h2>
+      <p>We started with residential solar in 2020, helping families cope with unreliable power. Power Bolt Engineering Company Limited was registered in 2024.</p>
+      <p>Today, our teams in Yangon, Mandalay and Taunggyi design, install and look after energy systems for homes, businesses and communities.</p>
+    </div>
+    <figure class="staff" data-rise><img src="assets/staff.webp" width="858" height="573" loading="lazy" alt="The Power Bolt team outside the company office"><figcaption>Power Bolt Engineering Company Limited</figcaption></figure>
+  </div>
+    <div id="purpose" aria-label="Vision and mission" role="group">
+    <article data-scene>
+      <figure><img src="assets/field.webp" alt="Power Bolt installers positioning a solar panel on a rooftop" width="563" height="739" loading="lazy"></figure>
+      <div><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M4 32H44M9 38H31M17 44H25M5 25H9M39 25H43M24 5V10M10 11L14 15M38 11L34 15"/><path pathLength="1" d="M12 31A13 13 0 1 1 36 31Z"/></svg><h3>Our vision</h3>
+        <p>To be Myanmar’s most trusted energy solutions company, known for excellence in solar energy, power systems and engineering services.</p>
+      </div>
+    </article>
+    <article data-scene>
+      <figure><img src="assets/exhibition.webp" alt="Visitors exploring energy systems with the Power Bolt team at an exhibition" width="868" height="651" loading="lazy"></figure>
+      <div><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M24 3V9M24 39V45M3 24H9M39 24H45M42 24A18 18 0 1 1 6 24A18 18 0 1 1 42 24Z"/><path pathLength="1" d="M34 14L27 27L14 34L21 21ZM21 21L27 27"/></svg><h3>Our mission</h3>
+        <p>To give homes, businesses and communities reliable, high-quality power through innovation, engineering expertise and trusted partnerships.</p>
+      </div>
+    </article>
+  </div>
+  <div class="principles" id="values">
+    <h3>Our core values<em>.</em></h3>
+    <div class="values">
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M16 19A7 7 0 1 0 16 5A7 7 0 1 0 16 19ZM4 39V34Q4 24 16 24Q20 24 22 25M4 39H21"/><path pathLength="1" d="M34 40L25 31C18 23 29 16 34 23C39 16 50 23 43 31Z"/></svg><div><h4>Customers first</h4><p>We listen to what each customer needs and stay involved after installation.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M24 4Q14 10 7 10V22C7 33 16 40 24 44C32 40 41 33 41 22V10Q34 10 24 4Z"/><path pathLength="1" d="M16 23L22 29L33 17"/></svg><div><h4>Quality &amp; reliability</h4><p>We choose equipment that can perform consistently in the conditions at each site.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M20 41H8V5H28L36 13V18M28 5V14H36M14 14H20M14 21H22M14 28H17"/><path pathLength="1" d="M39 30A8 8 0 1 1 23 30A8 8 0 1 1 39 30ZM37 36L44 43"/></svg><div><h4>Integrity &amp; transparency</h4><p>We explain our recommendations clearly and conduct business honestly and ethically.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M18 35C18 29 11 28 11 19A13 13 0 1 1 37 19C37 28 30 29 30 35ZM18 40H30M22 44H26M6 7L9 10M42 7L39 10M3 21H6M42 21H45"/><path pathLength="1" d="M26 12L19 21H28L22 29"/></svg><div><h4>Clean energy innovation</h4><p>We adopt new technologies that make solar power more efficient and practical.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M10 34C3 17 19 9 40 6C43 29 35 43 14 38M5 44Q17 29 32 17"/><path pathLength="1" d="M17 22V30H27M26 15V22H32"/></svg><div><h4>Sustainability</h4><p>We use renewable energy and responsible engineering practices to reduce environmental impact.</p></div></article>
+      <article data-scene><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M4 23L14 15L24 23L34 15L44 23M7 21V38H41V21M14 38V30H20V38M28 38V30H34V38M3 42H45"/><path pathLength="1" d="M18 12A6 6 0 0 1 30 12M24 2V4M13 7L15 8M35 7L33 8"/></svg><div><h4>Community empowerment</h4><p>We help more communities gain access to dependable power.</p></div></article>
+    </div>
+  </div>
+
+  <div class="leadership" id="leadership">
+    <h3>Leadership</h3>
+    <div class="leaders" data-stagger>
+      <figure><div><img src="assets/zwe.webp" width="322" height="482" alt="Zwe Htet Zaw" loading="lazy"></div><figcaption><strong>Zwe Htet Zaw</strong>Managing Director &amp; Co-Founder</figcaption></figure>
+      <figure><div><img src="assets/sein.webp" width="263" height="229" alt="Sein Bo Win" loading="lazy"></div><figcaption><strong>Sein Bo Win</strong>Chief Executive Officer</figcaption></figure>
+      <figure><div><img src="assets/ye.webp" width="189" height="301" alt="Ye Htet Zaw" loading="lazy"></div><figcaption><strong>Ye Htet Zaw</strong>Director</figcaption></figure>
+    </div>
+  </div>
+    <div id="organization" aria-labelledby="team-heading" role="group">
+    <div class="people-intro">
+      <h3 id="team-heading">Team structure<em>.</em></h3>
+      <figure data-scene>
+        <img src="assets/workshop.webp" alt="Power Bolt staff at a technical workshop" width="469" height="313" loading="lazy">
+        <figcaption><strong>21</strong> <span>people across<br>six functions</span></figcaption>
+      </figure>
+    </div>
+    <div class="organisation-chart" data-scene role="group" aria-label="Organisational chart">
+      <div class="officer principal">
+        <strong>Managing Director</strong>
+      </div>
+      <div class="officers" role="group" aria-label="Director and CEO under the Managing Director">
+        <div class="officer"><strong>Director</strong></div>
+        <div class="officer"><strong>Chief Executive Officer (CEO)</strong></div>
+      </div>
+      <h4 id="functions-heading">Our teams</h4>
+      <ul class="departments" aria-labelledby="functions-heading">
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M6 5V41H43M13 31L23 20L29 24L41 10"/><path pathLength="1" d="M29 10H41V22"/></svg><span>Management &amp; business development</span></li>
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M7 5H26M7 5V41H41V23M14 34V22M14 34H26M14 11H18M14 16H18"/><path pathLength="1" d="M21 26L23 18L37 4L44 11L30 25L21 26ZM33 8L40 15"/></svg><span>Engineering &amp; system design</span></li>
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M28 8Q34 3 41 7L33 15L34 20L39 21L44 16Q46 29 31 30L17 44L7 34L22 20Q21 13 28 8Z"/><path pathLength="1" d="M11 34L17 40M15 32L19 36"/></svg><span>Installation &amp; field operations</span></li>
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M6 27V23A18 18 0 0 1 42 23V32Q42 42 29 42H23M12 32H8Q5 32 5 29V23H12ZM36 23H43V29Q43 32 40 32H36Z"/><path pathLength="1" d="M18 25L23 30L31 19"/></svg><span>Technical support &amp; after-sales</span></li>
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M17 8H8V42H40V8H31M17 5H31V13H17Z"/><path pathLength="1" d="M15 26L21 32L33 20"/></svg><span>Project management</span></li>
+        <li><svg aria-hidden="true" class="emblem" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M6 8H42V34H25L15 42V34H6Z"/><path pathLength="1" d="M14 17H34M14 25H27"/></svg><span>Sales &amp; customer relations</span></li>
+      </ul>
+    </div>
+  </div>
+
+</section>
+<section class="wrap block portfolio" id="portfolio">
+  <div class="title" data-rise>
+    <div><p class="tag">Product portfolio</p><h2>Inside the system<em>.</em></h2></div>
+    <p>We source equipment from global Tier-1 brands and develop our own SOLEVO range. Components undergo quality checks for durability in different environments.</p>
+  </div>
+  <div class="portfolio-grid">
+    <div class="product-list" data-stagger>
+      <h3>Tier-1 solar panels</h3><h3>Solar inverters</h3><h3>Mounting systems</h3><h3>Lithium batteries</h3><h3>Charge controllers</h3><h3>SOLEVO <small>Our own energy product line</small></h3>
+    </div>
+    <div class="expo" data-rise><img src="assets/showroom.webp" alt="Power Bolt equipment display with inverters and battery cabinets" loading="lazy" width="960" height="720"><img src="assets/exhibition.webp" alt="Visitors at Power Bolt’s energy exhibition stand" loading="lazy" width="868" height="651"></div>
+  </div>
+</section>
+
+<section id="technology" class="technology">
+  <div class="wrap block">
+    <div class="title" data-rise><div><p class="tag">Technology partners</p><h2>Equipment brands<em>.</em></h2></div>
+      <p>We match panels, inverters and batteries to each site. Our portfolio also includes mounting systems, charge controllers and our own SOLEVO product line.</p></div>
+    <div class="catalog" data-stagger>
+      <div><h3>Solar panels</h3><div class="marks"><div><img class="jinko" alt="" src="assets/jinko.png" loading="lazy" width="114" height="58"><span>JinkoSolar</span></div>
+<div><img class="prime" alt="" src="assets/prime.png" loading="lazy" width="114" height="58"><span>Prime</span></div></div></div>
+      <div><h3>Inverters</h3><div class="marks"><div><img class="growatt" alt="" src="assets/growatt.png" loading="lazy" width="114" height="58"><span>Growatt</span></div>
+<div><img class="deye" alt="" src="assets/deye.png" loading="lazy" width="114" height="58"><span>Deye</span></div>
+<div><img class="must" alt="" src="assets/must.png" loading="lazy" width="114" height="58"><span>MUST</span></div>
+<div><img class="huawei" alt="" src="assets/huawei.png" loading="lazy" width="114" height="58"><span>Huawei</span></div>
+<div><img class="auxsol" alt="" src="assets/auxsol.png" loading="lazy" width="114" height="58"><span>AUXSOL</span></div>
+<div><img class="roman" alt="" src="assets/roman.png" loading="lazy" width="114" height="58"><span>Roman</span></div></div></div>
+      <div><h3>Batteries</h3><div class="marks"><div><img class="okaya" alt="" src="assets/okaya.png" loading="lazy" width="114" height="58"><span>Okaya</span></div>
+<div><img class="solevo" alt="" src="assets/solevo.png" loading="lazy" width="114" height="58"><span>SOLEVO</span></div></div></div>
+    </div>
+  </div>
+</section>
+<section id="awards" class="awards">
+  <div class="wrap block">
+    <div class="title" data-rise>
+      <div><p class="tag"><svg class="ico" aria-hidden="true"><use href="#medal"/></svg> Recognition · 2026</p><h2>Awards &amp; honours<em>.</em></h2></div>
+      <p>Power Bolt Engineering and director Ye Htet Zaw were recognised at the Asia SME 100 Awards 2026 with the Business Excellence Award and Asia Rising Star Business of the Year.</p>
+    </div>
+    <div class="accolades" data-stagger><article><a class="award-photo" href="assets/sme.webp" aria-label="View Asia Best Choice SME of the Year"><img loading="lazy" width="280" height="180" alt="Asia Best Choice SME of the Year 2026" src="assets/sme.webp"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Asia SME 100 · 2026</small><h3>Asia Best Choice SME of the Year</h3><p>The plaque recognises business excellence and growth in the region.</p></article>
+<article><a class="award-photo" href="assets/enterprise.webp" aria-label="View Asia Enterprise Excellence Brand of the Year"><img loading="lazy" width="280" height="180" alt="Asia Enterprise Excellence Brand of the Year 2026" src="assets/enterprise.webp"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Asia SME 100 · 2026</small><h3>Asia Enterprise Excellence Brand of the Year</h3><p>Brand recognition at the Business Excellence Summit.</p></article>
+<article><a class="award-photo" href="assets/rising.webp" aria-label="View Asia Rising Star Business of the Year"><img loading="lazy" width="280" height="180" alt="Asia Rising Star Business of the Year 2026" src="assets/rising.webp"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Regional recognition · 2026</small><h3>Asia Rising Star Business of the Year</h3><p>A trophy recognising the growth of Power Bolt and the work of its team.</p></article>
+<article><a class="award-photo" href="assets/visionary.webp" aria-label="View ASEAN Outstanding Visionary Leader of the Year"><img loading="lazy" width="280" height="180" alt="ASEAN Outstanding Visionary Leader of the Year 2026" src="assets/visionary.webp"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Phnom Penh · 2026</small><h3>ASEAN Outstanding Visionary Leader of the Year</h3><p>Recognition for director Ye Htet Zaw’s leadership and innovation in engineering.</p></article></div>
+  </div>
+</section>
+<section id="strengths" class="strengths">
+  <div class="wrap block">
+    <div><p class="tag">Why Power Bolt</p><h2>Beyond installation<em>.</em></h2>
+      <p>We work with equipment partners to provide quality components, reliable performance and warranty support.</p></div>
+    <ul data-stagger><li>1,200+ installations</li><li>Engineering-led design</li><li>Tier-1 global partners</li><li>Nationwide operations</li><li>Our SOLEVO range</li><li>After-sales support</li></ul>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap block contact-grid">
+    <div data-rise>
+      <p class="tag">Contact us</p><h2>Tell us about<br>your site<em>.</em></h2>
+      <p>Where is your site, what needs to stay on and how long do you need backup power?</p>
+      <div class="contact-actions" role="group" aria-label="Contact Power Bolt Engineering">
+        <a class="contact-action contact-phone" href="tel:+959782405066">
+          <svg class="ico" aria-hidden="true"><use href="#phone"/></svg> <span><small>Call us</small><b>09 782 405 066</b></span>
+        </a>
+        <button type="button" class="contact-action contact-email" data-copy="email">
+          <svg class="ico" aria-hidden="true"><use href="#envelope"/></svg> <span><small>Copy email</small><b>powerboltengineering@gmail.com</b></span> <svg class="ico" aria-hidden="true"><use href="#duplicate"/></svg>
+        </button>
+        <a class="contact-action facebook-link" href="https://www.facebook.com/powerboltengineer/" target="_blank" rel="noopener noreferrer" aria-label="Visit Power Bolt Engineering on Facebook, @powerboltengineer (opens in a new tab)">
+          <svg class="ico" aria-hidden="true"><use href="#facebook"/></svg> <span><small>Visit Facebook</small><b>@powerboltengineer</b></span>
+        </a>
+        <div class="copy-feedback">
+          <span role="status" aria-live="polite" aria-atomic="true"></span>
+          <input type="text" readonly aria-label="Select and copy" hidden>
+        </div>
+      </div>
+    </div>
+    <div class="offices" data-stagger>
+      <article><h3><svg class="ico" aria-hidden="true"><use href="#pin"/></svg> Yangon <small>Head office</small></h3><address>No. 1182, U Wi Sa Ra Road, Ward 42, Yangon, Myanmar</address></article>
+      <article><h3><svg class="ico" aria-hidden="true"><use href="#pin"/></svg> Mandalay</h3><address>33-33B, 65th Street, Mandalay</address></article>
+      <article><h3><svg class="ico" aria-hidden="true"><use href="#pin"/></svg> Taunggyi</h3><address>San Pan Road, Pyidawtha Ward, Ko Ju Building No. 16, Taunggyi</address></article>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">
+  <a class="brand" href="#home"><img src="assets/power-bolt.png" alt="Power Bolt Engineering home" width="740" height="120" loading="lazy"></a>
+  <small>© 2026 Power Bolt Engineering Company Limited</small>
+  <a class="plain" href="#home">Back to top</a>
+</div></footer>
+<dialog aria-labelledby="caption"><button aria-label="Close photograph" class="round"><svg class="ico" aria-hidden="true"><use href="#close"/></svg></button><img alt=""><p id="caption"></p></dialog>
+</body></html>
