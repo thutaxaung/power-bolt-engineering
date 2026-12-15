@@ -1,0 +1,36 @@
+:root{--base:#ffffff;--wash:#f4f4f4;--rule:#d0d0d0;--radius:17px;--edge:5.6%}
+header{background:var(--base);color:var(--ink);--header:var(--base)}
+header .bar{border-color:var(--rule)}
+header .brand img{filter:url(#ink-mark)}
+.scale{padding:calc(var(--head) + clamp(42px,5vw,99px)) 0 clamp(44px,5vw,92px)}
+.scale-opening{display:flex;align-items:end;justify-content:space-between;gap:4%;margin-bottom:clamp(30px,4vw,71px)}
+.scale-opening h1{font-size:clamp(3.5rem,6.7vw,7.35rem);line-height:.96;font-weight:580;letter-spacing:-.028em}
+.scale-opening>p{font-size:clamp(1.1rem,1.54vw,1.78rem);letter-spacing:-.015em;max-width:21em;width:34%;line-height:1.43}
+.avenue{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(13px,1.45vw,34px)}
+.avenue a{padding:clamp(17px,2vw,34px);background:#f4f4f4;border-radius:var(--radius);transition:transform .45s var(--ease)}
+.avenue a:nth-child(2){background:#ffefe5;--lag:.21s}
+.avenue a:last-child{background:#e8e8e8;--lag:.42s}
+.avenue a>svg{width:100%;display:block;overflow:hidden}
+.avenue a>div{margin-top:11px;padding-top:20px;border-top:1px solid #1717173d;display:grid;gap:4px;align-items:center}
+.avenue h2{font-size:clamp(1.28rem,2.04vw,2.32rem);letter-spacing:-.02em}
+.avenue span{grid-area:2/1;font-size:clamp(.99rem,1.2vw,1.4rem);font-weight:540}
+
+.avenue.in-frame .facade{transform-origin:50% 90%;animation:raise-building .94s var(--ease) var(--lag,0s) backwards}
+.avenue.in-frame .glass{animation:light-on 1.8s ease-in-out var(--lag,0s) backwards}
+@keyframes raise-building{from{opacity:.05;transform:translateY(22px) scaleY(.5)}to{transform:none;opacity:1}}
+@keyframes light-on{0%,26%{fill:#565656}60%{fill:#ffcfaf}100%{fill:#ff9855}}
+@media(hover:hover){.avenue a:hover{transform:translateY(-6px)}}
+#figures{background:var(--night);--accent:var(--bolt-light);--rule:#fff4;--ink:white;--muted:#e1e1e1}
+.ranges article{scroll-margin-top:25px}
+@media(max-width:850px){
+ .scale-opening{display:block}
+ .scale-opening>p{width:auto;max-width:34em;margin-top:20px}
+ .avenue{grid-template-columns:1fr;gap:12px}
+ .avenue a{display:flex;align-items:center;gap:4%;padding:10px 4%}
+ .avenue a>svg{width:36%;max-height:137px}
+ .avenue a>div{border:0;padding:0;flex:1;margin:0}
+ .avenue h2{font-size:clamp(1.1rem,4.5vw,1.7rem)}
+ .avenue span{font-size:clamp(.87rem,3.4vw,1.1rem)}
+ .scale-opening h1{font-size:clamp(2.46rem,10.8vw,4.95rem)}
+}
+@media(max-width:415px){.avenue a>svg{width:31%}}

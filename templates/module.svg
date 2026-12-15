@@ -1,0 +1,58 @@
+<svg data-artwork="scene" class="assembly" viewBox="0 0 700 569" role="img" aria-label="Illustrative exploded solar panel showing protective glass, photovoltaic cells and a support frame" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rim" x1="0" x2="1" y1="0.2" y2="0.5">
+      <stop stop-color="#607389"/><stop offset=".12" stop-color="#f3f8ff"/><stop offset=".24" stop-color="#788b9a"/><stop offset=".5" stop-color="#d6e2e8"/><stop offset="1" stop-color="#4e687b"/>
+    </linearGradient>
+    <linearGradient id="rail"><stop stop-color="#516678"/><stop offset=".4" stop-color="#b4cada"/><stop offset=".43" stop-color="#8195a5"/><stop offset="1" stop-color="#466276"/></linearGradient>
+    <linearGradient id="sheet" x2=".9" y2=".6">
+      <stop stop-color="#4f9bcf" stop-opacity=".26"/><stop offset=".33" stop-color="#80cee3" stop-opacity=".17"/><stop offset=".49" stop-color="#d0f2ff" stop-opacity=".52"/><stop offset=".5" stop-color="#daefff" stop-opacity=".3"/><stop offset=".73" stop-color="#94d1ff" stop-opacity=".11"/><stop offset="1" stop-color="#88c9ff" stop-opacity=".36"/>
+    </linearGradient>
+    <linearGradient id="cell" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#244fa2"/><stop offset=".6" stop-color="#102b68"/><stop offset="1" stop-color="#05193d"/>
+    </linearGradient>
+    <linearGradient id="shine"><stop stop-color="#9eceff" stop-opacity="0"/><stop offset=".46" stop-color="#9eceff" stop-opacity=".07"/><stop offset=".72" stop-color="white" stop-opacity=".4"/><stop offset=".76" stop-color="#9eceff" stop-opacity=".12"/><stop offset="1" stop-color="#9eceff" stop-opacity="0"/></linearGradient>
+    <pattern id="cells" width="36" height="36" patternUnits="userSpaceOnUse">
+      <rect width="36" height="36" fill="#7893ad"/>
+      <path fill="url(#cell)" d="M3 .45H33L35.55 3V33L33 35.55H3L.45 33V3Z"/>
+      <path stroke="#89b6e3" stroke-width=".42" d="M6 1v34M14 1v34M22 1v34M30 1v34"/>
+      <path stroke="#5c8ccc" stroke-width=".28" d="M1 5h34M1 9h34M1 13h34M1 17h34M1 21h34M1 25h34M1 29h34M1 33h34"/>
+    </pattern>
+    <clipPath id="screen"><rect width="432" height="216"/></clipPath>
+    <radialGradient id="halo"><stop stop-color="#2d7abb" stop-opacity=".35"/><stop offset="1" stop-color="#2d7abb" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="350" cy="316" rx="350" ry="250" fill="url(#halo)"/>
+  <g class="pointers" stroke="#6c899b" fill="none" stroke-dasharray="4 6">
+    <path d="M47.6 206v210M250.64 307.52v210M453.68 2.96v210M656.72 104.48v210"/>
+  </g>
+  <g class="frame" transform="translate(0 104)">
+    <path d="M47.6 310 250.64 411.52V431L47.6 329.5Z" fill="url(#rail)" stroke="#b4c1d4" stroke-width=".65"/>
+    <path d="M250.64 411.52 656.72 208.48v19.5L250.64 431Z" fill="url(#rim)" stroke="#b4c1d4" stroke-width=".65"/>
+    <path stroke="#1e3449" fill="none" d="M47.6 325 250.64 426.52 656.72 223.48"/>
+    <g transform="matrix(.94 -.47 .94 .47 47.6 310)">
+      <rect width="432" height="216" fill="url(#rim)" stroke="#dbefff" stroke-width="1.5"/>
+      <rect x="6" y="6" width="420" height="204" fill="#162c45" stroke="#092032" stroke-width="2"/>
+      <rect x="10" y="10" width="412" height="196" fill="#2b4256"/>
+      <g stroke="#192a38" fill="url(#rail)"><rect x="119" y="7" width="12" height="202"/><rect x="302" y="7" width="12" height="202"/></g>
+      <path stroke="#daeeff" d="M128 7v200m183-200v200M6 208h419"/>
+      <path stroke="#102432" stroke-width="3" stroke-linecap="round" d="M27 3h6m360 0h6M27 213h6m360 0h6"/>
+    </g>
+  </g>
+  <g transform="matrix(.94 -.47 .94 .47 47.6 310)">
+    <rect width="432" height="216" fill="url(#cells)" stroke="#ffb47f" stroke-width="1.4"/>
+    <path d="M0 108H432" stroke="#bfd2e1" stroke-width="2.5"/>
+    <g clip-path="url(#screen)"><rect class="shimmer" x="-270" y="-5" width="270" height="230" fill="url(#shine)"/></g>
+  </g>
+  <path d="M47.6 310 250.64 411.52 656.72 208.48" fill="none" stroke="#ff9855" stroke-width="2"/>
+  <g class="glass" transform="translate(0 -104)">
+    <path d="M47.6 314 250.64 415.52 656.72 212.48" fill="none" stroke="#8bc0db" stroke-width="3"/>
+    <g transform="matrix(.94 -.47 .94 .47 47.6 310)">
+      <rect width="432" height="216" fill="url(#sheet)" stroke="#b1e2ff" stroke-width="1.7"/>
+      <path fill="#daefff" opacity=".16" d="M124 1h55l70 214h-55zm63 0h12l70 214h-12z"/>
+    </g>
+  </g>
+  <g class="pointers">
+    <g stroke="#a2bed3" stroke-width="1.1" fill="none"><path d="M218 139 164 85H37"/><path d="M496 252 608 383V443H503"/><path d="M169 480 141 508H33"/></g>
+    <g fill="#ff7624" stroke="#fff" stroke-width="1.25"><circle cx="218" cy="139" r="5"/><circle cx="496" cy="252" r="5"/><circle cx="169" cy="480" r="5"/></g>
+    <g fill="#dae7f4" font-family="monospace" font-size="20" letter-spacing="1.1"><text x="37" y="73">01 GLASS</text><text x="503" y="472">02 PV CELLS</text><text x="33" y="496">03 FRAME</text></g>
+  </g>
+</svg>

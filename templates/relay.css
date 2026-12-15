@@ -1,0 +1,41 @@
+:root{--base:#ffffff;--wash:#f0f0f0;--radius:7px;--rule:#d4d4d4;--accent:var(--bolt-ink)}
+header{--header:#ffffff;background:var(--header);color:var(--ink)}
+header .bar{border-color:#1717172d}
+header .brand img{filter:url(#ink-mark)}
+.relay{isolation:isolate;overflow:hidden;background:linear-gradient(#ececec,#ffffff 78%);padding-top:var(--head)}
+.relay-copy{position:relative;z-index:1;padding-top:clamp(58px,6.5vw,132px);padding-bottom:clamp(138px,14vw,315px)}
+.relay-copy .kicker{color:var(--ink);gap:9px}
+.relay-copy h1{font-size:clamp(4.5rem,7.45vw,9.6rem);font-weight:595;letter-spacing:-.028em;line-height:.93}
+.relay-copy h1+p{margin:24px 0 30px;width:min(42%,29em);color:#2b2b2b;font-size:clamp(1.08rem,1.39vw,1.58rem)}
+.relay-copy .cta{background:var(--ink);color:white}
+.grid-valley{position:absolute;width:100%;bottom:66px;left:0;pointer-events:none}
+.grid-valley svg{width:100%;display:block}
+.relay-signal{stroke-dasharray:1 1}
+.grid-valley.in-frame .relay-signal{animation:relay-wire 2.5s var(--ease) .35s backwards}
+.grid-valley.in-frame .relay-sun{animation:relay-aura 1.4s var(--ease) backwards}
+.grid-valley.in-frame .solar-bank{animation:relay-bank .85s var(--ease) backwards}
+@keyframes relay-wire{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes relay-bank{from{transform:translateY(50px)}to{transform:translateY(0)}}
+@keyframes relay-aura{from{opacity:.26;transform:translateY(35px)}to{opacity:1;transform:translateY(0)}}
+.office-line{position:relative;background:var(--night);color:#fff}
+.office-line .wrap{height:67px;display:flex;gap:3.5%;align-items:center}
+.office-line a{display:flex;align-items:center;gap:9px;min-height:44px;font-weight:580}
+.office-line .ico{color:var(--orange)}
+.office-line small{color:#e1e1e1;font-weight:400}
+.office-line a+a:before{content:"";width:clamp(28px,10vw,215px);height:1px;background:#ffffff47;margin-right:2vw}
+@media(max-width:900px){
+ .relay-copy h1{font-size:8.5vw}
+ .relay-copy h1+p{width:50%}
+ .office-line .wrap{justify-content:space-between}
+ .office-line a+a:before{display:none}
+}
+@media(max-width:680px){
+ .relay-copy{padding:43px 0 0}
+ .relay-copy h1{font-size:clamp(2.86rem,12.4vw,5.1rem)}
+ .relay-copy h1+p{width:100%;max-width:26em;font-size:1rem;margin:19px 0 22px}
+ .grid-valley{position:relative;width:155%;margin-top:-26px;left:-46%;bottom:-1px}
+ .office-line a{gap:4px;font-size:clamp(.77rem,3.3vw,.98rem)}
+ .office-line small{display:none}
+ .office-line .wrap{height:55px;gap:0}
+}
+@media(min-width:2000px){.relay-copy{padding-block:10vw 15vw}}

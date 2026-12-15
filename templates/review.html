@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Power Bolt Engineering · Design review</title>
+<style>
+ *{box-sizing:border-box}
+ html{color-scheme:dark;accent-color:#ff7624}
+ ::selection{color:#101010;background:#ff9855}
+ body{margin:0;height:100vh;height:100dvh;background:#3b3b3b;display:flex;flex-direction:column;font:14px/1.25 system-ui,sans-serif;color:white}
+ header,nav,button,.tools,#options,main,label{display:flex;align-items:center;justify-content:center}
+ header{flex-wrap:wrap;gap:4px 22px;padding:6px 12px;background:#292929;border-bottom:1px solid #fff2;z-index:1}
+ nav{gap:2px}
+ button,select{font:inherit;color:white;border:0;background:none;border-radius:6px;min-height:42px;padding:0 12px;cursor:pointer;gap:8px}
+ button:hover{background:#424242}button[aria-pressed=true]{background:#ff7624;color:#101010}
+ i{font-size:12px;color:#ff9855;font-style:normal;font-weight:750}button[aria-pressed=true] i{color:#101010}
+ .tools,#options{gap:8px;font-size:13px}
+ select{background:#3b3b3b;color:white;border:1px solid #ffffff40;padding:0 8px}
+ #jump{width:164px;min-width:0}#split{border:1px solid #ffffff42}
+ #replay{font-size:13px;white-space:nowrap;color:#ff9855;padding-inline:7px}
+ #split[aria-pressed=true]{background:#ff9855}
+ #options{width:100%;gap:20px;padding:4px 0;border-top:1px solid #ffffff21;color:#ddd}
+ label{gap:8px}#options select{min-height:36px}
+ #hide{color:#ddd}#show{position:fixed;bottom:12px;left:10px;border-radius:30px;color:white;background:#292929f2;font-size:13px;box-shadow:0 2px 10px #01010133;z-index:2}
+ [hidden]{display:none!important}main{align-items:stretch;min-height:0;flex:1;gap:4px}
+ article{flex:1;position:relative;overflow:hidden;min-width:0}
+ iframe{display:block;position:absolute;inset:0;width:100%;height:100%;border:0;background:white;transform-origin:top left}
+ :focus-visible{outline:2px solid #ff9855;outline-offset:1px}
+ @media(max-width:2160px){nav button{padding:0 7px;gap:5px}header{gap:4px 10px;padding-inline:6px}}
+ @media(max-width:2040px){nav button:not([aria-pressed=true]) span{display:none}nav button{min-width:39px}}
+ @media(max-width:1170px){nav button{padding-inline:4px;min-width:36px}#jump{width:132px}.tools{gap:4px}}
+ @media(max-width:1100px){nav button{min-width:31px}nav button[aria-pressed=true] span{display:none}}
+ @media(max-width:819px){#split{display:none}}
+ @media(max-width:950px){
+   header{padding:4px 6px;gap:3px}nav{width:100%}nav button{flex:1;font-size:13px;min-width:0;padding-inline:2px}
+   .tools{width:100%;justify-content:space-between}#jump{flex:1;width:90px}#jump,#hide,#replay{min-height:36px}
+ }
+ @media(max-width:595px){nav{display:grid;grid-template-columns:repeat(8,1fr)}nav button{min-height:34px}.tools{gap:2px}#hide{padding:0 5px}}
+</style></head>
+<body>
+<header>
+  <nav aria-label="Choose the main design">
+    {{tabs}}
+  </nav>
+  <div class="tools">
+    <button id="replay" title="Return to projects and replay the animation">Replay projects</button>
+    <select id="jump" aria-label="Go to the same section in every visible design">
+      <option value="">Jump to…</option><option value="home">Opening</option><option value="profile">Overview</option>
+      <option value="figures">Key figures</option><option value="solutions">Solutions</option><option value="services">Industry &amp; services</option><option value="portfolio">Products</option>
+      <option value="technology">Brands</option><option value="projects">Projects</option><option value="featured">Featured projects</option><option value="programmes">Programmes</option><option value="partners">Partners</option>
+      <option value="about">Company</option><option value="purpose">Vision &amp; mission</option><option value="values">Core values</option><option value="leadership">Leadership</option><option value="organization">Team structure</option>
+      <option value="awards">Awards</option><option value="process">Process</option><option value="strengths">Strengths</option><option value="contact">Offices</option>
+    </select>
+    <button id="split" aria-pressed="false">Side by side</button>
+    <button id="hide">Hide bar</button>
+  </div>
+  <div id="options" hidden>
+    <strong id="leftLabel"></strong>
+    <label>Right <select id="other">{{pairs}}</select></label>
+    <label>View <select id="size"><option value="1280">Desktop</option><option value="0">Fit each pane</option></select></label>
+  </div>
+</header>
+<main><article><iframe id="first" title="Main design"></iframe></article><article id="secondPane" hidden><iframe id="second" title="Second design"></iframe></article></main>
+<button id="show" hidden>Compare designs</button>
+<noscript>Open an individual preview in the previews folder for a script-free version.</noscript>
+<script>
+const pages={{pages}}, files={{files}};
+const get=q=>document.querySelector(q);
+const bar=get('header'),buttons=Array.from(document.querySelectorAll('nav button'));
+const first=get('#first'),second=get('#second'),panel=get('#secondPane');
+const other=get('#other'),split=get('#split'),options=get('#options'),size=get('#size');
+const jump=get('#jump'),hide=get('#hide'),show=get('#show'),leftLabel=get('#leftLabel'),replay=get('#replay');
+const wide=matchMedia('(min-width:820px)');
+let selected=-1,side=false;
+function place(frame){
+  const doc=frame.contentDocument;
+  if(!doc||!doc.querySelector('header')||frame.contentWindow.scrollY<80)return 'home';
+  const stop=doc.querySelector('header').offsetHeight+80;
+  let id='home';
+  for(const node of doc.querySelectorAll('main section[id],#purpose,#values,#organization,#partners,#leadership,#services,#featured,#programmes')){
+    if(node.getBoundingClientRect().top<=stop)id=node.id;
+  }
+  return id;
+}
+function seek(frame,id){
+  frame.destination=id;
+  const node=frame.contentDocument?.getElementById(id);
+  if(node)node.scrollIntoView({behavior:'instant',block:'start'});
+}
+function layout(){
+  const width=side?Number(size.value):0;
+  for(const frame of side?[first,second]:[first]){
+    const pane=frame.parentElement;
+    const scale=width?Math.min(1,pane.clientWidth/width):1;
+    frame.style.width=100/scale+'%';
+    frame.style.height=100/scale+'%';
+    frame.style.transform='scale('+scale+')';
+  }
+}
+function load(frame,i,id){
+  frame.destination=id;
+  frame.title=buttons[i].textContent+' · Power Bolt Engineering';
+  frame.onload=()=>{
+    const doc=frame.contentDocument;
+    if(!doc||!doc.querySelector('main'))return;
+    doc.addEventListener('click',event=>{
+      const link=event.target.closest('a[href^="#"]');
+      if(!link||event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey)return;
+      const node=doc.getElementById(link.hash.slice(1));
+      if(!node)return;
+      event.preventDefault();
+      if(!node.hasAttribute('tabindex'))node.tabIndex=-1;
+      node.focus({preventScroll:true});
+      node.scrollIntoView({block:'start'});
+    });
+    if(frame.destination!=='home')seek(frame,frame.destination);
+  };
+  frame.srcdoc=pages[i].replace(/assets\/[\w.-]+\.(?:png|webp|woff)/g,path=>files[path]);
+}
+function display(i){
+  if(selected===i)return;
+  const id=selected<0?'home':place(first);
+  if(Number(other.value)===i){
+    other.value=String(selected<0?13:selected);
+    if(side)load(second,Number(other.value),id);
+  }
+  selected=i;
+  leftLabel.textContent='Left · '+buttons[i].textContent;
+  buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)));
+  Array.from(other.options).forEach((o,k)=>o.disabled=k===i);
+  load(first,i,id);
+}
+function compare(on){
+  const id=place(first);
+  side=on&&wide.matches;
+  split.setAttribute('aria-pressed',String(side));
+  options.hidden=panel.hidden=!side;
+  layout();
+  if(side)load(second,Number(other.value),id);
+  else{second.onload=null;second.removeAttribute('srcdoc')}
+  if(id!=='home')seek(first,id);
+}
+buttons.forEach((btn,i)=>btn.onclick=()=>display(i));
+function replayScene(where){
+  for(const frame of side?[first,second]:[first]){
+    seek(frame,where);
+    const doc=frame.contentDocument;
+    if(!doc||frame.contentWindow.matchMedia('(prefers-reduced-motion: reduce)').matches)continue;
+    const clips=doc.querySelectorAll(where==='home'?'.hero[data-scene].in-frame,.hero [data-scene].in-frame':'#projects [data-scene].in-frame');
+    for(const clip of clips)clip.classList.remove('in-frame');
+    if(clips.length)void doc.documentElement.offsetHeight;
+    for(const clip of clips)clip.classList.add('in-frame');
+  }
+}
+replay.onclick=()=>replayScene('projects');
+other.onchange=()=>load(second,Number(other.value),place(first));
+jump.onchange=()=>{
+  if(jump.value==='home')replayScene('home');
+  else if(jump.value){seek(first,jump.value);if(side)seek(second,jump.value)}
+  jump.value='';
+};
+size.onchange=()=>{
+  const id=place(first);
+  layout();seek(first,id);seek(second,id);
+};
+split.onclick=()=>compare(!side);
+hide.onclick=()=>{bar.hidden=true;show.hidden=false;layout();show.focus()};
+show.onclick=()=>{bar.hidden=false;show.hidden=true;layout();buttons[selected].focus()};
+wide.addEventListener('change',()=>{if(!wide.matches&&side)compare(false)});
+window.addEventListener('resize',layout);
+display(12);
+</script></body></html>

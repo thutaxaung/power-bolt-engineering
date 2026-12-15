@@ -1,0 +1,53 @@
+<svg data-artwork="scene" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 640" fill="none" aria-hidden="true">
+ <defs>
+  <linearGradient id="morning" x2="0" y2="1"><stop stop-color="#ff9855"/><stop offset="1" stop-color="#ff7624"/></linearGradient>
+  <linearGradient id="hills" x2="0" y2="1"><stop stop-color="#4d8f91"/><stop offset="1" stop-color="#376976"/></linearGradient>
+  <pattern id="cells" width="34" height="19" patternUnits="userSpaceOnUse"><path d="M0 19V0H34" stroke="#688f97" stroke-width="1"/></pattern>
+  <g id="pole" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+   <path stroke-width="5" d="M-75 444L-24 262L-15 82L0 0L15 82L24 262L75 444M-68 425H68M-23 251H23M-58 444L0 313L58 444"/>
+   <path stroke-width="2" d="M-12 66L8 42L-5 27L2 12M12 66L-8 42L5 27L-2 12M-16 84L20 128L-20 174L23 226L-34 292L46 348L-70 424M16 84L-20 128L20 174L-23 226L34 292L-46 348L70 424M-25 263L0 279L25 263M-39 314H39M-53 369H53M-54 374L-24 401L-66 413M54 374L24 401L66 413"/>
+   <path stroke-width="4" d="M-15 62L-73 81H73L15 62M-18 123L-91 144H91L18 123M-21 189L-112 209H112L21 189"/>
+   <path stroke-width="2" d="M-53 76L-39 81L-29 68L-15 81M53 76L39 81L29 68L15 81M-69 138L-50 144L-40 130L-18 144M69 138L50 144L40 130L18 144M-86 203L-60 209L-48 195L-22 209M86 203L60 209L48 195L22 209"/>
+   <path stroke-width="5" stroke-dasharray="1 5" d="M-72 84V110M72 84V110M-90 147V172M90 147V172M-110 211V236M110 211V236"/>
+  </g>
+  <g id="array">
+   <path d="M26 65V104M238 65V104M26 102L75 63M238 102L191 62" stroke="#193d4b" stroke-width="6"/>
+   <path d="M-5 79H267L307 3H35Z" fill="#89bcbf"/>
+   <path d="M-5 75H267L307 0H35Z" fill="#143b51"/>
+   <path d="M-5 75H267L307 0H35Z" fill="url(#cells)"/>
+   <path d="M-5 75H267L307 0H35ZM15 37H287M103 0L63 75M171 0L131 75M239 0L199 75" stroke="#aad2cf" stroke-width="2"/>
+  </g>
+ </defs>
+ <g class="relay-sun">
+   <circle cx="1060" cy="270" r="212" fill="#ffffff" opacity=".55"/>
+   <circle cx="1060" cy="270" r="183" fill="url(#morning)"/>
+ </g>
+ <path fill="#fff" opacity=".56" d="M640 192Q714 175 780 182Q842 144 913 183L967 195ZM1104 237L1200 218Q1240 179 1301 207Q1360 188 1440 207V238ZM761 291Q808 263 863 273Q905 256 959 291Z"/>
+ <path d="M0 519L128 503L204 512L341 454L404 469L540 422L694 443L820 350L877 375L999 297L1145 371L1271 298L1325 308L1440 252V640H0Z" fill="#a6c9bd"/>
+ <path d="M0 565L150 494L253 520L412 485L522 497L704 404L824 432L983 372L1067 397L1215 331L1277 370L1440 297V640H0Z" fill="#7cacaa"/>
+ <path fill="url(#hills)" d="M0 535Q177 459 356 530Q630 467 780 484Q887 411 1020 458Q1275 378 1440 406V640H0Z"/>
+ <g color="#366270">
+   <use href="#pole" transform="translate(778 311) scale(.39)"/>
+   <use href="#pole" transform="translate(605 394) scale(.24)"/>
+ </g>
+ <g stroke="#406574" stroke-width="1.4">
+   <path d="M588 420Q679 431 750 354Q874 368 1012 148Q1230 292 1445 82M583 435Q703 439 743 378Q885 387 994 210Q1209 365 1445 170M579 451Q674 463 735 403Q880 432 974 274Q1218 410 1445 218"/>
+   <path d="M622 420Q717 429 806 354Q974 358 1156 148Q1313 211 1445 87M627 435Q725 444 813 378Q1023 389 1174 210Q1314 286 1445 196M631 451Q769 464 821 403Q1035 442 1194 274Q1348 350 1445 259"/>
+ </g>
+ <use href="#pole" transform="translate(1084 38)" color="#153c4a"/>
+ <path class="relay-signal" pathLength="1" d="M579 451Q674 463 735 403Q880 432 974 274Q1218 410 1445 218" stroke="#ff7624" stroke-width="4" stroke-linecap="round"/>
+ <g fill="#ff7624" stroke="#ffffff" stroke-width="3"><circle cx="579" cy="451" r="5"/><circle cx="735" cy="403" r="6"/><circle cx="974" cy="274" r="7"/></g>
+ <path d="M0 567Q164 508 343 556Q514 508 683 539Q838 493 935 515Q1131 431 1292 462Q1396 421 1440 426V640H0Z" fill="#275b63"/>
+ <path d="M0 537Q217 472 495 544Q824 644 1134 524L1440 469V640H0Z" fill="#18434f"/>
+ <g class="solar-bank">
+  <use href="#array" transform="translate(-85 495) scale(.77)"/>
+  <use href="#array" transform="translate(131 495) scale(.77)"/>
+  <use href="#array" transform="translate(347 495) scale(.77)"/>
+  <use href="#array" transform="translate(563 495) scale(.77)"/>
+  <use href="#array" transform="translate(-95 548) scale(1.18)"/>
+  <use href="#array" transform="translate(238 548) scale(1.18)"/>
+  <use href="#array" transform="translate(571 548) scale(1.18)"/>
+  <use href="#array" transform="translate(904 548) scale(1.18)"/>
+  <use href="#array" transform="translate(1237 548) scale(1.18)"/>
+ </g>
+</svg>

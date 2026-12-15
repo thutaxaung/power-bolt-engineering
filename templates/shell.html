@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" data-design="{{theme}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Power Bolt Engineering | Solar, storage &amp; electrical systems in Myanmar</title>
+  <meta name="description" content="Explore solar power, battery backup and electrical engineering for homes, businesses and industrial sites in Myanmar. Meet the Power Bolt team in Yangon, Mandalay and Taunggyi.">
+  <meta name="theme-color" content="{{color}}">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+  <style>.brand img{filter:url(#white-mark)}</style>
+  <script src="site.js" defer></script>
+</head>
+<body id="home">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- The ink and orange bolt have little blue. Subtract the white paper
+         from both colour and opacity so soft edges inherit the header colour. -->
+    <filter id="ink-mark" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feColorMatrix in="SourceGraphic" type="matrix" result="paper" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 1.4 0 -.36"/>
+      <feComposite in="SourceGraphic" in2="paper" operator="arithmetic" k2="1" k3="-1"/>
+    </filter>
+    <!-- Only the mark contributes opacity. The white matte and empty filter margin stay clear. -->
+    <filter id="white-mark" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="0 0 0 0 1  -1.32 1.32 0 0 1  -1.45 0 1.45 0 1  .34 0 -1.54 1.08 0"/>
+    </filter>
+  </defs>
+  <symbol id="envelope" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="duplicate" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15.5 5V4.5A1.5 1.5 0 0 0 14 3H5a2 2 0 0 0-2 2v9a1.5 1.5 0 0 0 1.5 1.5H5"/></symbol>
+  <symbol id="facebook" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M23 12a11 11 0 1 0-12.72 10.87v-7.69H7.5V12h2.78V9.58c0-2.76 1.65-4.3 4.15-4.3 1.21 0 2.47.23 2.47.23v2.72h-1.4c-1.37 0-1.8.86-1.8 1.72V12h3.06l-.49 3.18H13.7v7.69A11 11 0 0 0 23 12Z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3" d="M8 5v14m8-14v14"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="m7 5 12 7-12 7Z"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M2 9V3h6m8 0h6v6M2 15v6h6m8 0h6v-6"/></symbol>
+  <symbol id="sun" viewBox="0 0 32 32"><circle cx="16" cy="16" r="7"/><path d="M16 1v5m0 20v5M1 16h5m20 0h5M5 5l4 4m14 14 4 4M5 27l4-4M23 9l4-4"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6 3H4a2 2 0 0 0-2 2c.6 9.3 7.7 16.4 17 17a2 2 0 0 0 2-2v-3a2 2 0 0 0-1.6-2l-3.7-.8-2.4 2.4a16 16 0 0 1-6-6L9.6 8l-1-3.6A2 2 0 0 0 6 3Z"/></symbol>
+  <symbol id="layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7Zm-10 10 10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="house" viewBox="0 0 40 40"><path d="m3 19 17-15 17 15M7 16v19h10V23h6v12h10V16"/></symbol>
+  <symbol id="shop" viewBox="0 0 40 40"><path d="M3 36h34M7 36V5h17v31m0-19h9v19M13 12h5m-5 6h5m-5 6h5"/></symbol>
+  <symbol id="plant" viewBox="0 0 40 40"><path d="M4 35V16l10-6v10l10-6v6h3L29 5h5l2 30ZM10 28h3m5 0h3m5 0h3"/></symbol>
+  <symbol id="medal" viewBox="0 0 32 32"><path d="M9 16 6 29l10-5 10 5-3-13"/><circle cx="16" cy="11" r="9"/><path d="m16 6 1.5 3.5L21 10l-2.6 2.5.7 3.5-3.1-1.8-3.1 1.8.7-3.5L11 10l3.5-.5Z"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#home"><img src="assets/power-bolt.png" width="740" height="120" alt="Power Bolt Engineering Company Limited"></a>
+    <nav id="menu" aria-label="Main navigation">{{nav}}</nav>
+    <a class="cta contact-us" href="#contact">Contact us</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu" hidden><b></b><b></b></button>
+  </div>
+  <i class="read-progress"></i>
+</header>
+<main id="main">
+{{hero}}
+{{sections}}
+</main>
+<footer><div class="wrap">
+  <a class="brand" href="#home"><img src="assets/power-bolt.png" alt="Power Bolt Engineering home" width="740" height="120" loading="lazy"></a>
+  <small>© 2026 Power Bolt Engineering Company Limited</small>
+  <a class="plain" href="#home">Back to top</a>
+</div></footer>
+<dialog aria-labelledby="caption"><button aria-label="Close photograph" class="round">@close</button><img alt=""><p id="caption"></p></dialog>
+</body></html>
