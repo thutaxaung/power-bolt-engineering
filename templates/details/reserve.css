@@ -1,0 +1,15 @@
+.facts{--rule:#464646;--ink:white;--muted:#d6d6d6;--accent:var(--bolt-light);background:#202020;border-block:1px solid var(--rule)}
+.measures strong{font-weight:510;letter-spacing:-.03em}
+.measures a{position:relative}
+h2{font-weight:520;letter-spacing:-.032em}
+.ranges article{border-top:3px solid var(--ink)}
+.ranges article:nth-child(2){border-color:var(--bolt)}
+#purpose article{color:#fff;background:#252525;border-radius:6px;overflow:hidden;--muted:#ddd}
+#purpose figure{border-radius:0}
+#purpose article>div{margin:0;padding:6%}
+#purpose .emblem{--ink:#eee;--accent:var(--bolt-light)}
+.values .emblem,.capabilities .emblem{padding:8px;background:#f2f2f2;border-radius:6px}
+#organization{padding:5%;background:#f4f4f4}
+.officers .officer{background:white}
+.reference-title{border-top:1px solid var(--ink);padding-top:24px}
+@media(min-width:961px){.values{grid-template-columns:repeat(2,minmax(0,1fr))}.values article{display:flex;gap:25px;align-items:flex-start}.values .emblem{flex:none}}

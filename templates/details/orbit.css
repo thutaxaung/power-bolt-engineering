@@ -1,0 +1,49 @@
+/* A paired studio display and six principles around a solar disc */
+#purpose article{display:flex;flex-direction:column;background:var(--wash);border-radius:var(--radius);overflow:hidden}
+#purpose article+article{background:#ffefe5}
+#purpose article>div{order:-1;padding:clamp(22px,3.2vw,56px);margin:0}
+#purpose figure{margin-top:auto;border-radius:0}
+#purpose img{aspect-ratio:2.33}
+#purpose .in-frame figure{animation:disc-reveal 1.2s var(--ease) backwards}
+@keyframes disc-reveal{from{clip-path:circle(12%)}to{clip-path:circle(75%)}}
+#values>h3,#organization h3{text-align:center}
+#values article{border:0;padding:0}
+.values .emblem,.capabilities .emblem{background:#ffefe5;border-radius:50%;width:64px;padding:12px;margin:0}
+.values article{display:flex;align-items:center;gap:20px}
+#values .values{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+@media(min-width:1101px){
+ #values .values{position:relative;gap:38px 24%;margin-top:50px}
+ #values .values:before,#values .values:after{content:"";position:absolute;top:50%;left:50%;aspect-ratio:1;border-radius:50%;translate:-50% -50%;pointer-events:none}
+ #values .values:before{width:18%;border:1px solid #ffb47f;box-shadow:0 0 0 19px #ffefe5;background:repeating-conic-gradient(var(--orange) 0 2deg,transparent 2deg 12deg);mask:radial-gradient(closest-side,#0000 68%,#000 69% 88%,#0000 89% 98%,#000 99%)}
+ #values .values:after{width:10%;background:linear-gradient(145deg,#ff9855,#ff7624)}
+ #values .values:has(.in-frame):before{animation:orbit-values 1.34s var(--ease) backwards}
+ @keyframes orbit-values{from{transform:rotate(-45deg) scale(.85)}to{transform:rotate(0) scale(1)}}
+ #values article:nth-child(odd){flex-direction:row-reverse;text-align:right}
+}
+.principal{background:var(--orange);color:#171717;--muted:#171717}
+#organization{grid-template-columns:minmax(0,1fr);gap:34px}
+.people-intro{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.people-intro figure{display:flex;align-items:stretch;flex-direction:row-reverse;width:min(55%,460px);margin:0}
+.people-intro img{width:42%;aspect-ratio:1.55}
+.people-intro figcaption{flex:1;gap:14px;justify-content:center;padding:14px;background:var(--wash);color:var(--ink);flex-direction:row;text-align:left;font-size:1rem}
+.people-intro figcaption strong{font-size:3.55rem;color:var(--accent)}
+@media(min-width:961px){
+ .officers,.principal{max-width:720px;margin:auto}
+ .departments{grid-template-columns:repeat(6,minmax(0,1fr));gap:1.8%}
+ .departments li,.departments li:nth-child(n+3){display:flex;flex-direction:column;text-align:center;gap:15px;border:0;font-size:clamp(.93rem,1.1vw,1.13rem)}
+ .departments .emblem{width:53px;padding:10px;border-radius:50%;background:var(--wash)}
+ .project-mark{border-radius:50%;aspect-ratio:1}
+ .project-pair>article{gap:clamp(13px,1.7vw,29px)}
+}
+.programmes article{--paper:#ffefe5;background:var(--paper);border:0}
+@media(max-width:760px){
+ .people-intro{display:grid;justify-content:stretch;grid-template-columns:1fr}
+ .people-intro figure{width:100%;margin:auto}
+ .people-intro img{aspect-ratio:1}
+ .people-intro figcaption{flex-direction:column;text-align:center;gap:5px;font-size:.92rem}
+}
+@media(max-width:960px){
+ .values article{align-items:start}
+ .values .emblem,.capabilities .emblem{width:48px;padding:8px}
+}
+@media(max-width:680px){#values .values{grid-template-columns:1fr;gap:28px}#values h3,#organization h3{text-align:left}.values article{gap:14px}}

@@ -1,0 +1,23 @@
+/* Two adjoining photographic panels with a shared dark horizon. */
+#purpose{background:var(--night);color:#fff;--muted:#e1e1e1;--ink:#fff;gap:0;overflow:hidden;border-radius:var(--radius)}
+#purpose article>div{margin:0;padding:clamp(24px,3.3vw,58px)}
+#purpose figure{border-radius:0}
+#purpose img{aspect-ratio:1.94}
+#purpose article+article{border-left:1px solid #fff3}
+#purpose p{font-size:clamp(1.05rem,1.34vw,1.5rem)}
+#purpose figure:after{content:"";height:3px;background:var(--orange);display:block;transform-origin:left}
+#purpose article.in-frame figure:after{animation:detail-span 1s var(--ease) backwards}
+#purpose article+article.in-frame figure:after{animation-delay:.7s}
+.values .emblem,.capabilities .emblem{border-radius:17%;background:var(--soft);padding:10px;width:64px}
+.principal{border-left:4px solid var(--orange)}
+#featured .programmes article{background:var(--night);color:white;--paper:var(--night);--accent:var(--bolt-light);border:0}
+@media(min-width:1101px){
+ .departments{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:3%}
+ .departments li{border:0;flex-direction:column;text-align:center;font-size:1rem;line-height:1.4}
+ .departments li:nth-child(n+4){border-top:1px solid var(--rule)}
+}
+@media(max-width:680px){
+ #purpose article+article{border:0}
+ #purpose article>div{padding:21px}
+ .values .emblem,.capabilities .emblem{width:46px;padding:6px}
+}

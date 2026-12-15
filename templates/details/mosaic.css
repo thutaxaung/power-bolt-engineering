@@ -1,0 +1,22 @@
+#purpose{border-bottom:1px solid var(--rule);padding-bottom:var(--detail-gap)}
+#purpose article+article{display:flex;flex-direction:column-reverse;justify-content:space-between;gap:24px}
+#purpose article+article>div{margin-top:0}
+#purpose img{aspect-ratio:1.83}
+#purpose h3,#featured h3,#values h3,#organization h3,#services h3,#leadership h3{font:italic clamp(2.1rem,3.45vw,3.7rem)/1.1 Georgia,serif;letter-spacing:-.02em}
+#values h3,#leadership h3{text-align:center}
+#values .values{gap:14px}
+#values article{padding:clamp(21px,2.4vw,42px);background:var(--wash);border:0;border-radius:var(--radius)}
+#values article:nth-child(3n+2){background:#ffefe5}
+#organization{background:var(--wash);padding:4%;border-radius:var(--radius)}
+.officers .officer{background:var(--base)}
+.programmes .project-pair article{background:#ffefe5;border:0;--paper:#ffefe5}
+@media(min-width:961px){
+ #values .values{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #values article{display:flex;align-items:start;gap:26px}
+ #values article:nth-child(2),#values article:nth-child(3),#values article:nth-child(6){background:#ffefe5}
+ #values article:nth-child(5){background:var(--wash)}
+ #services{grid-template-columns:1.2fr 1fr}
+ .service-intro{grid-area:1/2}
+ .equipment figure:first-child{border-radius:50% 50% 6px 6px / 32% 32% 6px 6px}
+}
+@media(max-width:680px){#purpose article+article{flex-direction:column;gap:18px}#values article{padding:18px 14px;gap:14px}}

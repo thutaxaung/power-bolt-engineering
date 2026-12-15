@@ -1,0 +1,39 @@
+/* Journal spreads and two offset prints */
+:root{--pict:#ff7624}
+#purpose{gap:6%;align-items:start}
+#purpose figure,.equipment figure{background:white;padding:10px;box-shadow:0 4px 15px #3535351a}
+#purpose article:first-child figure{transform:rotate(-1.4deg)}
+#purpose article+article figure{transform:rotate(1.3deg)}
+#purpose article+article{margin-top:12%}
+#purpose img{aspect-ratio:1.66}
+#purpose article>div{margin-top:30px}
+#purpose h3,#featured h3,#featured h4,#services h3,#values h3,#organization h3,.values h4,.capabilities h4{font-family:Georgia,serif;font-weight:400;letter-spacing:-.02em}
+#values .values{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 6%}
+.values article{display:flex;gap:clamp(16px,2vw,32px);align-items:start;padding-block:27px}
+.values h4,.capabilities h4,#featured h4{font-size:clamp(1.38rem,1.95vw,2.2rem)}
+.values .emblem{width:65px;padding:11px;background:var(--soft);border-radius:50%}
+.values .in-frame .emblem{animation-name:turn}
+#organization{padding:4%;background:var(--wash);border-radius:4px}
+.people-intro figcaption{background:var(--base);color:var(--ink)}
+.people-intro figcaption strong{color:var(--bolt-ink)}
+.officers .officer{background:var(--base)}
+.equipment figure:first-child{transform:rotate(-3deg)}
+.equipment figure+figure{transform:rotate(3deg)}
+.equipment figcaption{font:italic 1.02rem/1.25 Georgia,serif;padding-bottom:3px}
+.project-pair>article{background:#fff;box-shadow:0 3px 16px #35353510;border:1px solid #e6e6e6}
+.programmes article{background:none;box-shadow:none;border-width:1px 0}
+@media(min-width:961px){
+ #services{grid-template-columns:minmax(0,1fr) 42%}
+ .service-intro{grid-area:1/2}
+ .scrapbook .paper-copy{grid-area:1/2}
+}
+@media(max-width:680px){
+ #purpose{gap:42px}
+ #purpose article+article{margin:0}
+ #purpose figure,.equipment figure{padding:6px}
+ #purpose article>div{margin-top:20px}
+ #values .values{grid-template-columns:1fr}
+ .values .emblem{padding:7px;width:45px}
+ .values article{padding-block:21px}
+ .equipment figcaption{font-size:.86rem}
+}

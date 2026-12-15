@@ -1,0 +1,17 @@
+:root{--newsface:Georgia,"Times New Roman",serif}
+h2,.measures strong,#purpose h3,.reference-title h3,#leadership h3,#values h3,#organization h3,#services h3{font-family:var(--newsface);font-weight:400;letter-spacing:-.045em}
+.measures strong,.reference-title h3,#purpose h3{font-style:italic}
+.facts{border-block:1px solid #bdbdbd}
+.tag:not(:has(svg))::before{width:9px;height:9px;border-radius:50%}
+.values article{border-top:1px solid #777}
+.values .emblem{width:52px}.values h4{font-family:var(--newsface);font-size:1.5rem;font-weight:400}
+.reference-title{border-block:1px solid var(--ink);padding-block:10px}
+#purpose h3,.reference-title h3{font-size:clamp(2rem,3.3vw,3.9rem)}
+@media(min-width:961px){
+ .overview{grid-template-columns:1fr 1fr}.overview .products{order:-1}
+ #purpose img{aspect-ratio:1.64}
+ .ranges{gap:0;border-block:1px solid var(--ink)}.ranges article{border:0;padding:10%}
+ .ranges article+article{border-left:1px solid var(--rule)}
+ .ranges article:first-child{padding-left:0}
+ .leaders{gap:2.2%}.leaders article:nth-child(2){padding-top:40px}
+}

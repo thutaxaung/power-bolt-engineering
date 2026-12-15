@@ -1,0 +1,27 @@
+#purpose{border-top:1px solid var(--rule);padding-top:35px}
+#purpose img{aspect-ratio:2.3}
+#purpose .in-frame figure{animation:cut-photo 1.15s var(--ease) backwards}
+#purpose h3,#featured h3,#values h3,#services h3,#organization h3,#leadership h3{font-family:var(--display);font-weight:400}
+#purpose p{font-size:clamp(1.05rem,1.33vw,1.38rem)}
+#values{padding:clamp(22px,4.2vw,76px);background:var(--night);color:#fff;--ink:#fff;--rule:#ffffff42;--muted:#e1e1e1;--pict:#ff9855}
+#values article{padding-block:22px 0}
+#values .values{gap:26px 4%}
+#values h4{font:400 clamp(1.35rem,1.9vw,2rem)/1.13 var(--display);letter-spacing:-.015em}
+#organization{border-block:1px solid var(--rule);padding-block:38px}
+.project-pair>article{background:transparent;border-top:1px solid var(--rule);padding-inline:0}
+.programmes article{border-width:1px 0;background:var(--wash);--paper:var(--wash);padding:5%}
+#featured h4{font-family:var(--display);font-weight:400;font-size:clamp(1.45rem,2.16vw,2.45rem)}
+@media(min-width:961px){
+ #services{grid-template-columns:minmax(0,1fr) 38%}
+ #services .service-intro{grid-area:1/2}
+ #services .equipment{grid-template-columns:1fr;gap:18px}
+ #services .equipment figure+figure{margin-top:0}
+ #services .equipment img{aspect-ratio:2.16;object-position:50% 46%}
+ .service-intro{position:static}
+ .capabilities h4{font:400 clamp(1.45rem,2vw,2.32rem)/1.2 var(--display)}
+ .leaders figure:nth-child(2){margin-top:45px}
+ .leaders figure>div{aspect-ratio:1}
+ .sequence li{padding-top:12px}
+ .sequence img{order:-1;aspect-ratio:1.24}
+ .sequence li:before,.sequence.tracing li:after{top:0}
+}

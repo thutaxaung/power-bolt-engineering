@@ -1,0 +1,24 @@
+#purpose{gap:14px}
+#purpose article>div{padding:24px 4% 0}
+#purpose p{font-size:clamp(1.05rem,1.29vw,1.43rem)}
+#purpose .emblem{color:var(--orange)}
+#values>h3{text-align:center}
+#values .values{gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:var(--radius);overflow:hidden}
+#values article{padding:clamp(20px,2.7vw,49px);background:var(--base);border:0}
+#values .emblem{color:var(--ink)}
+.officer.principal{border:1px solid var(--orange)}
+.programmes article{background:var(--wash);--paper:var(--wash);border-color:var(--rule)}
+.programme-art{color:#ffcbab}
+.people-intro figcaption strong{font-weight:470}
+@media(min-width:961px){
+ #values article{text-align:center}
+ #values .emblem{margin:0 auto 23px}
+ #values .values p{margin-inline:auto}
+ #services{grid-template-columns:1fr 1.35fr;gap:7%}
+ .capabilities article{grid-template-columns:1fr auto}
+ .capabilities article .emblem{grid-area:1/2}
+ .equipment{grid-template-columns:1fr 1fr}
+ .equipment figure{border-radius:120px 120px 10px 10px}
+ .equipment img{aspect-ratio:.65}
+}
+@media(max-width:680px){#purpose article>div{padding:6px 0 0}}

@@ -1,0 +1,41 @@
+/* Alternating photo essays and a centred register. */
+:root{--pict:#d85609}
+#purpose h3,#values h3,#values h4,#services h3,#services h4,#organization h3,#featured h3,#featured h4,.officer strong{font-family:var(--serif);letter-spacing:-.02em;font-weight:500}
+#purpose{grid-template-columns:1fr;gap:clamp(35px,4vw,75px)}
+#purpose article{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}
+#purpose article>div{margin:0;display:block}
+#purpose h3{margin:15px 0}
+#purpose p{font-size:clamp(1.12rem,1.55vw,1.6rem)}
+#purpose article+article figure{order:1;border-radius:0 45% 45% 0}
+#purpose article:first-child figure{border-radius:45% 0 0 45%}
+#purpose img{aspect-ratio:1.84}
+#purpose .in-frame .emblem{animation:turn 1.2s var(--ease)}
+#values{text-align:center}
+#values h3:after{content:"";display:block;width:48px;background:var(--pict);height:2px;margin:23px auto 0}
+#values .values{gap:0}
+.values article{border-top:0;padding:25px 9%;position:relative}
+.values article:before{content:"";position:absolute;top:25px;bottom:25px;left:0;width:1px;background:var(--rule)}
+.values article:nth-child(3n+1):before{display:none}
+.values .emblem{margin:0 auto 18px}
+.values h4,.capabilities h4,#featured h4{font-size:clamp(1.4rem,1.95vw,2.25rem)}
+.people-intro figure{border-radius:50% 50% 0 0 / 28% 28% 0 0}
+.people-intro strong,.officer strong{font-family:var(--serif);font-weight:500}
+.people-intro strong{font-style:italic}
+.equipment figure{border-radius:50% 50% 0 0 / 20% 20% 0 0}
+.project-pair>article{background:none;border-block:1px solid var(--rule);padding-inline:0;border-radius:0}
+.programmes .project-pair article{border:0;background:var(--wash);--paper:var(--wash);padding:6%}
+.programmes h3{text-align:center}
+@media(min-width:681px) and (max-width:960px){
+ .values article:nth-child(odd):before{display:none}
+ .values article:nth-child(even):before{display:block}
+}
+@media(max-width:680px){
+ #purpose article{grid-template-columns:1fr;gap:18px}
+ #purpose article+article figure{order:0}
+ #purpose article>div{display:grid}
+ #purpose h3{margin:0}
+ #values{text-align:left}
+ #values h3:after,.values article:before{display:none}
+ .values article{padding:19px 0;border-top:1px solid var(--rule)}
+ .values .emblem{margin:0}
+}
