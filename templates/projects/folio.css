@@ -1,0 +1,14 @@
+.folio-projects{border-top:1px solid var(--ink)}
+.folio-projects #featured{padding-top:var(--pad)}
+.roof-index{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4vw 2vw;align-items:center}
+.roof-index figure{grid-column:span 5}
+.roof-index figure:first-child,.roof-index figure:last-child{grid-column:span 7}
+.roof-index figure img{height:auto;aspect-ratio:1.58}
+.roof-index figure:nth-child(3) img{aspect-ratio:1.2}
+.roof-index figcaption{display:flex;gap:1.25em;border-top:1px solid #999;margin-top:17px;padding-top:11px;color:var(--muted)}
+.roof-index figcaption b{font:italic 1.06rem/1.3 var(--newsface);white-space:nowrap;color:var(--accent)}
+.roof-index.in-frame img{animation:page-turn .9s var(--ease) calc(var(--i)*.12s) backwards}
+.roof-index.in-frame figure:nth-child(even) img{animation-name:page-flip}
+@keyframes page-turn{from{clip-path:inset(0 0 0 94%)}to{clip-path:inset(0)}}
+@keyframes page-flip{from{clip-path:inset(0 94% 0 0)}to{clip-path:inset(0)}}
+@media(max-width:740px){.roof-index{display:flex;gap:30px;flex-direction:column}.roof-index figure{width:100%}.roof-index figcaption{margin-top:9px}}

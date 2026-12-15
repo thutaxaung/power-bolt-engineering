@@ -1,0 +1,20 @@
+.route-work{padding-bottom:0}
+.route-album{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2%;position:relative;margin:48px 0 var(--detail-gap)}
+.route-album:before,.route-album:after{content:"";position:absolute;top:7px;left:0;height:2px;width:100%;background:var(--rule)}
+.route-album:after{background:var(--orange);transform-origin:left}
+.route-album.in-frame:after{animation:detail-span 1.7s var(--ease) backwards}
+.route-album figure{position:relative;padding-top:38px;z-index:1}
+.route-album figure:before{content:"";position:absolute;top:0;left:0;width:16px;height:16px;background:var(--night);box-shadow:inset 0 0 0 4px var(--orange);border-radius:50%}
+.projects .route-album img{height:auto;aspect-ratio:1/1.1;border-radius:5px}
+.route-album figcaption{margin-top:13px;font-weight:590}
+.route-album figure:nth-child(2){--lag:.27s}
+.route-album figure:nth-child(3){--lag:.54s}
+.route-album figure:nth-child(4){--lag:.81s}
+.route-album.in-frame img{animation:route-open .83s var(--ease) var(--lag,0s) backwards}
+@keyframes route-open{from{clip-path:inset(0 0 80%)}to{clip-path:inset(0)}}
+@media(max-width:760px){
+ .route-album{grid-template-columns:1fr 1fr;gap:16px}
+ .route-album figure{padding-top:22px}
+ .route-album figure:before{border-radius:0;width:100%;height:2px}
+ .route-album:before,.route-album:after{display:none}
+}

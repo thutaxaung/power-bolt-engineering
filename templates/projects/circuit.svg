@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="power-diagram" viewBox="0 0 600 362" role="img" aria-label="Illustration of solar panels feeding an inverter that supplies a building and charges a battery">
+<defs>
+ <pattern id="wire-grid" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".95" fill="#7b7b7b" opacity=".43"/></pattern>
+ <linearGradient id="wire-fill" x2=".8" y2="1"><stop stop-color="#484848"/><stop offset="1" stop-color="#252525"/></linearGradient>
+ <path id="source-line" d="M138 151H251"/>
+ <path id="site-line" d="M341 151H458"/>
+ <path id="charge-line" d="M297 185V214Q297 230 317 230H354Q370 230 370 248V268"/>
+</defs>
+<rect width="600" height="362" rx="10" fill="#151515"/>
+<rect width="600" height="362" rx="10" fill="url(#wire-grid)"/>
+<g stroke="#888888" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+ <use href="#source-line"/><use href="#site-line"/><use href="#charge-line"/>
+ <g stroke="#ff9855" stroke-width="4" stroke-dasharray="10 12" class="pulse-wire">
+  <use href="#source-line"/><use class="wire-out" href="#site-line"/><use class="wire-bat" href="#charge-line"/>
+ </g>
+ <g stroke="#c4c4c4">
+  <path d="M45 177H145L127 119H62Z" fill="url(#wire-fill)"/>
+  <path d="M67 177L77 119M94 177V119M121 177L111 119M57 136H132M51 156H139M83 177L81 189H107L105 177"/>
+  <g stroke="#ffb47f" stroke-width="2.8" class="wire-sun"><circle cx="94" cy="69" r="15" fill="#ff7624"/><path d="M94 40V46M94 92V98M65 69H71M117 69H123M74 49L78 53M110 85L114 89M74 89L78 85M110 53L114 49"/></g>
+  <rect x="251" y="96" width="90" height="89" fill="url(#wire-fill)" rx="8"/>
+  <path d="M269 128H322M269 135H322" opacity=".6"/>
+  <rect x="276" y="107" width="40" height="11" rx="3" fill="#161616"/>
+  <path stroke="#ffffff" stroke-width="3" d="M282 112H302" class="wire-led"/>
+  <path d="M269 158C287 121 305 195 323 158" stroke="#ff9855" stroke-width="2.4"/>
+  <g fill="url(#wire-fill)"><path d="M458 186V115H506V95H548V186Z"/><path d="M488 186V173H514V186"/></g>
+  <path d="M449 186H557"/>
+  <path stroke="#ffcbab" stroke-width="8" stroke-linecap="butt" d="M468 130h10m8 0h10m20 0h10m6 0h8M468 147h10m8 0h10m20 0h10m6 0h8M516 111h10m6 0h8" class="wire-windows"/>
+  <rect x="318" y="268" width="104" height="52" rx="6" fill="url(#wire-fill)"/>
+  <path d="M422 283H428V303H422"/>
+  <g fill="#ff7624" stroke="none" class="battery-bars"><rect x="327" y="277" width="17" height="34" rx="2"/><rect x="350" y="277" width="17" height="34" rx="2"/><rect x="373" y="277" width="17" height="34" rx="2"/><rect x="396" y="277" width="17" height="34" rx="2"/></g>
+ </g>
+ <g fill="#ff9855" stroke="#222222" stroke-width="2"><circle cx="138" cy="151" r="5"/><circle cx="251" cy="151" r="5"/><circle cx="341" cy="151" r="5"/><circle cx="458" cy="151" r="5"/><circle cx="297" cy="185" r="5"/><circle cx="370" cy="268" r="5"/></g>
+</g>
+<g fill="#f7f7f7" font-family="Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle">
+ <text x="94" y="220">Solar panels</text><text x="296" y="77">Inverter</text><text x="503" y="220">Building</text><text x="267" y="301">Battery</text>
+ <g fill="#ffb47f" font-weight="400" font-size="16"><text x="194" y="139">DC</text><text x="398" y="139">AC</text></g>
+</g>
+</svg>

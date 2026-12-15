@@ -1,0 +1,19 @@
+.chapter{padding-bottom:0}
+.folio-head{display:flex;align-items:end;justify-content:space-between;gap:30px}
+.folio-head p.project-intro{width:39%}
+.folio{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.8fr) minmax(0,1fr);grid-template-rows:1fr 1fr;gap:16px;margin:36px 0 var(--detail-gap);height:clamp(350px,36vw,600px)}
+.folio figure{min-height:0;position:relative;overflow:hidden}
+.folio figure:first-child,.folio figure:last-child{grid-row:1/3}
+.folio figure:last-child{grid-column:3}
+.folio figure:nth-child(2){--lag:.13s}
+.folio figure:nth-child(3){--lag:.26s}
+.folio figure:nth-child(4){--lag:.4s}
+.folio figcaption{position:absolute;bottom:0;left:0;padding:8px 13px;background:var(--base);font-size:.85rem}
+.folio.in-frame figure{animation:cut-photo 1.06s var(--ease) var(--lag,0s) backwards}
+@keyframes cut-photo{from{clip-path:polygon(0 0,0 0,0 100%,0 100%)}to{clip-path:polygon(0 0,135% 0,100% 100%,0 100%)}}
+@media(max-width:740px){
+ .folio-head{display:block}.folio-head p.project-intro{width:100%;margin-top:16px}
+ .folio{grid-template-columns:1fr 1fr;grid-template-rows:1.5fr 1fr 1.5fr;gap:9px;height:clamp(540px,130vw,810px)}
+ .folio figure:first-child,.folio figure:last-child{grid-column:1/-1;grid-row:auto}
+ .folio figcaption{font-size:.77rem;padding:5px 6px}
+}

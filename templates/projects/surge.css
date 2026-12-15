@@ -1,0 +1,8 @@
+.surge-projects #featured{margin-top:var(--pad)}
+.array-wall{display:grid;grid-template-columns:1fr 1.35fr 1.2fr 1fr;gap:clamp(10px,1.35vw,24px);align-items:start}
+.array-wall figure{position:relative;overflow:hidden;border-radius:var(--radius);aspect-ratio:.8;background:var(--wash)}
+.array-wall figure:first-child{margin-top:30%}.array-wall figure:nth-child(3){margin-top:19%}.array-wall figure:nth-child(4){margin-top:10%}
+.array-wall figcaption{position:absolute;bottom:0;width:100%;padding:40px 8% 7%;color:#fff;font-weight:600;background:linear-gradient(transparent,#111d)}
+.array-wall.in-frame figure{animation:bank-rise 1s var(--ease) calc(var(--i)*.15s) backwards}
+@keyframes bank-rise{from{transform:translateY(36px) scale(.98);opacity:.15}}
+@media(max-width:740px){.array-wall{grid-template-columns:1fr 1fr;gap:12px}.array-wall figure{border-radius:14px}.array-wall figure:first-child,.array-wall figure:nth-child(3){margin:0}.array-wall figure:nth-child(even){top:20px;margin:0}.array-wall figcaption{font-size:.82rem}}

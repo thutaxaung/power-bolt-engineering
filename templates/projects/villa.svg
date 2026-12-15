@@ -1,0 +1,55 @@
+<svg data-artwork="scene" class="roof-kit" viewBox="0 0 640 448" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="An illustrated home with eight solar modules settling onto its roof">
+<defs>
+  <linearGradient id="e-side" x2="0" y2="1"><stop stop-color="#b7c7cf"/><stop offset=".58" stop-color="#e1ebef"/><stop offset="1" stop-color="#c6d4dc"/></linearGradient>
+  <linearGradient id="e-panel" x2=".85" y2="1"><stop stop-color="#386f9a"/><stop offset=".48" stop-color="#193e6b"/><stop offset="1" stop-color="#091f38"/></linearGradient>
+  <linearGradient id="e-trees" x2=".9" y2=".26"><stop stop-color="#aaca90"/><stop offset="1" stop-color="#34614c"/></linearGradient>
+  <g id="e-module">
+    <rect x="1" y="3" width="57" height="56" rx="1" fill="#233f5b"/>
+    <rect x="0" y="0" width="57" height="56" rx="1" fill="url(#e-panel)" stroke="#f3f3f3" stroke-width="1.6"/>
+    <path d="M14 1v54M28.5 1v54M43 1v54M1 9h55M1 18h55M1 28h55M1 37h55M1 46h55" stroke="#99c4e7" stroke-width=".72"/>
+    <path d="M2 2h36L2 31Z" fill="#fff" opacity=".07"/>
+  </g>
+  <g id="e-tree"><ellipse rx="23" ry="8" fill="#949494" opacity=".25"/><path d="M0 0V-33" stroke="#365f47" stroke-width="6"/><path d="M-21-44Q-12-99 0-94Q14-96 21-43C24-7-24-10-21-44" fill="url(#e-trees)"/><path d="M-13-58Q-12-74-4-84" fill="none" stroke="#deefc6" stroke-width="3" stroke-linecap="round"/></g>
+</defs>
+<path fill="#878787" opacity=".12" d="M29 292L306 166 620 302 339 440Z"/>
+<path fill="#bdbdbd" d="M26 275L304 149 620 272V283L340 429 26 286Z"/>
+<path fill="#e9e9e9" d="M26 275L304 141 620 272 340 418Z"/>
+<path fill="#c7dbb8" d="M64 279L284 164 565 285 340 397Z"/>
+<use xlink:href="#e-tree" transform="translate(555 258) scale(1.2)"/>
+<use xlink:href="#e-tree" transform="translate(586 269) scale(.82)"/>
+<path fill="#f7f7f7" d="M98 200L348 302 348 386 98 284Z"/>
+<path fill="url(#e-side)" d="M348 386L526 300 526 222 438 166 348 302Z"/>
+<path fill="#c0c0c0" d="M98 200L348 302V342L98 240Z"/>
+<g transform="matrix(1 .41 0 1 126 241)">
+ <rect width="85" height="40" fill="#393939"/><rect x="117" width="85" height="40" fill="#393939"/>
+ <path class="room" fill="#ff9855" d="M3 3H39V37H3ZM43 3H81V37H43ZM120 3H157V37H120ZM161 3H199V37H161Z"/>
+ <path fill="#fff" opacity=".25" d="M4 3H34L13 37H4ZM120 3H150L132 37H120Z"/>
+</g>
+<g transform="matrix(1 -.48 0 1 373 297)">
+ <path d="M0 0H38V45H0ZM100 0H138V45H100Z" fill="#323232"/>
+ <path d="M3 3H35V42H3ZM103 3H135V42H103Z" fill="#ff7624" class="room"/>
+ <path d="M50-9H91V77H50Z" fill="#484848"/><path d="M54-6H87V77H54Z" fill="#747474"/>
+ <circle cx="60" cy="37" r="2" fill="#ffefe5"/>
+</g>
+<path d="M421 349L462 329 480 336 438 357Z" fill="#ffffff"/><path d="M438 357L480 336V341L438 362Z" fill="#a4a4a4"/>
+<path fill="#dadada" d="M186 62L284 129 564 244 466 177Z"/>
+<path fill="#f7f7f7" d="M352 322L466 177 564 244 556 253 466 192 352 335Z"/>
+<path fill="#878787" d="M70 208L354 323V333L70 218Z"/>
+<g transform="matrix(1 .41 -.76 1 186 62)">
+ <rect width="280" height="146" fill="#a0b4bc" stroke="#fff" stroke-width="2"/>
+ <path d="M12 1v144M27 1v144M42 1v144M57 1v144M72 1v144M87 1v144M102 1v144M117 1v144M132 1v144M147 1v144M162 1v144M177 1v144M192 1v144M207 1v144M222 1v144M237 1v144M252 1v144M267 1v144" stroke="#dadada" stroke-width="3"/>
+ <path class="rails" d="M15 27H265M15 60H265M15 85H265M15 119H265" stroke="#717171" stroke-width="4"/>
+ <g transform="translate(23 15)"><g class="e-tile" style="--t:0.34s"><use href="#e-module" xlink:href="#e-module"/></g></g>
+<g transform="translate(82 15)"><g class="e-tile" style="--t:0.54s"><use href="#e-module" xlink:href="#e-module"/></g></g>
+<g transform="translate(141 15)"><g class="e-tile" style="--t:0.73s"><use href="#e-module" xlink:href="#e-module"/></g></g>
+<g transform="translate(200 15)"><g class="e-tile" style="--t:0.93s"><use href="#e-module" xlink:href="#e-module"/></g></g>
+<g transform="translate(23 74)"><g class="e-tile" style="--t:1.12s"><use href="#e-module" xlink:href="#e-module"/></g></g>
+<g transform="translate(82 74)"><g class="e-tile" style="--t:1.32s"><use href="#e-module" xlink:href="#e-module"/></g></g>
+<g transform="translate(141 74)"><g class="e-tile" style="--t:1.51s"><use href="#e-module" xlink:href="#e-module"/></g></g>
+<g transform="translate(200 74)"><g class="e-tile" style="--t:1.71s"><use href="#e-module" xlink:href="#e-module"/></g></g>
+</g>
+<use xlink:href="#e-tree" transform="translate(78 267) scale(.97)"/>
+<use xlink:href="#e-tree" transform="translate(110 296) scale(.65)"/>
+<use xlink:href="#e-tree" transform="translate(284 380) scale(.64)"/>
+<use xlink:href="#e-tree" transform="translate(319 394) scale(.86)"/>
+</svg>

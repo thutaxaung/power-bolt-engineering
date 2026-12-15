@@ -1,0 +1,20 @@
+.district-projects #featured{margin-top:var(--pad)}
+.solar-route{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2%}
+.solar-route::before{content:"";position:absolute;top:10px;left:11.8%;right:11.8%;height:2px;background:var(--bolt);transform-origin:left}
+.solar-route figure{position:relative;padding-top:45px;overflow:hidden}
+.solar-route figure::before{content:"";position:absolute;top:0;left:calc(50% - 11px);width:12px;aspect-ratio:1;border-radius:50%;background:var(--bolt);border:5px solid var(--base);outline:1px solid var(--bolt);outline-offset:-1px}
+.solar-route figure img{height:auto;aspect-ratio:1.2;border-radius:48% 48% 7% 7% / 55% 55% 8% 8%}
+.solar-route figure figcaption{font-size:clamp(.93rem,1.23vw,1.45rem);text-align:center;font-weight:580;margin-top:15px}
+.solar-route.in-frame::before{animation:route-travel 1.25s var(--ease)}
+.solar-route.in-frame figure{animation:stop-arrival .73s var(--ease) calc(var(--i)*.21s) backwards}
+@keyframes route-travel{from{transform:scaleX(0)}}
+@keyframes stop-arrival{from{transform:translateY(12px);opacity:0}}
+@media(max-width:740px){
+ .solar-route{grid-template-columns:1fr;gap:15px}.solar-route::before{top:12%;bottom:12%;left:10px;height:auto;width:2px;transform-origin:top}
+ .solar-route.in-frame::before{animation-name:route-down}
+ .solar-route figure{display:flex;align-items:center;padding:0 0 0 38px;gap:17px}
+ .solar-route figure::before{left:0;top:calc(50% - 11px)}
+ .solar-route figure img{width:44%;border-radius:var(--radius)}
+ .solar-route figure figcaption{text-align:left;margin:0}
+}
+@keyframes route-down{from{transform:scaleY(0)}}

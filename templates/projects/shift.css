@@ -1,0 +1,13 @@
+.photo-index{padding-bottom:0}
+.contact-sheet{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px;background:var(--night);border-radius:12px;margin:32px 0 var(--detail-gap)}
+.contact-sheet figure{position:relative;overflow:hidden;border-radius:5px;isolation:isolate;background:#2b2b2b}
+.projects .contact-sheet img{height:auto;aspect-ratio:2.18}
+.contact-sheet figcaption{position:absolute;left:9px;bottom:9px;padding:7px 12px;background:#292929e6;color:white;border-radius:4px;font-size:.89rem}
+.contact-sheet figure:nth-child(2){--order:.28s}
+.contact-sheet figure:nth-child(3){--order:.88s}
+.contact-sheet figure:nth-child(4){--order:.58s}
+.contact-sheet.in-frame img{animation:sheet-shot .73s var(--ease) var(--order,0s) backwards}
+.contact-sheet.in-frame figcaption{animation:sheet-caption .76s var(--ease) var(--order,0s) backwards}
+@keyframes sheet-shot{from{opacity:.32;transform:scale(1.06)}to{opacity:1;transform:none}}
+@keyframes sheet-caption{from{transform:translateX(-110%)}to{transform:none}}
+@media(max-width:740px){.contact-sheet{gap:6px;padding:6px}.projects .contact-sheet img{aspect-ratio:.86}.contact-sheet figcaption{left:4px;bottom:4px;font-size:.73rem;padding:5px 6px}}
