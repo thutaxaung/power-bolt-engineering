@@ -29,7 +29,8 @@ const css=read('website/site.css');
 check(css,'Shared styles');
 checkMedia(css,'Shared styles');
 checkMedia(read('website/showcase.js'),'Motion');
-for(const file of ['website/site.js','website/showcase.js','templates/review.html']){
+checkMedia(read('website/district.js'),'District motion');
+for(const file of ['website/site.js','website/showcase.js','website/district.js','templates/review.html']){
   assert.doesNotMatch(read(file),/facebook-link|copy-social|Copy Facebook link|facebook\.hidden/i,file+' must leave the Facebook anchor alone');
 }
 checkMedia(read('previews/PowerBolt-Compare.html'),'Comparison');

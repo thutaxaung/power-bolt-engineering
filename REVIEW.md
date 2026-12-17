@@ -50,7 +50,7 @@ The values use six original symbols. The profile does not specify department-by-
 
 ## Original directions
 
-Each standalone site starts at its normal introduction. Projects play automatically on entering the screen. Scroll fully past a scene and back to see it again. System reduced motion displays the finished layouts. The review tools appear only in the comparison file.
+Each standalone site starts at its normal introduction. Projects play automatically on entering the screen. Design P plays each entrance once per page load. Other designs can replay when you scroll fully past a scene and back. System reduced motion displays the finished layouts. The review tools appear only in the comparison file.
 
 | Direction | What to watch | Question for the team |
 | --- | --- | --- |
@@ -134,5 +134,5 @@ Chrome checks covered M–P at 320, 375, 820, 1340 and 1536 pixels, plus 1280 pi
 
 - **website** contains all sixteen static versions named after their respective designs. The index is a copy of the selected P · District page.
 - **The repository root** contains the templates, artwork, shared site.css and site.js, and build.mjs. Use Node 18 or newer to run `node build.mjs` from that directory. Run `node templates/check-palette.mjs` after building to check the palette, text contrast samples and team charts. No packages are required. The build refreshes website and previews in place.
-- **assets-by-page.json** lists the media and font used by each variant. For the selected design, copy website/index.html, site.css, showcase.js, .nojekyll, the district assets and assets/OFL.txt from website/. Preserve relative paths.
+- **assets-by-page.json** lists the media and font used by each variant. For the selected design, copy website/index.html, site.css, district.js, .nojekyll, the district assets and assets/OFL.txt from website/. Preserve relative paths.
 - Keep the review file, planning documents, alternative pages and editable templates outside the public directory. The comparison is hosted separately for public review.

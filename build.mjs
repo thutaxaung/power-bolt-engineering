@@ -13,6 +13,12 @@ const boundary=js.indexOf('  // One timer per page.');
 if(boundary<0)throw Error('Missing shared runtime boundary');
 const showcase=js.slice(0,boundary)+read('templates/motion.js')+'\n})();\n';
 write(out+'showcase.js',showcase);
+// District shares navigation, contact and the photo viewer, with its own finite entrances.
+const motionStart=js.indexOf('  // Content is visible without JS.');
+const dialogStart=js.indexOf("  const dialog=$('dialog');");
+if(motionStart<0 || dialogStart<=motionStart || dialogStart>=boundary)throw Error('Missing District runtime boundary');
+const districtScript=js.slice(0,motionStart)+read('templates/district-motion.js')+js.slice(dialogStart,boundary)+'})();\n';
+write(out+'district.js',districtScript);
 const logos={
   panels:[['jinko','JinkoSolar'],['prime','Prime']],
   inverters:[['growatt','Growatt'],['deye','Deye'],['must','MUST'],['huawei','Huawei'],['auxsol','AUXSOL'],['roman','Roman']],
@@ -107,6 +113,7 @@ for(const [index,[theme,color,sequence]] of variants.entries()){
   const footerBrand=theme==='district'?'':'  <a class="brand" href="#home"><img src="assets/power-bolt.png" alt="Power Bolt Engineering home" width="740" height="120" loading="lazy"></a>\n';
   let html=replace(replace(tpl('shell'),{theme,color,hero,sections,nav,footerBrand}),{...data,history,profileImage,awards:renderAwards(theme)});
   if(theme==='district'){
+    html=html.replace('<meta name="theme-color"', '<meta name="color-scheme" content="only light">\n  <meta name="theme-color"');
     html=html.replace('</defs>',()=>read('templates/award-detail.svg')+'  </defs>');
     html=html.replace(/<img src="assets\/support\.webp"[^>]*>/,'<div class="support-frame">$&</div>');
   }
@@ -117,12 +124,13 @@ for(const [index,[theme,color,sequence]] of variants.entries()){
   html=html.replace(/@(sun|pause|play|pin|expand|close|layers|phone|house|plant|shop|medal|envelope|duplicate|facebook)\b/g,
     (_,id)=>'<svg class="ico" aria-hidden="true"><use href="#'+id+'"/></svg>');
   let site=html.replace('<img src="assets/solar-1920.webp"','<img srcset="assets/solar-1200.webp 1200w, assets/solar-1920.webp 1920w" sizes="100vw" src="assets/solar-1920.webp"');
-  if(extended)site=site.replace('src="site.js"','src="showcase.js"');
+  const runtime=theme==='district'?'district':extended?'showcase':'site';
+  site=site.replace('src="site.js"',`src="${runtime}.js"`);
   const name=String.fromCharCode(65+index)+'-'+theme[0].toUpperCase()+theme.slice(1);
   write(out+theme+'.html',site);
   let embedded=html.replace('<link rel="stylesheet" href="site.css">',()=>'<style>\n'+css+'\n</style>')
     .replace('<script src="site.js" defer></script>','')
-    .replace('</body>',()=>'<script>\n'+(extended?showcase:js)+'\n</script>\n<!-- DM Sans license\n'+license+'\n--></body>');
+    .replace('</body>',()=>'<script>\n'+({district:districtScript,showcase,site:js})[runtime]+'\n</script>\n<!-- DM Sans license\n'+license+'\n--></body>');
   const list=[...new Set((site+css).match(files))];
   for(const f of list) {
     const mime={woff:'font/woff',jpg:'image/jpeg',png:'image/png',webp:'image/webp'}[f.split('.').pop()];
