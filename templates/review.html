@@ -166,5 +166,5 @@ hide.onclick=()=>{bar.hidden=true;show.hidden=false;layout();show.focus()};
 show.onclick=()=>{bar.hidden=false;show.hidden=true;layout();buttons[selected].focus()};
 wide.addEventListener('change',()=>{if(!wide.matches&&side)compare(false)});
 window.addEventListener('resize',layout);
-display(12);
+display(buttons.findIndex(button=>button.title==='District'));
 </script></body></html>

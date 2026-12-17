@@ -64,16 +64,32 @@ const office=(x,h,cols)=>'<g transform="translate('+x+' '+(310-h)+')">'+
 const factory='<g transform="translate(913 222)">'+box(0,0,405,88,'#e7e7e7')+
   repeat(3,i=>'<g transform="translate('+135*i+' 0)"><path d="M0 0l135-52V0Z" fill="#777777"/><path d="M28-5l100-37v37Z" fill="#f4f4f4"/>'+
       solarRack(25,-37,3)+box(0,0,135,7,'#ff7624')+shutters(18,17,3,34)+box(22,46,82,42,'#595959')+'<path d="M25 52h76m-76 7h76m-76 7h76m-76 7h76m-76 7h76" stroke="#ababab"/></g>')+'</g>';
-const truck='<g transform="translate(780,290)"><g class="service-van">'+
-  '<ellipse cx="62" cy="53" rx="73" ry="5" fill="#131313" opacity=".4"/>'+
-  '<path d="M0 40V5Q0 0 5 0H86Q94 0 99 7L114 25L126 31V46H0Z" fill="#fff" stroke="#343434" stroke-width="2"/>'+
-  '<path d="M0 2h38L20 44H0Z" fill="#ff7624"/><path d="M87 5h7l16 20H87Z" fill="#333"/><path d="M0 42h127" stroke="#222" stroke-width="5"/>'+
-  '<path fill="#fff" d="M18 6h10l-9 12h8L8 37l7-14H8Z"/><text x="37" y="24" fill="#222" style="font:900 8px Arial;letter-spacing:0">POWER BOLT</text>'+
-  box(89,29,6,2,'#242424')+box(119,32,6,5,'#ff7624')+use('van-wheel',23,44)+use('van-wheel',103,44)+'</g></g>';
+// Dimensions below are local to the van. The cab starts at x=84.
+// Fixed lengths keep the lettering on the cargo panel even during a font swap.
+const wheel=x=>'<g transform="translate('+x+' 44)">'+
+  '<circle r="11" fill="#202020"/><circle r="6.5" fill="#e6e6e6"/>'+
+  '<g class="van-rim"><circle r="4.5" fill="none" stroke="#555" stroke-width="1.8" stroke-dasharray="2.35 2.36"/></g>'+
+  '<circle r="2.25" fill="#3a3a3a"/></g>';
+const truck=`<g transform="translate(742.6 280.1)"><g class="service-van"><g transform="scale(1.18)">
+  <ellipse cx="63" cy="54" rx="72" ry="4.5" fill="#141414" opacity=".44"/>
+  <path d="M0 40V5Q0 0 5 0H86Q94 0 99 7L114 25L124 29Q127 30 127 34V45H0Z" fill="#fff" stroke="#303030" stroke-width="2"/>
+  <path d="M1 40V5Q1 1 5 1H37L21 40Z" fill="#ff7624"/>
+  <path d="M18 6H28L19 18H27L8 36L15 23H8Z" fill="#fff"/>
+  <g class="van-name" fill="#212121" text-anchor="middle" style="font:900 12px DM,Arial,sans-serif;letter-spacing:0">
+    <text x="58" y="19" textLength="42" lengthAdjust="spacingAndGlyphs">POWER</text>
+    <text x="58" y="30" textLength="32" lengthAdjust="spacingAndGlyphs">BOLT</text>
+  </g>
+  <path d="M84 3V39H89M112 26V33" fill="none" stroke="#bcbcbc" stroke-width="1"/>
+  <path d="M87 5H94L110 25H87Z" fill="#343434"/>
+  <path d="M93 5H94L110 25H100L87 9V5Z" fill="#515151"/>
+  <path d="M0 42H128" stroke="#292929" stroke-width="5"/>
+  <path d="M3 26V34" stroke="#b74400" stroke-width="3"/>
+  ${box(88,28,7,2,'#353535',1)}${box(118,32,8,4,'#ff7624',1)}
+  ${wheel(23)}${wheel(103)}
+</g></g></g>`;
 export const district='<svg class="city" viewBox="0 0 1600 382" aria-hidden="true"><defs><clipPath id="street-block"><rect width="1600" height="382"/></clipPath>'+
   '<g id="pv-grid">'+box(0,0,35,36,'#353535')+'<path d="M0 12h35M0 24h35M12 0v36M23 0v36" stroke="#cfcfcf" stroke-width=".75"/><path d="M0 0h35L0 30Z" fill="#fff" opacity=".12"/></g>'+
   '<g id="shop-window">'+box(0,0,28,22,'#474747')+'<path class="window-glow" d="M2 2h24v18H2Z" fill="#ff9855"/><path d="M14 0v22M0 7h28" stroke="#474747"/></g>'+
-  '<g id="van-wheel"><circle r="11" fill="#202020"/><circle r="6" fill="#d3d3d3"/><circle r="3" fill="#535353"/></g>'+
   '<g id="district-tree"><ellipse cy="-46" rx="17" ry="31" fill="#777"/><ellipse cy="-59" cx="-3" rx="14" ry="22" fill="#949494"/><path d="M0 0v-65m0 29l-9-12m9 2l9-9" stroke="#353535" stroke-width="2.5" fill="none"/></g>'+
   '<g id="streetlight"><path d="M0 0v-87q0-12 13-12h15" stroke="#414141" stroke-width="3" fill="none"/>'+box(18,-102,18,5,'#272727',2)+'</g></defs>'+
   '<g class="morning"><circle cx="817" cy="178" r="132" fill="#ff7624"/><circle cx="817" cy="178" r="151" stroke="#ff7624" opacity=".33" fill="none"/></g>'+
