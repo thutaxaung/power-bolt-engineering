@@ -79,6 +79,9 @@ for(const [index,[theme,color,sequence]] of variants.entries()){
     : '<img src="assets/products.webp" alt="SOLEVO lithium battery, solar panel and Growatt inverter" width="1005" height="670" loading="lazy">';
   const footerBrand=theme==='district'?'':'  <a class="brand" href="#home"><img src="assets/power-bolt.png" alt="Power Bolt Engineering home" width="740" height="120" loading="lazy"></a>\n';
   let html=replace(replace(tpl('shell'),{theme,color,hero,sections,nav,footerBrand}),{...data,history,profileImage});
+  if(theme==='district'){
+    html=html.replace(/<img src="assets\/support\.webp"[^>]*>/,'<div class="support-frame">$&</div>');
+  }
   html=artwork(html);
   const extended=index>=3;
   const artDirection=(extended?read('templates/'+theme+'.css')+'\n':'')+read('templates/projects/'+theme+'.css')+'\n'+read('templates/profile.css')+'\n'+read('templates/details/'+theme+'.css');
