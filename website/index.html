@@ -51,13 +51,11 @@ header .contact-us{color:white;background:#282828}
  .service-van{--travel:1700}
 }
 
-/* Anchor the bottom of the frame at 71% of the inspection photo on every screen. */
-.sequence .support-frame{position:relative;grid-column:1/-1;width:100%;aspect-ratio:1.66;margin-top:auto;overflow:hidden;border-radius:calc(var(--radius)*.7)}
-.sequence .support-frame img{position:absolute;left:53.5%;top:100%;transform:translate(-50%,-71%);width:138%;max-width:none;aspect-ratio:auto;border-radius:0}
-@media(max-width:740px){
- .sequence .support-frame{aspect-ratio:2.32}
- .sequence .support-frame img{left:50%;width:116%}
-}
+/* Keep the full width of the 476 × 317 inspection photo. Show rows 15–241 in each layout. */
+.sequence .support-frame{grid-column:1/-1;margin-top:auto}
+.sequence img{aspect-ratio:476/226}
+.sequence .support-frame img{object-position:50% 17%}
+.sequence li:nth-child(3) img{object-position:50% 40%}
 
 footer .wrap{padding-block:16px;gap:18px;flex-wrap:nowrap}
 footer small{order:0;width:auto;text-wrap:balance;line-height:1.5}
