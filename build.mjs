@@ -77,7 +77,8 @@ for(const [index,[theme,color,sequence]] of variants.entries()){
   const profileImage=theme==='orbit'||theme==='mosaic'
     ? '<img src="assets/crew.webp" alt="Power Bolt engineers outside the office" width="839" height="630" loading="lazy">'
     : '<img src="assets/products.webp" alt="SOLEVO lithium battery, solar panel and Growatt inverter" width="1005" height="670" loading="lazy">';
-  let html=replace(replace(tpl('shell'),{theme,color,hero,sections,nav}),{...data,history,profileImage});
+  const footerBrand=theme==='district'?'':'  <a class="brand" href="#home"><img src="assets/power-bolt.png" alt="Power Bolt Engineering home" width="740" height="120" loading="lazy"></a>\n';
+  let html=replace(replace(tpl('shell'),{theme,color,hero,sections,nav,footerBrand}),{...data,history,profileImage});
   html=artwork(html);
   const extended=index>=3;
   const artDirection=(extended?read('templates/'+theme+'.css')+'\n':'')+read('templates/projects/'+theme+'.css')+'\n'+read('templates/profile.css')+'\n'+read('templates/details/'+theme+'.css');
@@ -103,7 +104,7 @@ for(const [index,[theme,color,sequence]] of variants.entries()){
   console.log(name, list.length,'assets',Buffer.byteLength(site),'HTML bytes');
 }
 for(const file of ['assets/OFL.txt','site.js','site.css'])fs.copyFileSync(file,out+file);
-write(out+'index.html',read(out+'horizon.html'));
+write(out+'index.html',read(out+'district.html'));
 write(out+'.nojekyll','\n');
 const encode=x=>JSON.stringify(x).replaceAll('<','\\u003c');
 const choices=variants.map(([key],i)=>({letter:String.fromCharCode(65+i),name:key[0].toUpperCase()+key.slice(1)}));

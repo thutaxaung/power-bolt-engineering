@@ -1,4 +1,8 @@
-# Power Bolt Engineering | Design review 17
+# Power Bolt Engineering | District
+
+## Design P selected · 17 December 2026
+
+The MD selected District. It now opens by default in the website and local comparison. The service van carries a two-line wordmark clear of the cab. The fixed header retains the logo, and the footer pairs the company copyright with a return link. The other fifteen designs remain available for reference.
 
 ## Company profile · 13 December 2026
 

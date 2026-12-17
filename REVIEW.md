@@ -1,6 +1,6 @@
 # Power Bolt Engineering | Team design review
 
-Open **PowerBolt-Compare.html** in Chrome. The file works offline. Start with M · Surge beside N · Reserve using **Side by side** on a wide display. Switch A–P to compare the same section in any two designs. **Jump to** includes Vision & mission, Core values, Team structure, Industry & services, Featured projects and Programmes. **Replay projects** restarts the project scenes. **Hide bar** leaves the site unobstructed.
+Open **PowerBolt-Compare.html** in Chrome. The file works offline. The comparison opens on P · District. View it beside N · Reserve using **Side by side** on a wide display. Switch A–P to compare the same section in any two designs. **Jump to** includes Vision & mission, Core values, Team structure, Industry & services, Featured projects and Programmes. **Replay projects** restarts the project scenes. **Hide bar** leaves the site unobstructed.
 
 ## Company profile
 
@@ -132,7 +132,7 @@ Chrome checks covered M–P at 320, 375, 820, 1340 and 1536 pixels, plus 1280 pi
 
 ## Source and handoff
 
-- **website** contains all sixteen static versions named after their respective designs. The index remains an alias for A during review.
+- **website** contains all sixteen static versions named after their respective designs. The index is a copy of the selected P · District page.
 - **The repository root** contains the templates, artwork, shared site.css and site.js, and build.mjs. Use Node 18 or newer to run `node build.mjs` from that directory. Run `node templates/check-palette.mjs` after building to check the palette, text contrast samples and team charts. No packages are required. The build refreshes website and previews in place.
-- **assets-by-page.json** lists the media and font used by each variant. When the team chooses, copy that page as index.html, plus site.css, the relevant script (site.js for A–C or showcase.js for D–P), .nojekyll, its assets and assets/OFL.txt. Preserve relative paths.
+- **assets-by-page.json** lists the media and font used by each variant. For the selected design, copy website/index.html, site.css, showcase.js, .nojekyll, the district assets and assets/OFL.txt from website/. Preserve relative paths.
 - Keep the review file, planning documents, alternative pages and editable templates outside the public directory. The comparison is hosted separately for public review.
