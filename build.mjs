@@ -31,6 +31,14 @@ const districtAwards={
     file:'asia-sme-plaque-2026.jpg',width:960,height:1280,
     alt:'Asia Best Choice SME of the Year 2026 plaque presented to Ye Htet Zaw'
   },
+  enterprise:{
+    file:'asia-enterprise-brand-2026.jpg',width:1280,height:720,poster:true,
+    alt:'Asia SME 100 poster for Ye Htet Zaw, Asia Enterprise Excellence Brand of the Year 2026'
+  },
+  visionary:{
+    file:'asean-visionary-leader-2026.jpg',width:1280,height:720,poster:true,
+    alt:'ASEAN Outstanding Visionary Leader of the Year 2026 poster featuring Ye Htet Zaw'
+  },
   rising:{
     file:'asean-leader-trophy-2026.jpg',width:1280,height:1280,
     alt:'ASEAN Outstanding Visionary Leader of the Year 2026 certificate and Power Bolt trophy'
@@ -40,7 +48,8 @@ function renderAwards(theme){
   return awards.map(([id,title,series,description])=>{
     const detail=theme==='district'?districtAwards[id]??{}:{};
     const {file=id+'.webp',width=280,height=180,name=title,event=series,copy=description,alt=name+' 2026'}=detail;
-    const src='assets/'+file;
+    // The lightbox copies src. A local fragment identifies posters in both file and data URLs.
+    const src='assets/'+file+(detail.poster?'#award-poster':'');
     return '<article><a class="award-photo" href="'+src+'" aria-label="View '+name+'"><img loading="lazy" width="'+width+'" height="'+height+'" alt="'+alt+'" src="'+src+'">@expand</a><small>'+event+' · 2026</small><h3>'+name+'</h3><p>'+copy+'</p></article>';
   }).join('\n');
 }
@@ -98,6 +107,7 @@ for(const [index,[theme,color,sequence]] of variants.entries()){
   const footerBrand=theme==='district'?'':'  <a class="brand" href="#home"><img src="assets/power-bolt.png" alt="Power Bolt Engineering home" width="740" height="120" loading="lazy"></a>\n';
   let html=replace(replace(tpl('shell'),{theme,color,hero,sections,nav,footerBrand}),{...data,history,profileImage,awards:renderAwards(theme)});
   if(theme==='district'){
+    html=html.replace('</defs>',()=>read('templates/award-detail.svg')+'  </defs>');
     html=html.replace(/<img src="assets\/support\.webp"[^>]*>/,'<div class="support-frame">$&</div>');
   }
   html=artwork(html);
