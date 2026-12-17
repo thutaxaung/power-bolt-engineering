@@ -25,6 +25,25 @@ const awards=[
   ['rising','Asia Rising Star Business of the Year','Regional recognition','A trophy recognising the growth of Power Bolt and the work of its team.'],
   ['visionary','ASEAN Outstanding Visionary Leader of the Year','Phnom Penh','Recognition for director Ye Htet Zaw’s leadership and innovation in engineering.']
 ];
+// The selected homepage uses the original photographs for both the card and the full view.
+const districtAwards={
+  sme:{
+    file:'asia-sme-plaque-2026.jpg',width:960,height:1280,
+    alt:'Asia Best Choice SME of the Year 2026 plaque presented to Ye Htet Zaw'
+  },
+  rising:{
+    file:'asean-leader-trophy-2026.jpg',width:1280,height:1280,
+    alt:'ASEAN Outstanding Visionary Leader of the Year 2026 certificate and Power Bolt trophy'
+  }
+};
+function renderAwards(theme){
+  return awards.map(([id,title,series,description])=>{
+    const detail=theme==='district'?districtAwards[id]??{}:{};
+    const {file=id+'.webp',width=280,height=180,name=title,event=series,copy=description,alt=name+' 2026'}=detail;
+    const src='assets/'+file;
+    return '<article><a class="award-photo" href="'+src+'" aria-label="View '+name+'"><img loading="lazy" width="'+width+'" height="'+height+'" alt="'+alt+'" src="'+src+'">@expand</a><small>'+event+' · 2026</small><h3>'+name+'</h3><p>'+copy+'</p></article>';
+  }).join('\n');
+}
 const data={wave,district,trace,
   services:tpl('services'),company:tpl('company'),organization:tpl('organization'),
   projectIntro:'Our teams work across Myanmar on residential, commercial, industrial, NGO and institutional projects.',
@@ -36,8 +55,7 @@ const data={wave,district,trace,
   greenRoof:'<img src="assets/greenroof.webp" alt="Panels on both sides of a pitched green roof" loading="lazy" width="492" height="492">',
   module:read('templates/module.svg'),
   landscape:read('templates/landscape.svg'),valley:read('templates/valley.svg'),
-  rays:Array.from({length:24},(_,i)=>'<path d="M-4 -79H4L2 -24H-2Z" transform="rotate('+i*15+')"/>').join('')+'<circle r="26"/>',
-  awards:awards.map(([id,name,event,copy])=>'<article><a class="award-photo" href="assets/'+id+'.webp" aria-label="View '+name+'"><img loading="lazy" width="280" height="180" alt="'+name+' 2026" src="assets/'+id+'.webp">@expand</a><small>'+event+' · 2026</small><h3>'+name+'</h3><p>'+copy+'</p></article>').join('\n')
+  rays:Array.from({length:24},(_,i)=>'<path d="M-4 -79H4L2 -24H-2Z" transform="rotate('+i*15+')"/>').join('')+'<circle r="26"/>'
 };
 for(const [key,values] of Object.entries(logos))
   data[key]=values.map(([id,title])=>'<div><img class="'+id+'" alt="" src="assets/'+id+'.png" loading="lazy" width="114" height="58"><span>'+title+'</span></div>').join('\n');
@@ -64,7 +82,7 @@ const variants=[
 ];
 const navNames={profile:'Overview',solutions:'Solutions',projects:'Projects',technology:'Brands',about:'Company',awards:'Awards'};
 const replace=(src,fields)=>src.replace(/\{\{(\w+)\}\}/g,(_,key)=>{if(!(key in fields))throw Error(key);return fields[key]});
-const inlineMap={},pages=[],files=/assets\/[\w.-]+\.(?:png|webp|woff)/g;
+const inlineMap={},pages=[],files=/assets\/[\w.-]+\.(?:jpg|png|webp|woff)/g;
 const manifest={};
 for(const [index,[theme,color,sequence]] of variants.entries()){
   const order=sequence.split(' ');
@@ -78,7 +96,7 @@ for(const [index,[theme,color,sequence]] of variants.entries()){
     ? '<img src="assets/crew.webp" alt="Power Bolt engineers outside the office" width="839" height="630" loading="lazy">'
     : '<img src="assets/products.webp" alt="SOLEVO lithium battery, solar panel and Growatt inverter" width="1005" height="670" loading="lazy">';
   const footerBrand=theme==='district'?'':'  <a class="brand" href="#home"><img src="assets/power-bolt.png" alt="Power Bolt Engineering home" width="740" height="120" loading="lazy"></a>\n';
-  let html=replace(replace(tpl('shell'),{theme,color,hero,sections,nav,footerBrand}),{...data,history,profileImage});
+  let html=replace(replace(tpl('shell'),{theme,color,hero,sections,nav,footerBrand}),{...data,history,profileImage,awards:renderAwards(theme)});
   if(theme==='district'){
     html=html.replace(/<img src="assets\/support\.webp"[^>]*>/,'<div class="support-frame">$&</div>');
   }
@@ -97,7 +115,7 @@ for(const [index,[theme,color,sequence]] of variants.entries()){
     .replace('</body>',()=>'<script>\n'+(extended?showcase:js)+'\n</script>\n<!-- DM Sans license\n'+license+'\n--></body>');
   const list=[...new Set((site+css).match(files))];
   for(const f of list) {
-    const mime={woff:'font/woff',png:'image/png',webp:'image/webp'}[f.split('.').pop()];
+    const mime={woff:'font/woff',jpg:'image/jpeg',png:'image/png',webp:'image/webp'}[f.split('.').pop()];
     inlineMap[f]='data:'+mime+';base64,'+fs.readFileSync(f).toString('base64');
     fs.copyFileSync(f,out+f);
   }
