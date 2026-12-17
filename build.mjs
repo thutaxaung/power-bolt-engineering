@@ -1,5 +1,6 @@
 // Run with Node 18 or newer. All inputs are local. No install step.
 import fs from 'node:fs';
+import {createHash} from 'node:crypto';
 import {wave,district,trace} from './templates/objects.mjs';
 import {artwork} from './templates/marks.mjs';
 import {fileURLToPath} from 'node:url';
@@ -17,8 +18,11 @@ write(out+'showcase.js',showcase);
 const motionStart=js.indexOf('  // Content is visible without JS.');
 const dialogStart=js.indexOf("  const dialog=$('dialog');");
 if(motionStart<0 || dialogStart<=motionStart || dialogStart>=boundary)throw Error('Missing District runtime boundary');
-const districtScript=js.slice(0,motionStart)+read('templates/district-motion.js')+js.slice(dialogStart,boundary)+'})();\n';
+const districtBase=js.slice(0,motionStart).replace("  small.addEventListener('change',()=>toggle(false));",
+  "  if (small.addEventListener) small.addEventListener('change',()=>toggle(false));\n  else small.addListener(()=>toggle(false));");
+const districtScript=districtBase+read('templates/district-motion.js')+js.slice(dialogStart,boundary)+'})();\n';
 write(out+'district.js',districtScript);
+const version = text => createHash('sha256').update(text).digest('hex').slice(0,12);
 const logos={
   panels:[['jinko','JinkoSolar'],['prime','Prime']],
   inverters:[['growatt','Growatt'],['deye','Deye'],['must','MUST'],['huawei','Huawei'],['auxsol','AUXSOL'],['roman','Roman']],
@@ -126,6 +130,10 @@ for(const [index,[theme,color,sequence]] of variants.entries()){
   let site=html.replace('<img src="assets/solar-1920.webp"','<img srcset="assets/solar-1200.webp 1200w, assets/solar-1920.webp 1920w" sizes="100vw" src="assets/solar-1920.webp"');
   const runtime=theme==='district'?'district':extended?'showcase':'site';
   site=site.replace('src="site.js"',`src="${runtime}.js"`);
+  if(theme==='district'){
+    site=site.replace('src="district.js"', 'src="district.js?v='+version(districtScript)+'"')
+             .replace('href="site.css"', 'href="site.css?v='+version(css)+'"');
+  }
   const name=String.fromCharCode(65+index)+'-'+theme[0].toUpperCase()+theme.slice(1);
   write(out+theme+'.html',site);
   let embedded=html.replace('<link rel="stylesheet" href="site.css">',()=>'<style>\n'+css+'\n</style>')

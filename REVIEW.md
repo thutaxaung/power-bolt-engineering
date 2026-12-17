@@ -50,7 +50,7 @@ The values use six original symbols. The profile does not specify department-by-
 
 ## Original directions
 
-Each standalone site starts at its normal introduction. Projects play automatically on entering the screen. Design P plays each entrance once per page load. Other designs can replay when you scroll fully past a scene and back. System reduced motion displays the finished layouts. The review tools appear only in the comparison file.
+Each standalone site starts at its normal introduction. Projects play automatically on entering the screen. Design P waits for the illustration to enter the visible area. The street, project route, process lines and other illustrated scenes replay after scrolling fully away and back. Text entrances play once. System reduced motion displays the finished layouts. The review tools appear only in the comparison file.
 
 | Direction | What to watch | Question for the team |
 | --- | --- | --- |
@@ -136,3 +136,11 @@ Chrome checks covered M–P at 320, 375, 820, 1340 and 1536 pixels, plus 1280 pi
 - **The repository root** contains the templates, artwork, shared site.css and site.js, and build.mjs. Use Node 18 or newer to run `node build.mjs` from that directory. Run `node templates/check-palette.mjs` after building to check the palette, text contrast samples and team charts. No packages are required. The build refreshes website and previews in place.
 - **assets-by-page.json** lists the media and font used by each variant. For the selected design, copy website/index.html, site.css, district.js, .nojekyll, the district assets and assets/OFL.txt from website/. Preserve relative paths.
 - Keep the review file, planning documents, alternative pages and editable templates outside the public directory. The comparison is hosted separately for public review.
+
+### Automatic production updates
+
+The VPS publisher checks the public `main` branch every three minutes. Run the build and palette checks above, then commit the generated files with your edits. Only the selected District files under `website/` go live. Editing a template alone leaves the published page unchanged.
+
+The server runs a separately installed copy of `publish.py`. It checks the manifest, local assets and versioned CSS and JS references before switching releases. A failed origin check switches back to the previous release. The publisher never runs downloaded project code. Changes to the publisher itself need a separate server installation.
+
+Use `systemctl status pbe-publish.timer` and `journalctl -u pbe-publish.service` on the VPS to inspect deployment. To restore an earlier version, revert the site change on GitHub and commit the rebuilt files to main.
