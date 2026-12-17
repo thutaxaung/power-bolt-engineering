@@ -57,6 +57,16 @@ header .contact-us{color:white;background:#282828}
 .sequence .support-frame img{object-position:50% 17%}
 .sequence li:nth-child(3) img{object-position:50% 40%}
 
+/* Preserve the poster edges on hover and sharpen the lettering after scaling. */
+.award-photo img[src$="#award-poster"],dialog img[src$="#award-poster"]{filter:url(#award-detail);transform:none}
+dialog[open]:has(img[src$="#award-poster"]){
+ display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
+ width:min(95vw,1280px,calc((100svh - 96px)*16/9));max-width:95vw;max-height:96svh
+}
+dialog img[src$="#award-poster"]{grid-area:1/1/2/-1;width:100%;height:auto;aspect-ratio:16/9}
+dialog:has(img[src$="#award-poster"]) .round{grid-area:2/2;position:static;margin:8px 9px 8px 0}
+dialog:has(img[src$="#award-poster"]) p{grid-area:2/1;padding:12px 16px;line-height:1.35;text-align:left;font-size:1rem}
+
 footer .wrap{padding-block:16px;gap:18px;flex-wrap:nowrap}
 footer small{order:0;width:auto;text-wrap:balance;line-height:1.5}
 footer .plain{flex:none;color:var(--bolt-light);font-size:.94rem}
@@ -272,6 +282,10 @@ footer .plain{flex:none;color:var(--bolt-light);font-size:.94rem}
     <!-- Only the mark contributes opacity. The white matte and empty filter margin stay clear. -->
     <filter id="white-mark" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
       <feColorMatrix type="matrix" values="0 0 0 0 1  -1.32 1.32 0 0 1  -1.45 0 1.45 0 1  .34 0 -1.54 1.08 0"/>
+    </filter>
+    <filter id="award-detail" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="0.65" edgeMode="duplicate" result="soft"/>
+      <feComposite in="SourceGraphic" in2="soft" operator="arithmetic" k2="1.3" k3="-0.3"/>
     </filter>
   </defs>
   <symbol id="envelope" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
@@ -566,9 +580,9 @@ footer .plain{flex:none;color:var(--bolt-light);font-size:.94rem}
       <p>Power Bolt Engineering and director Ye Htet Zaw were recognised at the Asia SME 100 Awards 2026 with the Business Excellence Award and Asia Rising Star Business of the Year.</p>
     </div>
     <div class="accolades" data-stagger><article><a class="award-photo" href="assets/asia-sme-plaque-2026.jpg" aria-label="View Asia Best Choice SME of the Year"><img loading="lazy" width="960" height="1280" alt="Asia Best Choice SME of the Year 2026 plaque presented to Ye Htet Zaw" src="assets/asia-sme-plaque-2026.jpg"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Asia SME 100 · 2026</small><h3>Asia Best Choice SME of the Year</h3><p>The plaque recognises business excellence and growth in the region.</p></article>
-<article><a class="award-photo" href="assets/enterprise.webp" aria-label="View Asia Enterprise Excellence Brand of the Year"><img loading="lazy" width="280" height="180" alt="Asia Enterprise Excellence Brand of the Year 2026" src="assets/enterprise.webp"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Asia SME 100 · 2026</small><h3>Asia Enterprise Excellence Brand of the Year</h3><p>Brand recognition at the Business Excellence Summit.</p></article>
+<article><a class="award-photo" href="assets/asia-enterprise-brand-2026.jpg#award-poster" aria-label="View Asia Enterprise Excellence Brand of the Year"><img loading="lazy" width="1280" height="720" alt="Asia SME 100 poster for Ye Htet Zaw, Asia Enterprise Excellence Brand of the Year 2026" src="assets/asia-enterprise-brand-2026.jpg#award-poster"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Asia SME 100 · 2026</small><h3>Asia Enterprise Excellence Brand of the Year</h3><p>Brand recognition at the Business Excellence Summit.</p></article>
 <article><a class="award-photo" href="assets/asean-leader-trophy-2026.jpg" aria-label="View Asia Rising Star Business of the Year"><img loading="lazy" width="1280" height="1280" alt="ASEAN Outstanding Visionary Leader of the Year 2026 certificate and Power Bolt trophy" src="assets/asean-leader-trophy-2026.jpg"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Regional recognition · 2026</small><h3>Asia Rising Star Business of the Year</h3><p>A trophy recognising the growth of Power Bolt and the work of its team.</p></article>
-<article><a class="award-photo" href="assets/visionary.webp" aria-label="View ASEAN Outstanding Visionary Leader of the Year"><img loading="lazy" width="280" height="180" alt="ASEAN Outstanding Visionary Leader of the Year 2026" src="assets/visionary.webp"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Phnom Penh · 2026</small><h3>ASEAN Outstanding Visionary Leader of the Year</h3><p>Recognition for director Ye Htet Zaw’s leadership and innovation in engineering.</p></article></div>
+<article><a class="award-photo" href="assets/asean-visionary-leader-2026.jpg#award-poster" aria-label="View ASEAN Outstanding Visionary Leader of the Year"><img loading="lazy" width="1280" height="720" alt="ASEAN Outstanding Visionary Leader of the Year 2026 poster featuring Ye Htet Zaw" src="assets/asean-visionary-leader-2026.jpg#award-poster"><svg class="ico" aria-hidden="true"><use href="#expand"/></svg></a><small>Phnom Penh · 2026</small><h3>ASEAN Outstanding Visionary Leader of the Year</h3><p>Recognition for director Ye Htet Zaw’s leadership and innovation in engineering.</p></article></div>
   </div>
 </section>
 <section id="strengths" class="strengths">
