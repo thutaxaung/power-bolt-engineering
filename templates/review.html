@@ -113,7 +113,7 @@ function load(frame,i,id){
     });
     if(frame.destination!=='home')seek(frame,frame.destination);
   };
-  frame.srcdoc=pages[i].replace(/assets\/[\w.-]+\.(?:png|webp|woff)/g,path=>files[path]);
+  frame.srcdoc=pages[i].replace(/assets\/[\w.-]+\.(?:jpg|png|webp|woff)/g,path=>files[path]);
 }
 function display(i){
   if(selected===i)return;
