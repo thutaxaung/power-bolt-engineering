@@ -44,6 +44,16 @@ header .contact-us{color:white;background:#282828}
 .sequence .support-frame img{object-position:50% 17%}
 .sequence li:nth-child(3) img{object-position:50% 40%}
 
+/* Preserve the poster edges on hover and sharpen the lettering after scaling. */
+.award-photo img[src$="#award-poster"],dialog img[src$="#award-poster"]{filter:url(#award-detail);transform:none}
+dialog[open]:has(img[src$="#award-poster"]){
+ display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
+ width:min(95vw,1280px,calc((100svh - 96px)*16/9));max-width:95vw;max-height:96svh
+}
+dialog img[src$="#award-poster"]{grid-area:1/1/2/-1;width:100%;height:auto;aspect-ratio:16/9}
+dialog:has(img[src$="#award-poster"]) .round{grid-area:2/2;position:static;margin:8px 9px 8px 0}
+dialog:has(img[src$="#award-poster"]) p{grid-area:2/1;padding:12px 16px;line-height:1.35;text-align:left;font-size:1rem}
+
 footer .wrap{padding-block:16px;gap:18px;flex-wrap:nowrap}
 footer small{order:0;width:auto;text-wrap:balance;line-height:1.5}
 footer .plain{flex:none;color:var(--bolt-light);font-size:.94rem}
