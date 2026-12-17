@@ -38,6 +38,14 @@ header .contact-us{color:white;background:#282828}
  .service-van{--travel:1700}
 }
 
+/* Anchor the bottom of the frame at 71% of the inspection photo on every screen. */
+.sequence .support-frame{position:relative;grid-column:1/-1;width:100%;aspect-ratio:1.66;margin-top:auto;overflow:hidden;border-radius:calc(var(--radius)*.7)}
+.sequence .support-frame img{position:absolute;left:53.5%;top:100%;transform:translate(-50%,-71%);width:138%;max-width:none;aspect-ratio:auto;border-radius:0}
+@media(max-width:740px){
+ .sequence .support-frame{aspect-ratio:2.32}
+ .sequence .support-frame img{left:50%;width:116%}
+}
+
 footer .wrap{padding-block:16px;gap:18px;flex-wrap:nowrap}
 footer small{order:0;width:auto;text-wrap:balance;line-height:1.5}
 footer .plain{flex:none;color:var(--bolt-light);font-size:.94rem}
