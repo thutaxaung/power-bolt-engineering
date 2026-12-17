@@ -51,6 +51,14 @@ header .contact-us{color:white;background:#282828}
  .service-van{--travel:1700}
 }
 
+/* Anchor the bottom of the frame at 71% of the inspection photo on every screen. */
+.sequence .support-frame{position:relative;grid-column:1/-1;width:100%;aspect-ratio:1.66;margin-top:auto;overflow:hidden;border-radius:calc(var(--radius)*.7)}
+.sequence .support-frame img{position:absolute;left:53.5%;top:100%;transform:translate(-50%,-71%);width:138%;max-width:none;aspect-ratio:auto;border-radius:0}
+@media(max-width:740px){
+ .sequence .support-frame{aspect-ratio:2.32}
+ .sequence .support-frame img{left:50%;width:116%}
+}
+
 footer .wrap{padding-block:16px;gap:18px;flex-wrap:nowrap}
 footer small{order:0;width:auto;text-wrap:balance;line-height:1.5}
 footer .plain{flex:none;color:var(--bolt-light);font-size:.94rem}
@@ -433,7 +441,7 @@ footer .plain{flex:none;color:var(--bolt-light);font-size:.94rem}
       <li><span>01</span><h3>Site survey</h3><p>We assess energy use on site and calculate the electrical load of your equipment.</p><img src="assets/survey.webp" alt="Engineers looking at site drawings" loading="lazy" width="620" height="465"></li>
       <li><span>02</span><h3>System design</h3><p>We size the solar array, batteries and inverter, then plan the electrical layout for efficiency and long-term performance.</p><img src="assets/planning.webp" alt="Planning a system layout" loading="lazy" width="649" height="433"></li>
       <li><span>03</span><h3>Installation</h3><p>We fit panels, integrate battery storage and set up grid connections following international safety and engineering standards.</p><img src="assets/lift.webp" alt="Installation team lifting a panel" loading="lazy" width="468" height="702"></li>
-      <li><span>04</span><h3>After-sales care</h3><p>We monitor performance, manage battery health, troubleshoot faults and upgrade your system as demand grows.</p><img src="assets/support.webp" alt="Team inspecting inverter connections" loading="lazy" width="476" height="317"></li>
+      <li><span>04</span><h3>After-sales care</h3><p>We monitor performance, manage battery health, troubleshoot faults and upgrade your system as demand grows.</p><div class="support-frame"><img src="assets/support.webp" alt="Team inspecting inverter connections" loading="lazy" width="476" height="317"></div></li>
     </ol>
   </div>
 </section>
