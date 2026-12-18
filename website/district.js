@@ -73,6 +73,33 @@
     });
   }
 
+  // Keep real links for sharing, opening in a new tab and browsing without JS.
+  // Normal clicks use the same scroll padding and motion settings as native links.
+  document.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey ||
+        event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest('a[href^="#"]');
+    if (!link || link.target || link.hasAttribute('download')) return;
+    const target = document.getElementById(link.hash.slice(1));
+    if (!target) return;
+    event.preventDefault();
+    if (!target.hasAttribute('tabindex')) target.tabIndex = -1;
+    target.focus({preventScroll:true});
+    target.scrollIntoView({block:'start'});
+  });
+
+  // Let the browser land on an incoming section link before clearing its
+  // fragment. Preserve the current path, query string and history state.
+  function cleanSectionURL() {
+    if (!location.hash) return;
+    const target = document.getElementById(location.hash.slice(1));
+    if (target && (target === document.body || target.closest('main'))) {
+      history.replaceState(history.state, '', location.href.split('#')[0]);
+    }
+  }
+  addEventListener('pageshow', () => requestAnimationFrame(cleanSectionURL));
+  addEventListener('hashchange', cleanSectionURL);
+
   // Cache the section boundaries when the layout changes. A scroll frame
   // only needs the scroll position and an update to the small progress bar.
   const root = document.documentElement;
