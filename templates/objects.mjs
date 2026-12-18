@@ -49,28 +49,34 @@ function skyline(count,step,base,scale){
 }
 const solarRack=(x,y,cols)=>'<g transform="translate('+x+' '+y+') skewX(-25)">'+
   repeat(cols,i=>use('pv-grid',i*36,0))+'</g>';
-const shutters=(x,y,n,step)=>repeat(n,i=>use('shop-window',x+i*step,y));
+// Bake one glass layer for the whole block, under the trees and streetlights.
+// This avoids animating each instance of an SVG <use> independently.
+const panes=[];
+const shutters=(x,y,n,step,dx,dy)=>repeat(n,i=>{
+  panes.push(use('lit-pane',dx+x+i*step,dy+y));
+  return use('shop-window',x+i*step,y);
+});
 const house=(x,y)=>'<g transform="translate('+x+' '+y+')">'+
   box(0,0,168,100,'#fcfcfc')+box(127,0,41,100,'#c6c6c6')+
   '<path d="M-10 2l32-45h125l31 45Z" fill="#ff7624"/><path d="M119 2l28-45 31 45Z" fill="#c45110"/>'+
-  solarRack(23,-39,3)+box(-8,2,184,5,'#3a3a3a')+shutters(10,20,3,39)+
-  box(8,60,47,40,'#333333')+box(15,62,32,38,'#666666')+shutters(68,61,1,42)+box(135,38,22,62,'#727272')+
+  solarRack(23,-39,3)+box(-8,2,184,5,'#3a3a3a')+shutters(10,20,3,39,x,y)+
+  box(8,60,47,40,'#333333')+box(15,62,32,38,'#666666')+shutters(68,61,1,42,x,y)+box(135,38,22,62,'#727272')+
   box(0,46,126,6,'#d9d9d9')+box(0,46,126,2,'#777777')+'</g>';
 const office=(x,h,cols)=>'<g transform="translate('+x+' '+(310-h)+')">'+
   box(0,0,183,h,'#ececec')+box(149,0,34,h,'#aeaeae')+box(8,-24,42,24,'#d0d0d0')+
   solarRack(66,-39,3)+box(-5,0,193,6,'#292929')+box(0,8,6,h-8,'#ff7624')+
-  repeat(cols,i=>shutters(13,17+i*37,4,34)+box(151,17+i*37,25,22,'#656565'))+
+  repeat(cols,i=>shutters(13,17+i*37,4,34,x,310-h)+box(151,17+i*37,25,22,'#656565'))+
   box(35,h-39,80,39,'#383838')+box(74,h-39,3,39,'#fff')+box(22,h-44,106,6,'#ff7624')+'</g>';
 const factory='<g transform="translate(913 222)">'+box(0,0,405,88,'#e7e7e7')+
   repeat(3,i=>'<g transform="translate('+135*i+' 0)"><path d="M0 0l135-52V0Z" fill="#777777"/><path d="M28-5l100-37v37Z" fill="#f4f4f4"/>'+
-      solarRack(25,-37,3)+box(0,0,135,7,'#ff7624')+shutters(18,17,3,34)+box(22,46,82,42,'#595959')+'<path d="M25 52h76m-76 7h76m-76 7h76m-76 7h76m-76 7h76" stroke="#ababab"/></g>')+'</g>';
+      solarRack(25,-37,3)+box(0,0,135,7,'#ff7624')+shutters(18,17,3,34,913+135*i,222)+box(22,46,82,42,'#595959')+'<path d="M25 52h76m-76 7h76m-76 7h76m-76 7h76m-76 7h76" stroke="#ababab"/></g>')+'</g>';
 // Dimensions below are local to the van. The cab starts at x=84.
 // Fixed lengths keep the lettering on the cargo panel even during a font swap.
 const wheel=x=>'<g transform="translate('+x+' 44)">'+
   '<circle r="11" fill="#202020"/><circle r="6.5" fill="#e6e6e6"/>'+
   '<g class="van-rim"><circle r="4.5" fill="none" stroke="#555" stroke-width="1.8" stroke-dasharray="2.35 2.36"/></g>'+
   '<circle r="2.25" fill="#3a3a3a"/></g>';
-const truck=`<g transform="translate(742.6 280.1)"><g class="service-van"><g transform="scale(1.18)">
+const truck=`<svg class="service-van" viewBox="728 270 180 84" aria-hidden="true"><g transform="translate(742.6 280.1) scale(1.18)">
   <ellipse cx="63" cy="54" rx="72" ry="4.5" fill="#141414" opacity=".44"/>
   <path d="M0 40V5Q0 0 5 0H86Q94 0 99 7L114 25L124 29Q127 30 127 34V45H0Z" fill="#fff" stroke="#303030" stroke-width="2"/>
   <path d="M1 40V5Q1 1 5 1H37L21 40Z" fill="#ff7624"/>
@@ -86,19 +92,22 @@ const truck=`<g transform="translate(742.6 280.1)"><g class="service-van"><g tra
   <path d="M3 26V34" stroke="#b74400" stroke-width="3"/>
   ${box(88,28,7,2,'#353535',1)}${box(118,32,8,4,'#ff7624',1)}
   ${wheel(23)}${wheel(103)}
-</g></g></g>`;
-export const district='<svg class="city" viewBox="0 0 1600 382" aria-hidden="true"><defs><clipPath id="street-block"><rect width="1600" height="382"/></clipPath>'+
+</g></svg>`;
+export const district='<div class="city" aria-hidden="true">'+
+  '<svg class="morning" viewBox="657 18 320 320"><circle cx="817" cy="178" r="132" fill="#ff7624"/><circle cx="817" cy="178" r="151" stroke="#ff7624" opacity=".33" fill="none"/></svg>'+
+  '<svg class="city-art" viewBox="0 0 1600 382" aria-hidden="true"><defs><clipPath id="street-block"><rect width="1600" height="382"/></clipPath>'+
   '<g id="pv-grid">'+box(0,0,35,36,'#353535')+'<path d="M0 12h35M0 24h35M12 0v36M23 0v36" stroke="#cfcfcf" stroke-width=".75"/><path d="M0 0h35L0 30Z" fill="#fff" opacity=".12"/></g>'+
-  '<g id="shop-window">'+box(0,0,28,22,'#474747')+'<path class="window-glow" d="M2 2h24v18H2Z" fill="#ff9855"/><path d="M14 0v22M0 7h28" stroke="#474747"/></g>'+
+  '<g id="shop-window">'+box(0,0,28,22,'#474747')+'<path d="M14 0v22M0 7h28" stroke="#474747"/></g>'+
+  '<g id="lit-pane"><path d="M2 2h24v18H2Z" fill="#ff9855"/><path d="M14 0v22M0 7h28" stroke="#474747"/></g>'+
   '<g id="district-tree"><ellipse cy="-46" rx="17" ry="31" fill="#777"/><ellipse cy="-59" cx="-3" rx="14" ry="22" fill="#949494"/><path d="M0 0v-65m0 29l-9-12m9 2l9-9" stroke="#353535" stroke-width="2.5" fill="none"/></g>'+
   '<g id="streetlight"><path d="M0 0v-87q0-12 13-12h15" stroke="#414141" stroke-width="3" fill="none"/>'+box(18,-102,18,5,'#272727',2)+'</g></defs>'+
-  '<g class="morning"><circle cx="817" cy="178" r="132" fill="#ff7624"/><circle cx="817" cy="178" r="151" stroke="#ff7624" opacity=".33" fill="none"/></g>'+
   '<g stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M566 117h195m-111 10h33m210-44h180m-124-10h34"/></g>'+
   '<g id="neighbourhood" clip-path="url(#street-block)"><g color="#e6e6e6">'+skyline(33,51,300,80)+'</g><g color="#d1d1d1">'+skyline(25,68,310,59)+'</g>'+
   '<path d="M695 90l7 7 8-6m-53-19l7 5 5-7m353 36l6 7 9-7" stroke="#595959" fill="none" stroke-width="2"/>'+
   office(-37,173,3)+house(166,210)+office(365,246,5)+house(566,210)+house(736,210)+factory+office(1324,208,4)+house(1515,210)+
+  '<g class="window-glow">'+panes.join('')+'</g>'+
   [10,137,165,320,357,554,583,712,742,871,904,1180,1315,1348,1490,1514,1582].map(x=>use('district-tree',x,314)).join('')+
   [112,479,764,1108,1470].map(x=>use('streetlight',x,314)).join('')+
   box(0,310,1600,10,'#aaaaaa')+box(0,320,1600,62,'#383838')+
   '<path d="M0 352H1600" stroke="#fff" stroke-dasharray="45 23" stroke-width="2" opacity=".6"/></g>'+
-  '<g class="outer-blocks"><use href="#neighbourhood" x="-1600"/><use href="#neighbourhood" x="1600"/></g>'+truck+'</svg>';
+  '<g class="outer-blocks"><use href="#neighbourhood" x="-1600"/><use href="#neighbourhood" x="1600"/></g></svg>'+truck+'</div>';

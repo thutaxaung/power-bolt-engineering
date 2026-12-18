@@ -18,7 +18,9 @@ write(out+'showcase.js',showcase);
 const motionStart=js.indexOf('  // Content is visible without JS.');
 const dialogStart=js.indexOf("  const dialog=$('dialog');");
 if(motionStart<0 || dialogStart<=motionStart || dialogStart>=boundary)throw Error('Missing District runtime boundary');
-const districtBase=js.slice(0,motionStart).replace("  small.addEventListener('change',()=>toggle(false));",
+const scrollStart=js.indexOf('  let marker='), scrollEnd=js.indexOf('  // Only the email button');
+if(scrollStart<0 || scrollEnd<=scrollStart || scrollEnd>=motionStart)throw Error('Missing navigation boundary');
+const districtBase=(js.slice(0,scrollStart)+js.slice(scrollEnd,motionStart)).replace("  small.addEventListener('change',()=>toggle(false));",
   "  if (small.addEventListener) small.addEventListener('change',()=>toggle(false));\n  else small.addListener(()=>toggle(false));");
 const districtScript=districtBase+read('templates/district-motion.js')+js.slice(dialogStart,boundary)+'})();\n';
 write(out+'district.js',districtScript);
@@ -117,6 +119,17 @@ for(const [index,[theme,color,sequence]] of variants.entries()){
   const footerBrand=theme==='district'?'':'  <a class="brand" href="#home"><img src="assets/power-bolt.png" alt="Power Bolt Engineering home" width="740" height="120" loading="lazy"></a>\n';
   let html=replace(replace(tpl('shell'),{theme,color,hero,sections,nav,footerBrand}),{...data,history,profileImage,awards:renderAwards(theme)});
   if(theme==='district'){
+    // Arm the first frame before paint, even on a slow connection. Leave the
+    // entire page readable if scripting is blocked or the external file fails.
+    const boot=`<script>
+  (() => {
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const root = document.documentElement;
+    root.dataset.motion = 'pending';
+    setTimeout(() => { if (root.dataset.motion === 'pending') delete root.dataset.motion; }, 3000);
+  })();
+  </script>`;
+    html=html.replace('<link rel="stylesheet"',boot+'\n  <link rel="stylesheet"');
     html=html.replace('<meta name="theme-color"', '<meta name="color-scheme" content="only light">\n  <meta name="theme-color"');
     html=html.replace('</defs>',()=>read('templates/award-detail.svg')+'  </defs>');
     html=html.replace(/<img src="assets\/support\.webp"[^>]*>/,'<div class="support-frame">$&</div>');
@@ -131,6 +144,7 @@ for(const [index,[theme,color,sequence]] of variants.entries()){
   const runtime=theme==='district'?'district':extended?'showcase':'site';
   site=site.replace('src="site.js"',`src="${runtime}.js"`);
   if(theme==='district'){
+    site=site.replace('<link rel="stylesheet"', '<link rel="preload" as="font" type="font/woff" href="assets/dm-sans.woff" crossorigin>\n  <link rel="stylesheet"');
     site=site.replace('src="district.js"', 'src="district.js?v='+version(districtScript)+'"')
              .replace('href="site.css"', 'href="site.css?v='+version(css)+'"');
   }

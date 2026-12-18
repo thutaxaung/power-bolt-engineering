@@ -669,6 +669,7 @@
   ],
   "district": [
     "assets/icon.png",
+    "assets/dm-sans.woff",
     "assets/power-bolt.png",
     "assets/battery.webp",
     "assets/inverter.webp",
@@ -708,7 +709,6 @@
     "assets/asia-sme-plaque-2026.jpg",
     "assets/asia-enterprise-brand-2026.jpg",
     "assets/asean-leader-trophy-2026.jpg",
-    "assets/asean-visionary-leader-2026.jpg",
-    "assets/dm-sans.woff"
+    "assets/asean-visionary-leader-2026.jpg"
   ]
 }
